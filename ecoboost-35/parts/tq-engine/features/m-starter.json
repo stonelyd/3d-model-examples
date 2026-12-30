@@ -1,0 +1,23 @@
+{
+  "a": {
+    "at": {
+      "feature": "stmf"
+    },
+    "instance": [
+      "block",
+      "block"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "foot-c"
+    },
+    "instance": [
+      "starter"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

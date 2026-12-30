@@ -1,0 +1,22 @@
+{
+  "a": {
+    "at": {
+      "feature": "top"
+    },
+    "instance": [
+      "dwash"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "seat"
+    },
+    "instance": [
+      "dbolt"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

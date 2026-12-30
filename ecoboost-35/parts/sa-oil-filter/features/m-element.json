@@ -1,0 +1,22 @@
+{
+  "a": {
+    "at": {
+      "feature": "f"
+    },
+    "instance": [
+      "can"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "f"
+    },
+    "instance": [
+      "element"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

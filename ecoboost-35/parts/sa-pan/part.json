@@ -1,0 +1,21 @@
+{
+  "features": [
+    "pan",
+    "gasket",
+    "m-gasket",
+    "drain",
+    "m-drain",
+    "bolt",
+    "m-bolt",
+    "boltp"
+  ],
+  "format": 3,
+  "items": {
+    "bolt-m6x20": 4,
+    "oil-pan": 1,
+    "pan-gasket": 2,
+    "plug-drain-m14": 3
+  },
+  "kind": "ryucad.part",
+  "part_kind": "assembly"
+}

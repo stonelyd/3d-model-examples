@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "kind": "ryucad.feature",
+  "params": {
+    "radius": "18 mm"
+  },
+  "placement": {
+    "origin": [
+      "249.5 mm",
+      "238.734200876839 mm",
+      "161.49976542304 mm"
+    ],
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "z": [
+      0,
+      0,
+      1
+    ]
+  },
+  "type": "sphere"
+}

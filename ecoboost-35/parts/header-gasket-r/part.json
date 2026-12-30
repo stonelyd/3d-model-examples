@@ -1,0 +1,11 @@
+{
+  "features": [
+    "body-sk",
+    "body",
+    "in",
+    "out",
+    "hd"
+  ],
+  "format": 1,
+  "kind": "ryucad.part"
+}

@@ -1,0 +1,21 @@
+{
+  "bottom": {
+    "drill": "118 deg"
+  },
+  "depth": {
+    "blind": "24 mm"
+  },
+  "form": "simple",
+  "format": 23,
+  "kind": "ryucad.feature",
+  "sketch": "fwb-sk",
+  "targets": [
+    "m0"
+  ],
+  "thread": {
+    "depth": "20 mm",
+    "size": "M10",
+    "standard": "iso_metric"
+  },
+  "type": "hole"
+}

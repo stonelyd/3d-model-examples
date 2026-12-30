@@ -1,0 +1,16 @@
+{
+  "form": "points",
+  "format": 24,
+  "from": "p1",
+  "instances": [
+    "altbb"
+  ],
+  "kind": "ryucad.feature",
+  "on": {
+    "feature": "b-sk",
+    "instance": [
+      "altbr"
+    ]
+  },
+  "type": "instance_pattern"
+}

@@ -1,0 +1,26 @@
+{
+  "features": [
+    "rod",
+    "cap",
+    "m-cap",
+    "shu",
+    "m-shu",
+    "shl",
+    "m-shl",
+    "bush",
+    "m-bush",
+    "bolt",
+    "m-bolt",
+    "boltp"
+  ],
+  "format": 3,
+  "items": {
+    "bolt-m8x38": 5,
+    "con-rod": 1,
+    "rod-bushing": 4,
+    "rod-cap": 2,
+    "shell-rod": 3
+  },
+  "kind": "ryucad.part",
+  "part_kind": "assembly"
+}

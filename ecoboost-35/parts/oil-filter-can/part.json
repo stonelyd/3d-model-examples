@@ -1,0 +1,11 @@
+{
+  "features": [
+    "can-sk",
+    "can",
+    "h",
+    "hp",
+    "f"
+  ],
+  "format": 1,
+  "kind": "ryucad.part"
+}

@@ -1,0 +1,14 @@
+{
+  "features": [
+    "body-sk",
+    "body",
+    "bore",
+    "b-sk",
+    "b",
+    "b-cs",
+    "back",
+    "bore-c"
+  ],
+  "format": 1,
+  "kind": "ryucad.part"
+}

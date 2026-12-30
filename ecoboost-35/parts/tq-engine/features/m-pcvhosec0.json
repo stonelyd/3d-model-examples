@@ -1,0 +1,22 @@
+{
+  "a": {
+    "at": {
+      "feature": "c0"
+    },
+    "instance": [
+      "pcvhose"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "m"
+    },
+    "instance": [
+      "pcvhosec0"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

@@ -1,0 +1,22 @@
+{
+  "a": {
+    "at": {
+      "feature": "seal5"
+    },
+    "instance": [
+      "cover"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "s"
+    },
+    "instance": [
+      "seal5"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

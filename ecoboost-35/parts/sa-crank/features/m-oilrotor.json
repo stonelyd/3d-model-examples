@@ -1,0 +1,22 @@
+{
+  "a": {
+    "at": {
+      "feature": "axisx"
+    },
+    "instance": [
+      "crank"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "ax"
+    },
+    "instance": [
+      "oilrotor"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

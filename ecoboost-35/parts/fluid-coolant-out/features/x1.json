@@ -1,0 +1,24 @@
+{
+  "format": 21,
+  "kind": "ryucad.feature",
+  "part": "thermostat",
+  "placement": {
+    "origin": [
+      "371 mm",
+      "0 mm",
+      "247.097841634393 mm"
+    ],
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "z": [
+      0,
+      0,
+      1
+    ]
+  },
+  "rev": "working",
+  "type": "insert"
+}

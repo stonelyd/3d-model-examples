@@ -1,0 +1,22 @@
+{
+  "a": {
+    "at": {
+      "feature": "rail"
+    },
+    "instance": [
+      "cover"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "top"
+    },
+    "instance": [
+      "gasket"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

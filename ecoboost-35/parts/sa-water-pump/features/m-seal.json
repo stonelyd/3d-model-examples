@@ -1,0 +1,22 @@
+{
+  "a": {
+    "at": {
+      "feature": "ax"
+    },
+    "instance": [
+      "housing"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "f"
+    },
+    "instance": [
+      "seal"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

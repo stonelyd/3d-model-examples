@@ -1,0 +1,23 @@
+{
+  "a": {
+    "at": {
+      "feature": "mane-cs"
+    },
+    "instance": [
+      "headl",
+      "head"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "f"
+    },
+    "instance": [
+      "hstl"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

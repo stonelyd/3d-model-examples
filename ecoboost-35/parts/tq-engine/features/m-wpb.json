@@ -1,0 +1,23 @@
+{
+  "a": {
+    "at": {
+      "feature": "b-cs"
+    },
+    "instance": [
+      "wpump",
+      "housing"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "seat"
+    },
+    "instance": [
+      "wpb"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

@@ -1,0 +1,12 @@
+{
+  "format": 3,
+  "kind": "ryucad.feature",
+  "op": "subtract",
+  "target": "body",
+  "tools": [
+    "ch0",
+    "ch1",
+    "ch2"
+  ],
+  "type": "boolean"
+}

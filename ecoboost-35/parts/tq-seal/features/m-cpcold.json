@@ -1,0 +1,35 @@
+{
+  "a": {
+    "at": {
+      "feature": "top"
+    },
+    "instance": [
+      "tbody"
+    ],
+    "offset": {
+      "origin": [
+        "0 mm",
+        "0 mm",
+        "4 mm"
+      ],
+      "rotate": [
+        {
+          "about": "x",
+          "angle": "180 deg"
+        }
+      ]
+    }
+  },
+  "b": {
+    "at": {
+      "feature": "a"
+    },
+    "instance": [
+      "cpcold"
+    ]
+  },
+  "form": "fastened",
+  "format": 30,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

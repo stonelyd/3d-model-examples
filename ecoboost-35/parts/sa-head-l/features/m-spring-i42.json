@@ -1,0 +1,22 @@
+{
+  "a": {
+    "at": {
+      "feature": "top"
+    },
+    "instance": [
+      "sseat-i42"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "bot"
+    },
+    "instance": [
+      "spring-i42"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

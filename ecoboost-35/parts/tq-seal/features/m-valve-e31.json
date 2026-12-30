@@ -1,0 +1,25 @@
+{
+  "a": {
+    "at": {
+      "feature": "ve31"
+    },
+    "instance": [
+      "headr",
+      "head"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "face"
+    },
+    "instance": [
+      "valve-e31",
+      "valve"
+    ]
+  },
+  "distance": "0 mm",
+  "form": "slider",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

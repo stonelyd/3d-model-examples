@@ -1,0 +1,22 @@
+{
+  "a": {
+    "at": {
+      "feature": "footi"
+    },
+    "instance": [
+      "head"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "foot"
+    },
+    "instance": [
+      "tower-i"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

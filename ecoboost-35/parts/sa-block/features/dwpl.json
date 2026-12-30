@@ -1,0 +1,16 @@
+{
+  "form": "points",
+  "format": 24,
+  "from": "p1",
+  "instances": [
+    "dwl"
+  ],
+  "kind": "ryucad.feature",
+  "on": {
+    "feature": "dwl-sk",
+    "instance": [
+      "block"
+    ]
+  },
+  "type": "instance_pattern"
+}

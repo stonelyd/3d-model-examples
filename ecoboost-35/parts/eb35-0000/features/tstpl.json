@@ -1,0 +1,17 @@
+{
+  "form": "points",
+  "format": 24,
+  "from": "p1",
+  "instances": [
+    "tstl"
+  ],
+  "kind": "ryucad.feature",
+  "on": {
+    "feature": "st-sk",
+    "instance": [
+      "turbol",
+      "thouse"
+    ]
+  },
+  "type": "instance_pattern"
+}

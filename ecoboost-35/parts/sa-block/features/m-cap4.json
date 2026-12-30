@@ -1,0 +1,22 @@
+{
+  "a": {
+    "at": {
+      "feature": "cap3"
+    },
+    "instance": [
+      "block"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "seat"
+    },
+    "instance": [
+      "cap4"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

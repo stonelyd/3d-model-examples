@@ -1,0 +1,17 @@
+{
+  "form": "points",
+  "format": 24,
+  "from": "p1",
+  "instances": [
+    "hstl"
+  ],
+  "kind": "ryucad.feature",
+  "on": {
+    "feature": "mane-sk",
+    "instance": [
+      "headl",
+      "head"
+    ]
+  },
+  "type": "instance_pattern"
+}

@@ -1,0 +1,23 @@
+{
+  "a": {
+    "at": {
+      "feature": "hr-cs"
+    },
+    "instance": [
+      "crossover",
+      "body"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "seat"
+    },
+    "instance": [
+      "xbr"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

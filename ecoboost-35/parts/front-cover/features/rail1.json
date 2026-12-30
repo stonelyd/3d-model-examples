@@ -1,0 +1,14 @@
+{
+  "extent": {
+    "length": "50 mm",
+    "type": "blind"
+  },
+  "format": 3,
+  "kind": "ryucad.feature",
+  "operation": "join",
+  "sketch": "rail1-sk",
+  "targets": [
+    "body"
+  ],
+  "type": "extrude"
+}

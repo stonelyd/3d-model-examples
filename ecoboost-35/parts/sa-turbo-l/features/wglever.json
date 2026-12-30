@@ -1,0 +1,24 @@
+{
+  "format": 4,
+  "kind": "ryucad.feature",
+  "part": "wastegate-lever-l",
+  "pose": {
+    "origin_m": [
+      0.073,
+      -0.07200000000000001,
+      0.046
+    ],
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "z": [
+      0,
+      -1,
+      0
+    ]
+  },
+  "rev": "working",
+  "type": "instance"
+}

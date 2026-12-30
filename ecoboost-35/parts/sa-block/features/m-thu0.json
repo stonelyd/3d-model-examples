@@ -1,0 +1,22 @@
+{
+  "a": {
+    "at": {
+      "feature": "thw0"
+    },
+    "instance": [
+      "block"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "back"
+    },
+    "instance": [
+      "thu0"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

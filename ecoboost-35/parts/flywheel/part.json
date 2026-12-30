@@ -1,0 +1,15 @@
+{
+  "features": [
+    "body-sk",
+    "body",
+    "b-sk",
+    "b",
+    "b-cs",
+    "pp-sk",
+    "pp",
+    "pp-cs",
+    "face"
+  ],
+  "format": 1,
+  "kind": "ryucad.part"
+}

@@ -1,0 +1,23 @@
+{
+  "a": {
+    "at": {
+      "feature": "act-c"
+    },
+    "instance": [
+      "turbor",
+      "chouse"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "pad"
+    },
+    "instance": [
+      "wbrr"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

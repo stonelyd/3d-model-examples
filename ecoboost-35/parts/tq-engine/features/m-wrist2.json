@@ -1,0 +1,24 @@
+{
+  "a": {
+    "at": {
+      "feature": "small-c"
+    },
+    "instance": [
+      "rod2",
+      "rod"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "pin-c"
+    },
+    "instance": [
+      "piston2",
+      "piston"
+    ]
+  },
+  "form": "ball",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

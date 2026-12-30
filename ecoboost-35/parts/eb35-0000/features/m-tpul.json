@@ -1,0 +1,23 @@
+{
+  "a": {
+    "at": {
+      "feature": "pul"
+    },
+    "instance": [
+      "tarm"
+    ]
+  },
+  "angle": "0 deg - crank * 2.4375",
+  "b": {
+    "at": {
+      "feature": "back"
+    },
+    "instance": [
+      "tpul"
+    ]
+  },
+  "form": "revolute",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

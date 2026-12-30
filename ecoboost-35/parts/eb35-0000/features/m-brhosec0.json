@@ -1,0 +1,22 @@
+{
+  "a": {
+    "at": {
+      "feature": "c0"
+    },
+    "instance": [
+      "brhose"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "m"
+    },
+    "instance": [
+      "brhosec0"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

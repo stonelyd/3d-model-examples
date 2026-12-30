@@ -1,0 +1,16 @@
+{
+  "form": "points",
+  "format": 24,
+  "from": "p1",
+  "instances": [
+    "hpb"
+  ],
+  "kind": "ryucad.feature",
+  "on": {
+    "feature": "b-sk",
+    "instance": [
+      "hpump"
+    ]
+  },
+  "type": "instance_pattern"
+}

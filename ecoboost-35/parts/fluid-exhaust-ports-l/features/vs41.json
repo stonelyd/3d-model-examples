@@ -1,0 +1,10 @@
+{
+  "format": 21,
+  "kind": "ryucad.feature",
+  "op": "subtract",
+  "target": "c/p41",
+  "tools": [
+    "v41/body"
+  ],
+  "type": "boolean"
+}

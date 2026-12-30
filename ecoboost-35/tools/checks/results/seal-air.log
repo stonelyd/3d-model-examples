@@ -1,0 +1,58 @@
+air: 9 segments, wall 16600 cm2, 5170733 points, bounded by 61 parts; bare inside designated openings 7487.4 mm2; elsewhere 6.59 mm2 (corner folds 1.6 mm2)
+    opening: valve throat i11: 382.6 mm2
+    opening: valve throat i12: 382.6 mm2
+    opening: valve throat i21: 382.6 mm2
+    opening: valve throat i22: 382.6 mm2
+    opening: valve throat i31: 382.6 mm2
+    opening: valve throat i32: 382.6 mm2
+    opening: air filter, inlet R: 1385.2 mm2
+    opening: shaft clearance, compressor R: 0.2 mm2
+    opening: valve throat i41: 382.6 mm2
+    opening: valve throat i42: 382.6 mm2
+    opening: valve throat i51: 382.6 mm2
+    opening: valve throat i52: 382.6 mm2
+    opening: valve throat i61: 382.6 mm2
+    opening: valve throat i62: 382.6 mm2
+    opening: air filter, inlet L: 1385.2 mm2
+    opening: shaft clearance, compressor L: 0.2 mm2
+    opening: crankcase vent joins at the plenum: 64.8 mm2
+    opening: crankcase vent joins at the air inlet elbow: 60.6 mm2
+    fit clearance      1.45 mm2 at [-190. -262. -151.] .. [-190. -218. -107.] normal [-1.  0.  0.] of ['fv-air-hot-l']
+    fit clearance      1.45 mm2 at [-190.  218. -151.] .. [-190.  262. -107.] normal [-1.  0.  0.] of ['fv-air-hot-r']
+    fit clearance      0.94 mm2 at [138.  234.7 -20. ] .. [169.  265.7 -20. ] normal [0. 0. 1.] of ['fv-air-hot-r']
+    fit clearance      0.94 mm2 at [ 169.  -265.7  -20. ] .. [ 200.  -234.7  -20. ] normal [0. 0. 1.] of ['fv-air-hot-l']
+    fit clearance      0.43 mm2 at [-296.6  -32.   170. ] .. [-246.6  -17.8  170. ] normal [ 0.  0. -1.] of ['fv-air-cold']
+    fit clearance      0.38 mm2 at [-262.7   -5.2  170. ] .. [-238.    31.2  170. ] normal [ 0.  0. -1.] of ['fv-air-cold']
+    fit clearance      0.22 mm2 at [-290.3   24.7  170. ] .. [-266.9   32.   170. ] normal [ 0.  0. -1.] of ['fv-air-cold']
+    fit clearance      0.16 mm2 at [-302.   -14.2  170. ] .. [-298.7    5.2  170. ] normal [ 0.  0. -1.] of ['fv-air-cold']
+    fit clearance      0.09 mm2 at [-299.2   13.2  170. ] .. [-294.1   21.1  170. ] normal [ 0.  0. -1.] of ['fv-air-cold']
+    fit clearance      0.07 mm2 at [-244.   -18.6  170. ] .. [-240.   -11.3  170. ] normal [ 0.  0. -1.] of ['fv-air-cold']
+    fit clearance      0.02 mm2 at [161.2 112.8 253. ] .. [161.4 113.5 253.8] normal [-0.18  0.75  0.64] of ['fv-air-ports-r']
+    fit clearance      0.02 mm2 at [ 257.4 -113.5  253. ] .. [ 257.6 -112.8  253.8] normal [-0.19 -0.76  0.62] of ['fv-air-ports-l']
+    fit clearance      0.02 mm2 at [ 192.2 -113.5  253. ] .. [ 192.4 -112.8  253.8] normal [-0.19 -0.76  0.62] of ['fv-air-ports-l']
+    fit clearance      0.02 mm2 at [  45.4 -113.5  253. ] .. [  45.6 -112.8  253.8] normal [-0.19 -0.76  0.62] of ['fv-air-ports-l']
+    fit clearance      0.02 mm2 at [ 55.2 112.8 253. ] .. [ 55.4 113.5 253.8] normal [-0.18  0.75  0.64] of ['fv-air-ports-r']
+    fit clearance      0.02 mm2 at [ 14.4 112.8 253. ] .. [ 14.6 113.5 253.8] normal [-0.18  0.75  0.64] of ['fv-air-ports-r']
+    fit clearance      0.02 mm2 at [  86.2 -113.5  253. ] .. [  86.4 -112.8  253.8] normal [-0.19 -0.76  0.62] of ['fv-air-ports-l']
+    fit clearance      0.02 mm2 at [120.4 112.8 253. ] .. [120.6 113.5 253.8] normal [-0.18  0.75  0.64] of ['fv-air-ports-r']
+    fit clearance      0.02 mm2 at [226.4 112.8 253. ] .. [226.6 113.5 253.8] normal [-0.18  0.75  0.64] of ['fv-air-ports-r']
+    fit clearance      0.02 mm2 at [ 151.4 -113.5  253. ] .. [ 151.6 -112.8  253.8] normal [-0.19 -0.76  0.62] of ['fv-air-ports-l']
+    fit clearance      0.02 mm2 at [267.2 112.8 253. ] .. [267.4 113.5 253.8] normal [-0.18  0.75  0.64] of ['fv-air-ports-r']
+    fit clearance      0.02 mm2 at [ 298.2 -113.5  253. ] .. [ 298.4 -112.8  253.8] normal [-0.19 -0.76  0.62] of ['fv-air-ports-l']
+    fit clearance      0.02 mm2 at [-300.6    9.3  170. ] .. [-300.6    9.3  170. ] normal [ 0.  0. -1.] of ['fv-air-cold']
+    fit clearance      0.02 mm2 at [ 262.6 -113.4  253.1] .. [ 262.8 -112.9  253.8] normal [ 0.18 -0.75  0.63] of ['fv-air-ports-l']
+    fit clearance      0.02 mm2 at [ 197.4 -113.4  253.1] .. [ 197.6 -112.9  253.8] normal [ 0.18 -0.75  0.63] of ['fv-air-ports-l']
+    fit clearance      0.02 mm2 at [166.4 112.9 253.1] .. [166.6 113.4 253.8] normal [0.19 0.76 0.62] of ['fv-air-ports-r']
+    fit clearance      0.02 mm2 at [ 156.6 -113.4  253.1] .. [ 156.8 -112.9  253.8] normal [ 0.18 -0.75  0.63] of ['fv-air-ports-l']
+    fit clearance      0.02 mm2 at [231.6 112.9 253.1] .. [231.8 113.4 253.8] normal [0.19 0.76 0.62] of ['fv-air-ports-r']
+    fit clearance      0.02 mm2 at [125.6 112.9 253.1] .. [125.8 113.4 253.8] normal [0.19 0.76 0.62] of ['fv-air-ports-r']
+    fit clearance      0.02 mm2 at [  50.6 -113.4  253.1] .. [  50.8 -112.9  253.8] normal [ 0.18 -0.75  0.63] of ['fv-air-ports-l']
+    fit clearance      0.02 mm2 at [ 19.6 112.9 253.1] .. [ 19.8 113.4 253.8] normal [0.19 0.76 0.62] of ['fv-air-ports-r']
+    fit clearance      0.02 mm2 at [ 60.4 112.9 253.1] .. [ 60.6 113.4 253.8] normal [0.19 0.76 0.62] of ['fv-air-ports-r']
+    fit clearance      0.02 mm2 at [  91.4 -113.4  253.1] .. [  91.6 -112.9  253.8] normal [ 0.18 -0.75  0.63] of ['fv-air-ports-l']
+    fit clearance      0.02 mm2 at [ 303.4 -113.4  253.1] .. [ 303.6 -112.9  253.8] normal [ 0.18 -0.75  0.63] of ['fv-air-ports-l']
+    fit clearance      0.02 mm2 at [272.4 112.9 253.1] .. [272.6 113.4 253.8] normal [0.19 0.76 0.62] of ['fv-air-ports-r']
+air: ryucad interference 672 pairs, 0 share volume, 0 unchecked 
+    fv-air-intercooler on its own at rounded poses: 9 pairs with 9 near parts, 0 share volume [], 0 unchecked
+    472s
+SEALED

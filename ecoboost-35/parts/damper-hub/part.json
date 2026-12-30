@@ -1,0 +1,21 @@
+{
+  "features": [
+    "hub",
+    "web",
+    "rim-sk",
+    "rim",
+    "w0",
+    "w1",
+    "w2",
+    "w3",
+    "w4",
+    "w5",
+    "bore",
+    "key",
+    "back",
+    "end",
+    "rim-c"
+  ],
+  "format": 1,
+  "kind": "ryucad.part"
+}

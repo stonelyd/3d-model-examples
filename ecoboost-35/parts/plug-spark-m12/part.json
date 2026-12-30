@@ -1,0 +1,13 @@
+{
+  "features": [
+    "body-sk",
+    "body",
+    "hex-sk",
+    "hex",
+    "gnd",
+    "gnl",
+    "seat"
+  ],
+  "format": 1,
+  "kind": "ryucad.part"
+}

@@ -1,0 +1,24 @@
+{
+  "format": 4,
+  "kind": "ryucad.feature",
+  "part": "stud-m8x28",
+  "pose": {
+    "origin_m": [
+      0.301,
+      -0.21823420087684,
+      0.11800000000000099
+    ],
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "z": [
+      0,
+      1e-14,
+      1
+    ]
+  },
+  "rev": "working",
+  "type": "instance"
+}

@@ -1,0 +1,12 @@
+{
+  "format": 8,
+  "kind": "ryucad.feature",
+  "law": "minimal",
+  "path": {
+    "feature": "p12-path"
+  },
+  "profile": {
+    "sketch": "p12-sk"
+  },
+  "type": "sweep"
+}

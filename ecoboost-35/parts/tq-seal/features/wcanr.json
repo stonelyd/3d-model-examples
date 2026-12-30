@@ -1,0 +1,24 @@
+{
+  "format": 4,
+  "kind": "ryucad.feature",
+  "part": "wastegate-actuator",
+  "pose": {
+    "origin_m": [
+      0.1695,
+      0.282234200876839,
+      0.134000000000001
+    ],
+    "x": [
+      0,
+      -1e-14,
+      1
+    ],
+    "z": [
+      -1,
+      0,
+      0
+    ]
+  },
+  "rev": "working",
+  "type": "instance"
+}

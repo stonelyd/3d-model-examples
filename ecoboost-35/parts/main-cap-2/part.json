@@ -1,0 +1,32 @@
+{
+  "features": [
+    "body-sk",
+    "body",
+    "bore",
+    "thrfalse",
+    "thrtrue",
+    "vin-sk",
+    "vin",
+    "vin-cs",
+    "shl",
+    "shr",
+    "vout-sk",
+    "vout",
+    "vout-cs",
+    "stay-sk",
+    "stay",
+    "stay-cs",
+    "sr-sk",
+    "sr",
+    "sr-cs",
+    "sl-sk",
+    "sl",
+    "sl-cs",
+    "seat",
+    "shl0",
+    "thw0",
+    "thw1"
+  ],
+  "format": 1,
+  "kind": "ryucad.part"
+}

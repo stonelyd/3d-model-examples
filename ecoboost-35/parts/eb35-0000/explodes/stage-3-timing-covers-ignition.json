@@ -1,0 +1,778 @@
+{
+  "format": 1,
+  "kind": "ryucad.explode",
+  "steps": [
+    {
+      "instances": [
+        "backplate/plate"
+      ],
+      "translate": [
+        "-114 mm",
+        "0 mm",
+        "0 mm"
+      ]
+    },
+    {
+      "instances": [
+        "backplate/pb",
+        "backplate/pbp:p2/pb",
+        "backplate/pbp:p3/pb",
+        "backplate/pbp:p4/pb",
+        "backplate/pbp:p5/pb",
+        "backplate/pbp:p6/pb",
+        "backplate/pbp:p7/pb",
+        "backplate/pbp:p8/pb"
+      ],
+      "translate": [
+        "-156 mm",
+        "0 mm",
+        "0 mm"
+      ]
+    },
+    {
+      "instances": [
+        "backplate/gtop",
+        "backplate/pivot",
+        "backplate/plunger",
+        "backplate/tens"
+      ],
+      "translate": [
+        "-204.7 mm",
+        "0 mm",
+        "0 mm"
+      ]
+    },
+    {
+      "instances": [
+        "backplate/gtb",
+        "backplate/gtbp:p2/gtb",
+        "backplate/tb",
+        "backplate/tbp:p2/tb"
+      ],
+      "translate": [
+        "-267.2 mm",
+        "0 mm",
+        "0 mm"
+      ]
+    },
+    {
+      "instances": [
+        "crank/key"
+      ],
+      "translate": [
+        "0 mm",
+        "0 mm",
+        "364.7 mm"
+      ]
+    },
+    {
+      "instances": [
+        "chainl/guide",
+        "chainr/guide"
+      ],
+      "translate": [
+        "-323.4 mm",
+        "0 mm",
+        "0 mm"
+      ]
+    },
+    {
+      "instances": [
+        "chainl/gb",
+        "chainl/gbp:p2/gb",
+        "chainr/gb",
+        "chainr/gbp:p2/gb"
+      ],
+      "translate": [
+        "-368.4 mm",
+        "0 mm",
+        "0 mm"
+      ]
+    },
+    {
+      "instances": [
+        "backplate/arm",
+        "cam-el/cbolt",
+        "cam-el/rotor",
+        "cam-el/stator",
+        "cam-er/cbolt",
+        "cam-er/rotor",
+        "cam-er/stator",
+        "cam-il/cbolt",
+        "cam-il/rotor",
+        "cam-il/stator",
+        "cam-ir/cbolt",
+        "cam-ir/rotor",
+        "cam-ir/stator",
+        "chainl/l0",
+        "chainl/l1",
+        "chainl/l10",
+        "chainl/l11",
+        "chainl/l12",
+        "chainl/l13",
+        "chainl/l14",
+        "chainl/l15",
+        "chainl/l16",
+        "chainl/l17",
+        "chainl/l18",
+        "chainl/l19",
+        "chainl/l2",
+        "chainl/l20",
+        "chainl/l21",
+        "chainl/l22",
+        "chainl/l23",
+        "chainl/l24",
+        "chainl/l25",
+        "chainl/l26",
+        "chainl/l27",
+        "chainl/l28",
+        "chainl/l29",
+        "chainl/l3",
+        "chainl/l30",
+        "chainl/l31",
+        "chainl/l32",
+        "chainl/l33",
+        "chainl/l34",
+        "chainl/l35",
+        "chainl/l36",
+        "chainl/l37",
+        "chainl/l38",
+        "chainl/l39",
+        "chainl/l4",
+        "chainl/l40",
+        "chainl/l41",
+        "chainl/l42",
+        "chainl/l43",
+        "chainl/l44",
+        "chainl/l45",
+        "chainl/l46",
+        "chainl/l47",
+        "chainl/l48",
+        "chainl/l49",
+        "chainl/l5",
+        "chainl/l50",
+        "chainl/l51",
+        "chainl/l52",
+        "chainl/l53",
+        "chainl/l54",
+        "chainl/l55",
+        "chainl/l56",
+        "chainl/l57",
+        "chainl/l58",
+        "chainl/l59",
+        "chainl/l6",
+        "chainl/l60",
+        "chainl/l61",
+        "chainl/l62",
+        "chainl/l63",
+        "chainl/l64",
+        "chainl/l65",
+        "chainl/l66",
+        "chainl/l67",
+        "chainl/l68",
+        "chainl/l69",
+        "chainl/l7",
+        "chainl/l70",
+        "chainl/l71",
+        "chainl/l8",
+        "chainl/l9",
+        "chainp/guide",
+        "chainp/l0",
+        "chainp/l1",
+        "chainp/l10",
+        "chainp/l100",
+        "chainp/l101",
+        "chainp/l102",
+        "chainp/l103",
+        "chainp/l104",
+        "chainp/l105",
+        "chainp/l106",
+        "chainp/l107",
+        "chainp/l108",
+        "chainp/l109",
+        "chainp/l11",
+        "chainp/l110",
+        "chainp/l111",
+        "chainp/l112",
+        "chainp/l113",
+        "chainp/l114",
+        "chainp/l115",
+        "chainp/l116",
+        "chainp/l117",
+        "chainp/l118",
+        "chainp/l119",
+        "chainp/l12",
+        "chainp/l120",
+        "chainp/l121",
+        "chainp/l122",
+        "chainp/l123",
+        "chainp/l124",
+        "chainp/l125",
+        "chainp/l126",
+        "chainp/l127",
+        "chainp/l128",
+        "chainp/l129",
+        "chainp/l13",
+        "chainp/l130",
+        "chainp/l131",
+        "chainp/l132",
+        "chainp/l133",
+        "chainp/l134",
+        "chainp/l135",
+        "chainp/l136",
+        "chainp/l137",
+        "chainp/l138",
+        "chainp/l139",
+        "chainp/l14",
+        "chainp/l140",
+        "chainp/l141",
+        "chainp/l142",
+        "chainp/l143",
+        "chainp/l144",
+        "chainp/l145",
+        "chainp/l146",
+        "chainp/l147",
+        "chainp/l148",
+        "chainp/l149",
+        "chainp/l15",
+        "chainp/l150",
+        "chainp/l151",
+        "chainp/l152",
+        "chainp/l153",
+        "chainp/l154",
+        "chainp/l155",
+        "chainp/l16",
+        "chainp/l17",
+        "chainp/l18",
+        "chainp/l19",
+        "chainp/l2",
+        "chainp/l20",
+        "chainp/l21",
+        "chainp/l22",
+        "chainp/l23",
+        "chainp/l24",
+        "chainp/l25",
+        "chainp/l26",
+        "chainp/l27",
+        "chainp/l28",
+        "chainp/l29",
+        "chainp/l3",
+        "chainp/l30",
+        "chainp/l31",
+        "chainp/l32",
+        "chainp/l33",
+        "chainp/l34",
+        "chainp/l35",
+        "chainp/l36",
+        "chainp/l37",
+        "chainp/l38",
+        "chainp/l39",
+        "chainp/l4",
+        "chainp/l40",
+        "chainp/l41",
+        "chainp/l42",
+        "chainp/l43",
+        "chainp/l44",
+        "chainp/l45",
+        "chainp/l46",
+        "chainp/l47",
+        "chainp/l48",
+        "chainp/l49",
+        "chainp/l5",
+        "chainp/l50",
+        "chainp/l51",
+        "chainp/l52",
+        "chainp/l53",
+        "chainp/l54",
+        "chainp/l55",
+        "chainp/l56",
+        "chainp/l57",
+        "chainp/l58",
+        "chainp/l59",
+        "chainp/l6",
+        "chainp/l60",
+        "chainp/l61",
+        "chainp/l62",
+        "chainp/l63",
+        "chainp/l64",
+        "chainp/l65",
+        "chainp/l66",
+        "chainp/l67",
+        "chainp/l68",
+        "chainp/l69",
+        "chainp/l7",
+        "chainp/l70",
+        "chainp/l71",
+        "chainp/l72",
+        "chainp/l73",
+        "chainp/l74",
+        "chainp/l75",
+        "chainp/l76",
+        "chainp/l77",
+        "chainp/l78",
+        "chainp/l79",
+        "chainp/l8",
+        "chainp/l80",
+        "chainp/l81",
+        "chainp/l82",
+        "chainp/l83",
+        "chainp/l84",
+        "chainp/l85",
+        "chainp/l86",
+        "chainp/l87",
+        "chainp/l88",
+        "chainp/l89",
+        "chainp/l9",
+        "chainp/l90",
+        "chainp/l91",
+        "chainp/l92",
+        "chainp/l93",
+        "chainp/l94",
+        "chainp/l95",
+        "chainp/l96",
+        "chainp/l97",
+        "chainp/l98",
+        "chainp/l99",
+        "chainr/l0",
+        "chainr/l1",
+        "chainr/l10",
+        "chainr/l11",
+        "chainr/l12",
+        "chainr/l13",
+        "chainr/l14",
+        "chainr/l15",
+        "chainr/l16",
+        "chainr/l17",
+        "chainr/l18",
+        "chainr/l19",
+        "chainr/l2",
+        "chainr/l20",
+        "chainr/l21",
+        "chainr/l22",
+        "chainr/l23",
+        "chainr/l24",
+        "chainr/l25",
+        "chainr/l26",
+        "chainr/l27",
+        "chainr/l28",
+        "chainr/l29",
+        "chainr/l3",
+        "chainr/l30",
+        "chainr/l31",
+        "chainr/l32",
+        "chainr/l33",
+        "chainr/l34",
+        "chainr/l35",
+        "chainr/l36",
+        "chainr/l37",
+        "chainr/l38",
+        "chainr/l39",
+        "chainr/l4",
+        "chainr/l40",
+        "chainr/l41",
+        "chainr/l42",
+        "chainr/l43",
+        "chainr/l44",
+        "chainr/l45",
+        "chainr/l46",
+        "chainr/l47",
+        "chainr/l48",
+        "chainr/l49",
+        "chainr/l5",
+        "chainr/l50",
+        "chainr/l51",
+        "chainr/l52",
+        "chainr/l53",
+        "chainr/l54",
+        "chainr/l55",
+        "chainr/l56",
+        "chainr/l57",
+        "chainr/l58",
+        "chainr/l59",
+        "chainr/l6",
+        "chainr/l60",
+        "chainr/l61",
+        "chainr/l62",
+        "chainr/l63",
+        "chainr/l64",
+        "chainr/l65",
+        "chainr/l66",
+        "chainr/l67",
+        "chainr/l68",
+        "chainr/l69",
+        "chainr/l7",
+        "chainr/l70",
+        "chainr/l71",
+        "chainr/l8",
+        "chainr/l9",
+        "crank/sprocket"
+      ],
+      "translate": [
+        "-411.6 mm",
+        "0 mm",
+        "0 mm"
+      ]
+    },
+    {
+      "instances": [
+        "chainp/gb",
+        "chainp/gbp:p2/gb"
+      ],
+      "translate": [
+        "-486 mm",
+        "0 mm",
+        "0 mm"
+      ]
+    },
+    {
+      "instances": [
+        "cam-el/pb",
+        "cam-el/pbp:p2/pb",
+        "cam-el/pbp:p3/pb",
+        "cam-el/pbp:p4/pb",
+        "cam-el/pcover",
+        "cam-er/pb",
+        "cam-er/pbp:p2/pb",
+        "cam-er/pbp:p3/pb",
+        "cam-er/pbp:p4/pb",
+        "cam-er/pcover",
+        "cam-il/pb",
+        "cam-il/pbp:p2/pb",
+        "cam-il/pbp:p3/pb",
+        "cam-il/pbp:p4/pb",
+        "cam-il/pcover",
+        "cam-ir/pb",
+        "cam-ir/pbp:p2/pb",
+        "cam-ir/pbp:p3/pb",
+        "cam-ir/pbp:p4/pb",
+        "cam-ir/pcover"
+      ],
+      "translate": [
+        "-524.2 mm",
+        "0 mm",
+        "0 mm"
+      ]
+    },
+    {
+      "instances": [
+        "pickup"
+      ],
+      "translate": [
+        "0 mm",
+        "0 mm",
+        "-121.4 mm"
+      ]
+    },
+    {
+      "instances": [
+        "pkb",
+        "pkbp:p2/pkb",
+        "pks"
+      ],
+      "translate": [
+        "0 mm",
+        "0 mm",
+        "-248.4 mm"
+      ]
+    },
+    {
+      "instances": [
+        "cover/cover",
+        "cover/seal"
+      ],
+      "translate": [
+        "-585 mm",
+        "0 mm",
+        "0 mm"
+      ]
+    },
+    {
+      "instances": [
+        "cover/b",
+        "cover/bp:p10/b",
+        "cover/bp:p11/b",
+        "cover/bp:p12/b",
+        "cover/bp:p13/b",
+        "cover/bp:p14/b",
+        "cover/bp:p15/b",
+        "cover/bp:p16/b",
+        "cover/bp:p17/b",
+        "cover/bp:p18/b",
+        "cover/bp:p19/b",
+        "cover/bp:p2/b",
+        "cover/bp:p20/b",
+        "cover/bp:p21/b",
+        "cover/bp:p22/b",
+        "cover/bp:p3/b",
+        "cover/bp:p4/b",
+        "cover/bp:p5/b",
+        "cover/bp:p6/b",
+        "cover/bp:p7/b",
+        "cover/bp:p8/b",
+        "cover/bp:p9/b"
+      ],
+      "translate": [
+        "-686 mm",
+        "0 mm",
+        "0 mm"
+      ]
+    },
+    {
+      "instances": [
+        "pan/drain",
+        "pan/gasket",
+        "pan/pan"
+      ],
+      "translate": [
+        "0 mm",
+        "0 mm",
+        "-271.1 mm"
+      ]
+    },
+    {
+      "instances": [
+        "pan/bolt",
+        "pan/boltp:p10/bolt",
+        "pan/boltp:p11/bolt",
+        "pan/boltp:p12/bolt",
+        "pan/boltp:p13/bolt",
+        "pan/boltp:p14/bolt",
+        "pan/boltp:p15/bolt",
+        "pan/boltp:p16/bolt",
+        "pan/boltp:p17/bolt",
+        "pan/boltp:p18/bolt",
+        "pan/boltp:p2/bolt",
+        "pan/boltp:p3/bolt",
+        "pan/boltp:p4/bolt",
+        "pan/boltp:p5/bolt",
+        "pan/boltp:p6/bolt",
+        "pan/boltp:p7/bolt",
+        "pan/boltp:p8/bolt",
+        "pan/boltp:p9/bolt"
+      ],
+      "translate": [
+        "0 mm",
+        "0 mm",
+        "-419.6 mm"
+      ]
+    },
+    {
+      "instances": [
+        "wpump/bearing",
+        "wpump/gasket",
+        "wpump/housing",
+        "wpump/impeller",
+        "wpump/pulley",
+        "wpump/seal",
+        "wpump/shaft"
+      ],
+      "translate": [
+        "-676.7 mm",
+        "0 mm",
+        "0 mm"
+      ]
+    },
+    {
+      "instances": [
+        "wpb",
+        "wpbp:p2/wpb",
+        "wpbp:p3/wpb",
+        "wpbp:p4/wpb",
+        "wpbp:p5/wpb",
+        "wpbp:p6/wpb",
+        "wpbp:p7/wpb",
+        "wpbp:p8/wpb"
+      ],
+      "translate": [
+        "-778.9 mm",
+        "0 mm",
+        "0 mm"
+      ]
+    },
+    {
+      "instances": [
+        "tarm",
+        "tarmb",
+        "tbase",
+        "tpul",
+        "tpulb"
+      ],
+      "translate": [
+        "-813.4 mm",
+        "0 mm",
+        "0 mm"
+      ]
+    },
+    {
+      "instances": [
+        "crank/dhub",
+        "crank/dring",
+        "crank/drub",
+        "crank/dwash"
+      ],
+      "translate": [
+        "-929.4 mm",
+        "0 mm",
+        "0 mm"
+      ]
+    },
+    {
+      "instances": [
+        "crank/dbolt"
+      ],
+      "translate": [
+        "-1030.4 mm",
+        "0 mm",
+        "0 mm"
+      ]
+    },
+    {
+      "instances": [
+        "hptap"
+      ],
+      "translate": [
+        "0 mm",
+        "20.2 mm",
+        "35 mm"
+      ]
+    },
+    {
+      "instances": [
+        "plug1",
+        "plug2",
+        "plug3"
+      ],
+      "translate": [
+        "0 mm",
+        "116.9 mm",
+        "202.5 mm"
+      ]
+    },
+    {
+      "instances": [
+        "coverr/cap",
+        "coverr/cover",
+        "coverr/gasket",
+        "coverr/seal1",
+        "coverr/seal2",
+        "coverr/seal3"
+      ],
+      "translate": [
+        "0 mm",
+        "122.9 mm",
+        "212.9 mm"
+      ]
+    },
+    {
+      "instances": [
+        "coverr/b",
+        "coverr/bp:p10/b",
+        "coverr/bp:p2/b",
+        "coverr/bp:p3/b",
+        "coverr/bp:p4/b",
+        "coverr/bp:p5/b",
+        "coverr/bp:p6/b",
+        "coverr/bp:p7/b",
+        "coverr/bp:p8/b",
+        "coverr/bp:p9/b"
+      ],
+      "translate": [
+        "0 mm",
+        "181.1 mm",
+        "313.8 mm"
+      ]
+    },
+    {
+      "instances": [
+        "coverr/coil1",
+        "coverr/coil2",
+        "coverr/coil3"
+      ],
+      "translate": [
+        "0 mm",
+        "224.2 mm",
+        "388.4 mm"
+      ]
+    },
+    {
+      "instances": [
+        "coverr/cb1",
+        "coverr/cb2",
+        "coverr/cb3"
+      ],
+      "translate": [
+        "0 mm",
+        "255.2 mm",
+        "442.1 mm"
+      ]
+    },
+    {
+      "instances": [
+        "plug4",
+        "plug5",
+        "plug6"
+      ],
+      "translate": [
+        "0 mm",
+        "-85.9 mm",
+        "148.8 mm"
+      ]
+    },
+    {
+      "instances": [
+        "coverl/cover",
+        "coverl/gasket",
+        "coverl/pcv",
+        "coverl/seal4",
+        "coverl/seal5",
+        "coverl/seal6"
+      ],
+      "translate": [
+        "0 mm",
+        "-91.9 mm",
+        "159.2 mm"
+      ]
+    },
+    {
+      "instances": [
+        "coverl/b",
+        "coverl/bp:p2/b",
+        "coverl/bp:p3/b",
+        "coverl/bp:p4/b",
+        "coverl/bp:p5/b",
+        "coverl/bp:p6/b",
+        "coverl/bp:p7/b",
+        "coverl/bp:p8/b"
+      ],
+      "translate": [
+        "0 mm",
+        "-154.1 mm",
+        "267 mm"
+      ]
+    },
+    {
+      "instances": [
+        "coverl/coil4",
+        "coverl/coil5",
+        "coverl/coil6"
+      ],
+      "translate": [
+        "0 mm",
+        "-197.2 mm",
+        "341.6 mm"
+      ]
+    },
+    {
+      "instances": [
+        "coverl/cb4",
+        "coverl/cb5",
+        "coverl/cb6"
+      ],
+      "translate": [
+        "0 mm",
+        "-228.2 mm",
+        "395.3 mm"
+      ]
+    }
+  ]
+}

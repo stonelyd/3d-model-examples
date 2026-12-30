@@ -1,0 +1,14 @@
+{
+  "depth": {
+    "blind": "10 mm"
+  },
+  "diameter": "6.6 mm",
+  "form": "simple",
+  "format": 3,
+  "kind": "ryucad.feature",
+  "sketch": "b-sk",
+  "targets": [
+    "body"
+  ],
+  "type": "hole"
+}

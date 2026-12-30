@@ -1,0 +1,24 @@
+{
+  "format": 21,
+  "kind": "ryucad.feature",
+  "part": "compressor-wheel-r",
+  "placement": {
+    "origin": [
+      "201.5 mm",
+      "202.23420087684 mm",
+      "58 mm"
+    ],
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "z": [
+      0,
+      -1e-14,
+      1
+    ]
+  },
+  "rev": "working",
+  "type": "insert"
+}

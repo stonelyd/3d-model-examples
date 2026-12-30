@@ -1,0 +1,22 @@
+{
+  "a": {
+    "at": {
+      "feature": "face"
+    },
+    "instance": [
+      "flywheel"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "face"
+    },
+    "instance": [
+      "ringgear"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

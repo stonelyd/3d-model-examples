@@ -1,0 +1,18 @@
+{
+  "features": [
+    "body",
+    "f",
+    "nr",
+    "br",
+    "n-r",
+    "nl",
+    "bl",
+    "n-l",
+    "tk",
+    "nkr",
+    "nkl",
+    "w"
+  ],
+  "format": 1,
+  "kind": "ryucad.part"
+}

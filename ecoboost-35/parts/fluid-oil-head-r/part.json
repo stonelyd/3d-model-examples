@@ -1,0 +1,10 @@
+{
+  "features": [
+    "c",
+    "td",
+    "cbi",
+    "cbe"
+  ],
+  "format": 1,
+  "kind": "ryucad.part"
+}

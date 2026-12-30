@@ -1,0 +1,22 @@
+{
+  "features": [
+    "mot",
+    "nose-sk",
+    "nose",
+    "sol",
+    "solw",
+    "foot-sk",
+    "foot",
+    "fw",
+    "pb",
+    "b-sk",
+    "b",
+    "b-cs",
+    "sf0",
+    "sf1",
+    "foot-c",
+    "ax"
+  ],
+  "format": 1,
+  "kind": "ryucad.part"
+}

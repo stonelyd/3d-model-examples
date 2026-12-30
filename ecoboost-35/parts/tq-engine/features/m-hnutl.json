@@ -1,0 +1,22 @@
+{
+  "a": {
+    "at": {
+      "feature": "s-cs"
+    },
+    "instance": [
+      "headerl"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "seat"
+    },
+    "instance": [
+      "hnutl"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

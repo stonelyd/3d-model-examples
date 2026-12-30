@@ -1,0 +1,28 @@
+{
+  "features": [
+    "wch",
+    "weye",
+    "win",
+    "war",
+    "wor",
+    "wal",
+    "wol",
+    "wdu",
+    "wtu",
+    "wne",
+    "g0",
+    "tun",
+    "gpr",
+    "cvr",
+    "gpl",
+    "cvl",
+    "x1",
+    "xs1",
+    "x2",
+    "xs2",
+    "x3",
+    "xs3"
+  ],
+  "format": 1,
+  "kind": "ryucad.part"
+}

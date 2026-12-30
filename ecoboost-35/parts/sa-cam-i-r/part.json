@@ -1,0 +1,27 @@
+{
+  "features": [
+    "cam",
+    "stator",
+    "m-stator",
+    "rotor",
+    "m-rotor",
+    "pcover",
+    "m-pcover",
+    "pb",
+    "m-pb",
+    "pbp",
+    "cbolt",
+    "m-cbolt"
+  ],
+  "format": 3,
+  "items": {
+    "bolt-m12x30": 6,
+    "bolt-m5x12": 5,
+    "camshaft-i-r": 1,
+    "phaser-cover": 4,
+    "phaser-rotor": 3,
+    "phaser-stator-i-r": 2
+  },
+  "kind": "ryucad.part",
+  "part_kind": "assembly"
+}

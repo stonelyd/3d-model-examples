@@ -1,0 +1,25 @@
+{
+  "a": {
+    "at": {
+      "feature": "cami"
+    },
+    "instance": [
+      "headr",
+      "head"
+    ]
+  },
+  "angle": "crank / 2",
+  "b": {
+    "at": {
+      "feature": "axis"
+    },
+    "instance": [
+      "cam-ir",
+      "cam"
+    ]
+  },
+  "form": "revolute",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

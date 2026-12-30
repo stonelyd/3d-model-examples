@@ -1,0 +1,22 @@
+{
+  "a": {
+    "at": {
+      "feature": "gr0"
+    },
+    "instance": [
+      "piston"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "bot"
+    },
+    "instance": [
+      "ring1"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

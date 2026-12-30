@@ -1,0 +1,16 @@
+{
+  "form": "points",
+  "format": 24,
+  "from": "p1",
+  "instances": [
+    "imbl"
+  ],
+  "kind": "ryucad.feature",
+  "on": {
+    "feature": "ml-sk",
+    "instance": [
+      "manifold"
+    ]
+  },
+  "type": "instance_pattern"
+}

@@ -1,0 +1,22 @@
+{
+  "a": {
+    "at": {
+      "feature": "shl0"
+    },
+    "instance": [
+      "cap1"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "c"
+    },
+    "instance": [
+      "shl1"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

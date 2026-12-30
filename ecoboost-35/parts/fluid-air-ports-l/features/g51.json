@@ -1,0 +1,24 @@
+{
+  "format": 21,
+  "kind": "ryucad.feature",
+  "part": "valve-guide",
+  "placement": {
+    "origin": [
+      "154.1 mm",
+      "-103.31132507497 mm",
+      "213.940464027112 mm"
+    ],
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "z": [
+      0,
+      -0.258819045102521,
+      0.965925826289068
+    ]
+  },
+  "rev": "working",
+  "type": "insert"
+}

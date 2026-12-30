@@ -1,0 +1,24 @@
+{
+  "format": 4,
+  "kind": "ryucad.feature",
+  "part": "oil-pump-outer",
+  "pose": {
+    "origin_m": [
+      0,
+      0,
+      0.0035
+    ],
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "z": [
+      0,
+      -0.195090322016128,
+      0.98078528040323
+    ]
+  },
+  "rev": "working",
+  "type": "instance"
+}

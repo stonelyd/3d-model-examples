@@ -1,0 +1,20 @@
+{
+  "features": [
+    "b0",
+    "b1",
+    "b2",
+    "b3",
+    "gi",
+    "ge",
+    "one",
+    "t01",
+    "t00",
+    "t11",
+    "t10",
+    "e0",
+    "e1",
+    "out"
+  ],
+  "format": 1,
+  "kind": "ryucad.part"
+}

@@ -1,0 +1,26 @@
+{
+  "features": [
+    "body",
+    "cover",
+    "m-cover",
+    "outer",
+    "m-outer",
+    "plunger",
+    "m-plunger",
+    "rspring",
+    "m-rspring",
+    "rplug",
+    "m-rplug"
+  ],
+  "format": 3,
+  "items": {
+    "oil-pump-body": 1,
+    "oil-pump-cover": 2,
+    "oil-pump-outer": 3,
+    "plug-relief-m12": 6,
+    "relief-plunger": 4,
+    "relief-spring": 5
+  },
+  "kind": "ryucad.part",
+  "part_kind": "assembly"
+}

@@ -1,0 +1,32 @@
+{
+  "features": [
+    "shaft",
+    "j0",
+    "j1",
+    "j2",
+    "j3",
+    "th0",
+    "th1",
+    "nose",
+    "l11-sk",
+    "l11",
+    "l12-sk",
+    "l12",
+    "l21-sk",
+    "l21",
+    "l22-sk",
+    "l22",
+    "l31-sk",
+    "l31",
+    "l32-sk",
+    "l32",
+    "gun",
+    "bolt-sk",
+    "bolt",
+    "bolt-cs",
+    "axis",
+    "nosef"
+  ],
+  "format": 1,
+  "kind": "ryucad.part"
+}

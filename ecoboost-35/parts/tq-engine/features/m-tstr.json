@@ -1,0 +1,23 @@
+{
+  "a": {
+    "at": {
+      "feature": "st-cs"
+    },
+    "instance": [
+      "turbor",
+      "thouse"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "f"
+    },
+    "instance": [
+      "tstr"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

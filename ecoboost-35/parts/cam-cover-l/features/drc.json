@@ -1,0 +1,22 @@
+{
+  "angle": "1.5 deg",
+  "faces": [
+    {
+      "feature": "cav",
+      "name": "649daeea9f112dcf3328f8a478397a5a"
+    },
+    {
+      "feature": "cav",
+      "name": "109a7693fbeeae387ca1deadbecb30ce"
+    },
+    {
+      "feature": "cav",
+      "name": "046f681e80a4524d0460f5ea692a3e3e"
+    }
+  ],
+  "format": 18,
+  "kind": "ryucad.feature",
+  "neutral": "xy",
+  "target": "cav",
+  "type": "draft"
+}

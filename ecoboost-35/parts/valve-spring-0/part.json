@@ -1,0 +1,12 @@
+{
+  "features": [
+    "hx",
+    "prof",
+    "w",
+    "lo",
+    "hi",
+    "bot"
+  ],
+  "format": 1,
+  "kind": "ryucad.part"
+}

@@ -1,0 +1,16 @@
+{
+  "form": "points",
+  "format": 24,
+  "from": "p1",
+  "instances": [
+    "sbl"
+  ],
+  "kind": "ryucad.feature",
+  "on": {
+    "feature": "sbl-sk",
+    "instance": [
+      "block"
+    ]
+  },
+  "type": "instance_pattern"
+}

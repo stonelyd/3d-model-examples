@@ -1,0 +1,16 @@
+{
+  "form": "points",
+  "format": 24,
+  "from": "p1",
+  "instances": [
+    "tdcr"
+  ],
+  "kind": "ryucad.feature",
+  "on": {
+    "feature": "b1-sk",
+    "instance": [
+      "tdrainr"
+    ]
+  },
+  "type": "instance_pattern"
+}

@@ -1,0 +1,22 @@
+{
+  "a": {
+    "at": {
+      "feature": "b-cs"
+    },
+    "instance": [
+      "cap-e2"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "seat"
+    },
+    "instance": [
+      "cb-e2"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

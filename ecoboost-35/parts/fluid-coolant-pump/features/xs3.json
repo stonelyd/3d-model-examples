@@ -1,0 +1,10 @@
+{
+  "format": 21,
+  "kind": "ryucad.feature",
+  "op": "subtract",
+  "target": "wch",
+  "tools": [
+    "x3/body"
+  ],
+  "type": "boolean"
+}

@@ -1,0 +1,30 @@
+{
+  "format": 3,
+  "kind": "ryucad.feature",
+  "operation": "cut",
+  "params": {
+    "height": "5 mm",
+    "radius": "14.2 mm"
+  },
+  "placement": {
+    "origin": [
+      "161.5 mm",
+      "36.035615046504 mm",
+      "55.500745219974 mm"
+    ],
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "z": [
+      0,
+      0.258819045102521,
+      0.965925826289068
+    ]
+  },
+  "targets": [
+    "body"
+  ],
+  "type": "cylinder"
+}

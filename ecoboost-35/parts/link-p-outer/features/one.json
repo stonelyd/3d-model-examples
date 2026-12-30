@@ -1,0 +1,12 @@
+{
+  "format": 3,
+  "kind": "ryucad.feature",
+  "op": "unite",
+  "target": "pl0",
+  "tools": [
+    "pin0",
+    "pin1",
+    "pl1"
+  ],
+  "type": "boolean"
+}

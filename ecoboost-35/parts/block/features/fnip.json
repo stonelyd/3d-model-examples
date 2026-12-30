@@ -1,0 +1,22 @@
+{
+  "bottom": {
+    "drill": "118 deg"
+  },
+  "depth": {
+    "blind": "17 mm"
+  },
+  "form": "simple",
+  "format": 23,
+  "kind": "ryucad.feature",
+  "sketch": "fnip-sk",
+  "targets": [
+    "case"
+  ],
+  "thread": {
+    "depth": "15 mm",
+    "pitch": "1.5 mm",
+    "size": "M20",
+    "standard": "iso_metric"
+  },
+  "type": "hole"
+}

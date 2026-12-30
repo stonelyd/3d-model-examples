@@ -1,0 +1,22 @@
+{
+  "a": {
+    "at": {
+      "feature": "joint"
+    },
+    "instance": [
+      "rod"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "joint"
+    },
+    "instance": [
+      "cap"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

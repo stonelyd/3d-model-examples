@@ -1,0 +1,14 @@
+{
+  "features": [
+    "body-sk",
+    "body",
+    "lug",
+    "slit",
+    "bh",
+    "j",
+    "b",
+    "nt"
+  ],
+  "format": 1,
+  "kind": "ryucad.part"
+}

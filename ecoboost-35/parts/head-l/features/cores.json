@@ -1,0 +1,23 @@
+{
+  "format": 21,
+  "kind": "ryucad.feature",
+  "op": "subtract",
+  "target": "body",
+  "tools": [
+    "n-port-i-l/p41",
+    "n-port-i-l/p42",
+    "n-port-i-l/p51",
+    "n-port-i-l/p52",
+    "n-port-i-l/p61",
+    "n-port-i-l/p62",
+    "n-port-e-l/p41",
+    "n-port-e-l/p42",
+    "n-port-e-l/p51",
+    "n-port-e-l/p52",
+    "n-port-e-l/p61",
+    "n-port-e-l/p62",
+    "n-water-l/b0",
+    "n-oil-l/gi"
+  ],
+  "type": "boolean"
+}

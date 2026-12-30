@@ -1,0 +1,27 @@
+{
+  "format": 7,
+  "kind": "ryucad.feature",
+  "segments": [
+    {
+      "entity": "l",
+      "feature": "w-p0"
+    },
+    {
+      "entity": "l",
+      "feature": "w-p1"
+    },
+    {
+      "entity": "l",
+      "feature": "w-p2"
+    },
+    {
+      "entity": "l",
+      "feature": "w-p3"
+    },
+    {
+      "entity": "l",
+      "feature": "w-p4"
+    }
+  ],
+  "type": "path"
+}

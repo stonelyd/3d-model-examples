@@ -1,0 +1,30 @@
+{
+  "format": 3,
+  "kind": "ryucad.feature",
+  "operation": "join",
+  "params": {
+    "height": "1.5 mm",
+    "radius": "12 mm"
+  },
+  "placement": {
+    "origin": [
+      "125.5 mm",
+      "185.040625842204 mm",
+      "192.49976542304 mm"
+    ],
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "z": [
+      0,
+      0.866025403784434,
+      -0.500000000000008
+    ]
+  },
+  "targets": [
+    "balli"
+  ],
+  "type": "cylinder"
+}

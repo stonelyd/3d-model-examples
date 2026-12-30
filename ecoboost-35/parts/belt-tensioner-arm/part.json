@@ -1,0 +1,16 @@
+{
+  "features": [
+    "body-sk",
+    "body",
+    "bs",
+    "b",
+    "h-sk",
+    "h",
+    "h-cs",
+    "back",
+    "bolt",
+    "pul"
+  ],
+  "format": 1,
+  "kind": "ryucad.part"
+}

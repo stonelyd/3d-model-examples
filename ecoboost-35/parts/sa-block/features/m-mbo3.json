@@ -1,0 +1,22 @@
+{
+  "a": {
+    "at": {
+      "feature": "vout-cs"
+    },
+    "instance": [
+      "cap3"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "seat"
+    },
+    "instance": [
+      "mbo3"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

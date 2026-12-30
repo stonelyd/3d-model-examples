@@ -1,0 +1,29 @@
+{
+  "a": {
+    "at": {
+      "feature": "top"
+    },
+    "instance": [
+      "tbody"
+    ],
+    "offset": {
+      "origin": [
+        "0 mm",
+        "0 mm",
+        "2 mm"
+      ]
+    }
+  },
+  "b": {
+    "at": {
+      "feature": "m"
+    },
+    "instance": [
+      "hcold1"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

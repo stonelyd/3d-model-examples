@@ -1,0 +1,15 @@
+{
+  "format": 3,
+  "kind": "ryucad.feature",
+  "op": "unite",
+  "target": "hub",
+  "tools": [
+    "fb0",
+    "fb1",
+    "fb2",
+    "fb3",
+    "fb4",
+    "fb5"
+  ],
+  "type": "boolean"
+}

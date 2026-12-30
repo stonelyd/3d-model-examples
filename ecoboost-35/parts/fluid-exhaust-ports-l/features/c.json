@@ -1,0 +1,24 @@
+{
+  "format": 21,
+  "kind": "ryucad.feature",
+  "part": "core-port-e-l",
+  "placement": {
+    "origin": [
+      "0 mm",
+      "-114.115 mm",
+      "197.652977905722 mm"
+    ],
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "z": [
+      0,
+      -0.5,
+      0.866025403784439
+    ]
+  },
+  "rev": "working",
+  "type": "insert"
+}

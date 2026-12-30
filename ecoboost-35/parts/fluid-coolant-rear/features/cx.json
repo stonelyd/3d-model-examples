@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "kind": "ryucad.feature",
+  "params": {
+    "height": "262.23 mm",
+    "radius": "9 mm"
+  },
+  "placement": {
+    "origin": [
+      "371 mm",
+      "-131.115 mm",
+      "227.097841634393 mm"
+    ],
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "z": [
+      0,
+      1,
+      0
+    ]
+  },
+  "type": "cylinder"
+}

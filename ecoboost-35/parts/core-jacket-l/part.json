@@ -1,0 +1,15 @@
+{
+  "features": [
+    "o0",
+    "o1",
+    "o2",
+    "i0",
+    "i1",
+    "i2",
+    "w0",
+    "w1",
+    "port"
+  ],
+  "format": 1,
+  "kind": "ryucad.part"
+}

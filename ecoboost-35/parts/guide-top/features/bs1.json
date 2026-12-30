@@ -1,0 +1,30 @@
+{
+  "format": 3,
+  "kind": "ryucad.feature",
+  "operation": "join",
+  "params": {
+    "height": "21 mm",
+    "radius": "6.5 mm"
+  },
+  "placement": {
+    "origin": [
+      "-55 mm",
+      "-59.928031414596 mm",
+      "366.722727854297 mm"
+    ],
+    "x": [
+      0,
+      1,
+      0
+    ],
+    "z": [
+      1,
+      0,
+      0
+    ]
+  },
+  "targets": [
+    "shoe"
+  ],
+  "type": "cylinder"
+}

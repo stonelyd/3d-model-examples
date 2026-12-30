@@ -1,0 +1,22 @@
+{
+  "a": {
+    "at": {
+      "feature": "keyseat"
+    },
+    "instance": [
+      "crank"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "s"
+    },
+    "instance": [
+      "key"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

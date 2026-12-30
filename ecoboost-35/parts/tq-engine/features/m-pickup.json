@@ -1,0 +1,23 @@
+{
+  "a": {
+    "at": {
+      "feature": "suction"
+    },
+    "instance": [
+      "oilpump",
+      "body"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "f"
+    },
+    "instance": [
+      "pickup"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

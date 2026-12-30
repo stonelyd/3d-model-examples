@@ -1,0 +1,43 @@
+{
+  "format": 7,
+  "kind": "ryucad.feature",
+  "segments": [
+    {
+      "entity": "l",
+      "feature": "b-p0"
+    },
+    {
+      "entity": "l",
+      "feature": "b-p1"
+    },
+    {
+      "entity": "l",
+      "feature": "b-p2"
+    },
+    {
+      "entity": "l",
+      "feature": "b-p3"
+    },
+    {
+      "entity": "l",
+      "feature": "b-p4"
+    },
+    {
+      "entity": "l",
+      "feature": "b-p5"
+    },
+    {
+      "entity": "l",
+      "feature": "b-p6"
+    },
+    {
+      "entity": "l",
+      "feature": "b-p7"
+    },
+    {
+      "entity": "l",
+      "feature": "b-p8"
+    }
+  ],
+  "type": "path"
+}

@@ -1,0 +1,22 @@
+{
+  "a": {
+    "at": {
+      "feature": "w"
+    },
+    "instance": [
+      "railr"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "w"
+    },
+    "instance": [
+      "fpipep"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

@@ -1,0 +1,24 @@
+{
+  "format": 4,
+  "kind": "ryucad.feature",
+  "part": "tensioner-plunger",
+  "pose": {
+    "origin_m": [
+      -0.047,
+      0.11410780443545901,
+      0.125058423133755
+    ],
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "z": [
+      0,
+      -0.956304755963036,
+      0.292371704722737
+    ]
+  },
+  "rev": "working",
+  "type": "instance"
+}

@@ -1,0 +1,42 @@
+{
+  "features": [
+    "cover",
+    "gasket",
+    "m-gasket",
+    "seal1",
+    "m-seal1",
+    "coil1",
+    "m-coil1",
+    "cb1",
+    "m-cb1",
+    "seal2",
+    "m-seal2",
+    "coil2",
+    "m-coil2",
+    "cb2",
+    "m-cb2",
+    "seal3",
+    "m-seal3",
+    "coil3",
+    "m-coil3",
+    "cb3",
+    "m-cb3",
+    "b",
+    "m-b",
+    "bp",
+    "cap",
+    "m-cap"
+  ],
+  "format": 3,
+  "items": {
+    "bolt-m6x16": 5,
+    "bolt-m6x18": 6,
+    "cam-cover-gasket-r": 2,
+    "cam-cover-r": 1,
+    "ignition-coil": 4,
+    "oil-filler-cap": 7,
+    "plug-tube-seal": 3
+  },
+  "kind": "ryucad.part",
+  "part_kind": "assembly"
+}

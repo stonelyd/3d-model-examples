@@ -1,0 +1,14 @@
+{
+  "depth": {
+    "blind": "14 mm"
+  },
+  "diameter": "13 mm",
+  "form": "simple",
+  "format": 3,
+  "kind": "ryucad.feature",
+  "sketch": "iso-sk",
+  "targets": [
+    "pl"
+  ],
+  "type": "hole"
+}

@@ -1,0 +1,28 @@
+{
+  "format": 3,
+  "groups": [
+    {
+      "edges": [
+        {
+          "feature": "cav",
+          "name": "372c5588f42f76098270c93f5cec8f2c"
+        },
+        {
+          "feature": "cav",
+          "name": "0739ede41829271851222a8f21ad2eb1"
+        },
+        {
+          "feature": "cav",
+          "name": "886b5998d92581dd3e1608bdee4dcc40"
+        },
+        {
+          "feature": "cav",
+          "name": "faaad963456070b560a9ec5e7c24d64b"
+        }
+      ],
+      "radius": "8 mm"
+    }
+  ],
+  "kind": "ryucad.feature",
+  "type": "fillet"
+}

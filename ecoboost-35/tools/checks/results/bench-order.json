@@ -1,0 +1,368 @@
+[
+ [
+  "head-r",
+  "Head casting",
+  "not checked: first part",
+  1
+ ],
+ [
+  "head-r",
+  "Valve seats, pressed in from the chamber",
+  "free",
+  12
+ ],
+ [
+  "head-r",
+  "Valve guides, pressed in",
+  "free",
+  12
+ ],
+ [
+  "head-r",
+  "Plug tubes",
+  "free",
+  3
+ ],
+ [
+  "head-r",
+  "Spring seats",
+  "free",
+  12
+ ],
+ [
+  "head-r",
+  "Stem seals on the guides",
+  "free",
+  12
+ ],
+ [
+  "head-r",
+  "Valves from the chamber",
+  "free",
+  12
+ ],
+ [
+  "head-r",
+  "Springs",
+  "free",
+  12
+ ],
+ [
+  "head-r",
+  "Spring retainers",
+  "free",
+  12
+ ],
+ [
+  "head-r",
+  "Keepers",
+  "not checked: fitted open or compressed",
+  24
+ ],
+ [
+  "head-r",
+  "Buckets",
+  "free",
+  12
+ ],
+ [
+  "head-r",
+  "Front cam towers",
+  "free",
+  2
+ ],
+ [
+  "head-l",
+  "Head casting",
+  "not checked: first part",
+  1
+ ],
+ [
+  "head-l",
+  "Valve seats, pressed in from the chamber",
+  "free",
+  12
+ ],
+ [
+  "head-l",
+  "Valve guides, pressed in",
+  "free",
+  12
+ ],
+ [
+  "head-l",
+  "Plug tubes",
+  "free",
+  3
+ ],
+ [
+  "head-l",
+  "Spring seats",
+  "free",
+  12
+ ],
+ [
+  "head-l",
+  "Stem seals on the guides",
+  "free",
+  12
+ ],
+ [
+  "head-l",
+  "Valves from the chamber",
+  "free",
+  12
+ ],
+ [
+  "head-l",
+  "Springs",
+  "free",
+  12
+ ],
+ [
+  "head-l",
+  "Spring retainers",
+  "free",
+  12
+ ],
+ [
+  "head-l",
+  "Keepers",
+  "not checked: fitted open or compressed",
+  24
+ ],
+ [
+  "head-l",
+  "Buckets",
+  "free",
+  12
+ ],
+ [
+  "head-l",
+  "Front cam towers",
+  "free",
+  2
+ ],
+ [
+  "piston",
+  "Piston",
+  "not checked: first part",
+  1
+ ],
+ [
+  "piston",
+  "Rod with its bush, up into the piston",
+  "free",
+  2
+ ],
+ [
+  "piston",
+  "Wrist pin",
+  "free",
+  1
+ ],
+ [
+  "piston",
+  "Clips",
+  "not checked: fitted open or compressed",
+  2
+ ],
+ [
+  "piston",
+  "Rings",
+  "not checked: fitted open or compressed",
+  3
+ ],
+ [
+  "turbo-r",
+  "Centre housing",
+  "not checked: first part",
+  1
+ ],
+ [
+  "turbo-r",
+  "Journal bearings",
+  "not checked: one in from each side, see the next two",
+  2
+ ],
+ [
+  "turbo-r",
+  "Turbine wheel and shaft",
+  "free",
+  1
+ ],
+ [
+  "turbo-r",
+  "Thrust collar and thrust bearing",
+  "free",
+  2
+ ],
+ [
+  "turbo-r",
+  "Seal plate",
+  "free",
+  1
+ ],
+ [
+  "turbo-r",
+  "Compressor wheel",
+  "free",
+  1
+ ],
+ [
+  "turbo-r",
+  "Compressor nut",
+  "free",
+  1
+ ],
+ [
+  "turbo-r",
+  "Turbine housing with the wastegate built in",
+  "free",
+  4
+ ],
+ [
+  "turbo-r",
+  "Compressor housing",
+  "free",
+  1
+ ],
+ [
+  "turbo-r",
+  "V-bands",
+  "not checked: fitted open or compressed",
+  6
+ ],
+ [
+  "turbo-l",
+  "Centre housing",
+  "not checked: first part",
+  1
+ ],
+ [
+  "turbo-l",
+  "Journal bearings",
+  "not checked: one in from each side, see the next two",
+  2
+ ],
+ [
+  "turbo-l",
+  "Turbine wheel and shaft",
+  "free",
+  1
+ ],
+ [
+  "turbo-l",
+  "Thrust collar and thrust bearing",
+  "free",
+  2
+ ],
+ [
+  "turbo-l",
+  "Seal plate",
+  "free",
+  1
+ ],
+ [
+  "turbo-l",
+  "Compressor wheel",
+  "free",
+  1
+ ],
+ [
+  "turbo-l",
+  "Compressor nut",
+  "free",
+  1
+ ],
+ [
+  "turbo-l",
+  "Turbine housing with the wastegate built in",
+  "free",
+  4
+ ],
+ [
+  "turbo-l",
+  "Compressor housing",
+  "free",
+  1
+ ],
+ [
+  "turbo-l",
+  "V-bands",
+  "not checked: fitted open or compressed",
+  6
+ ],
+ [
+  "oil-pump",
+  "Pump body",
+  "not checked: first part",
+  1
+ ],
+ [
+  "oil-pump",
+  "Outer rotor",
+  "free",
+  1
+ ],
+ [
+  "oil-pump",
+  "Cover",
+  "free",
+  1
+ ],
+ [
+  "oil-pump",
+  "Relief plunger",
+  "free",
+  1
+ ],
+ [
+  "oil-pump",
+  "Relief spring",
+  "free",
+  1
+ ],
+ [
+  "oil-pump",
+  "Relief plug",
+  "free",
+  1
+ ],
+ [
+  "water-pump",
+  "Housing",
+  "not checked: first part",
+  1
+ ],
+ [
+  "water-pump",
+  "Bearing with shaft, from the front",
+  "free",
+  2
+ ],
+ [
+  "water-pump",
+  "Seal",
+  "free",
+  1
+ ],
+ [
+  "water-pump",
+  "Impeller",
+  "free",
+  1
+ ],
+ [
+  "water-pump",
+  "Pulley",
+  "free",
+  1
+ ],
+ [
+  "water-pump",
+  "Gasket",
+  "free",
+  1
+ ]
+]

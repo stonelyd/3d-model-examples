@@ -1,0 +1,12 @@
+{
+  "angle": "full",
+  "axis": "axis",
+  "format": 21,
+  "kind": "ryucad.feature",
+  "operation": "join",
+  "sketch": "el-sk",
+  "targets": [
+    "c/gal"
+  ],
+  "type": "revolve"
+}

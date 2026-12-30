@@ -1,0 +1,8 @@
+{
+  "angle": "320 deg",
+  "axis": "axis",
+  "format": 2,
+  "kind": "ryucad.feature",
+  "sketch": "body-sk",
+  "type": "revolve"
+}

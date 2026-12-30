@@ -1,0 +1,17 @@
+{
+  "features": [
+    "body-sk",
+    "body",
+    "m0",
+    "m1",
+    "m2",
+    "m3",
+    "r0",
+    "r1",
+    "r2",
+    "in",
+    "out"
+  ],
+  "format": 1,
+  "kind": "ryucad.part"
+}

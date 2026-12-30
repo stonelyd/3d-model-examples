@@ -1,0 +1,33 @@
+{
+  "features": [
+    "hub-sk",
+    "hub",
+    "tb0-sk",
+    "tb0",
+    "tb1-sk",
+    "tb1",
+    "tb2-sk",
+    "tb2",
+    "tb3-sk",
+    "tb3",
+    "tb4-sk",
+    "tb4",
+    "tb5-sk",
+    "tb5",
+    "tb6-sk",
+    "tb6",
+    "tb7-sk",
+    "tb7",
+    "tb8-sk",
+    "tb8",
+    "tb9-sk",
+    "tb9",
+    "tb10-sk",
+    "tb10",
+    "tip-sk",
+    "tip",
+    "ax"
+  ],
+  "format": 1,
+  "kind": "ryucad.part"
+}

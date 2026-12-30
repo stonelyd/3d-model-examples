@@ -1,0 +1,22 @@
+{
+  "a": {
+    "at": {
+      "feature": "c0"
+    },
+    "instance": [
+      "hcold2"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "m"
+    },
+    "instance": [
+      "hcold2c0"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

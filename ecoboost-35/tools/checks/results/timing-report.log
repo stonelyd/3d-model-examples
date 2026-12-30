@@ -1,0 +1,16 @@
+144 crank angles, every 5 deg, 0 to 715
+  cam-el: turns 357.500 deg while the crank parameter goes 715 deg, ratio 2.000000
+  cam-er: turns 357.500 deg while the crank parameter goes 715 deg, ratio 2.000000
+  cam-il: turns 357.500 deg while the crank parameter goes 715 deg, ratio 2.000000
+  cam-ir: turns 357.500 deg while the crank parameter goes 715 deg, ratio 2.000000
+  crank: turns 715.000 deg while the crank parameter goes 715 deg, ratio 1.000000
+cyl  piston TDC (firing)  piston TDC (overlap)  stroke mm   exh opens closes peak  lift   int opens closes peak  lift
+1        0                  360                86.700    139.9  356.1  248.0  8.607    361.3  578.7  470.0  9.010
+2      240                  600                86.700    379.9  596.1  488.0  8.607    601.3   98.7  710.0  9.010
+3      480                  120                86.700    619.9  116.1    8.0  8.607    121.3  338.7  230.0  9.010
+4      120                  480                86.700    259.9  476.1  368.0  8.607    481.3  698.7  590.0  9.010
+5      360                    0                86.700    499.9  716.1  608.0  8.607      1.3  218.7  110.0  9.010
+6      600                  240                86.700     19.9  236.1  128.0  8.607    241.3  458.7  350.0  9.010
+firing order from the poses: 1-4-2-5-3-6  spec: 1-4-2-5-3-6  intervals [120, 120, 120, 120, 120]
+events at 1 mm lift, crank degrees; intake peak after overlap TDC 110.0 design
+piston-to-valve, ryucad clearance: {'valvee11': (3.701, 356.0), 'valvee12': (3.699, 356.0), 'valvee41': (3.699, 356.0), 'valvee42': (3.701, 356.0), 'valvei11': (4.138, 364.0), 'valvei12': (4.138, 364.0), 'valvei41': (4.138, 364.0), 'valvei42': (4.138, 364.0)} over 340.0 to 380.0

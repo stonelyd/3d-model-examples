@@ -1,0 +1,11 @@
+{
+  "features": [
+    "eye",
+    "rod",
+    "pl",
+    "h",
+    "pin"
+  ],
+  "format": 1,
+  "kind": "ryucad.part"
+}

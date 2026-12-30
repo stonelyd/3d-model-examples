@@ -1,0 +1,11 @@
+{
+  "features": [
+    "hx-sk",
+    "hx",
+    "fl-sk",
+    "fl",
+    "seat"
+  ],
+  "format": 1,
+  "kind": "ryucad.part"
+}

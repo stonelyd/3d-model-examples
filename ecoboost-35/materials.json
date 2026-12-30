@@ -1,0 +1,342 @@
+{
+  "format": 1,
+  "kind": "ryucad.materials",
+  "materials": {
+    "ADC12": {
+      "colour": "#c9ced3",
+      "density": "2740 kg/m^3"
+    },
+    "AL-2618-T6": {
+      "colour": "#d0d4d8",
+      "density": "2700 kg/m^3"
+    },
+    "AL-319-T6": {
+      "colour": "#d0d4d8",
+      "density": "2700 kg/m^3"
+    },
+    "AL-319-T7": {
+      "colour": "#d0d4d8",
+      "density": "2700 kg/m^3"
+    },
+    "AL-354-T6": {
+      "colour": "#d0d4d8",
+      "density": "2700 kg/m^3"
+    },
+    "AL-356-T6": {
+      "colour": "#d0d4d8",
+      "density": "2700 kg/m^3"
+    },
+    "AL-380": {
+      "colour": "#d0d4d8",
+      "density": "2700 kg/m^3"
+    },
+    "AL-380 / copper / steel": {
+      "colour": "#b9bec4",
+      "density": "4500 kg/m^3"
+    },
+    "AL-380 / spring steel": {
+      "colour": "#b9bec4",
+      "density": "3600 kg/m^3"
+    },
+    "AL-4032-T6": {
+      "colour": "#d0d4d8",
+      "density": "2700 kg/m^3"
+    },
+    "Air": {
+      "colour": "#4c9be8",
+      "density": "1 kg/m^3"
+    },
+    "Aluminium": {
+      "colour": "#c4cad0",
+      "density": "2700 kg/m^3"
+    },
+    "Aluminium 3003": {
+      "colour": "#c4cad0",
+      "density": "2700 kg/m^3"
+    },
+    "Aluminium 5052": {
+      "colour": "#c4cad0",
+      "density": "2700 kg/m^3"
+    },
+    "Aluminium 6061": {
+      "colour": "#c4cad0",
+      "density": "2700 kg/m^3"
+    },
+    "Bearing steel": {
+      "colour": "#9aa1a9",
+      "density": "7800 kg/m^3"
+    },
+    "Bronze": {
+      "colour": "#b98b45",
+      "density": "8700 kg/m^3"
+    },
+    "Cast iron": {
+      "colour": "#6a6d72",
+      "density": "7200 kg/m^3"
+    },
+    "Cellulose / steel": {
+      "colour": "#d8c48f",
+      "density": "900 kg/m^3"
+    },
+    "Chilled iron": {
+      "colour": "#7d8187",
+      "density": "7200 kg/m^3"
+    },
+    "Cobalt alloy": {
+      "colour": "#8d8f96",
+      "density": "8400 kg/m^3"
+    },
+    "Coolant": {
+      "colour": "#2fae66",
+      "density": "1070 kg/m^3"
+    },
+    "Crankcase gas": {
+      "colour": "#9b6fc4",
+      "density": "1 kg/m^3"
+    },
+    "CuSn8": {
+      "colour": "#b98b45",
+      "density": "8800 kg/m^3"
+    },
+    "D5S ductile iron": {
+      "colour": "#7a6a5e",
+      "density": "7600 kg/m^3"
+    },
+    "Ductile iron": {
+      "colour": "#6a6d72",
+      "density": "7100 kg/m^3"
+    },
+    "EPDM": {
+      "colour": "#202326",
+      "density": "1200 kg/m^3"
+    },
+    "EPDM / aramid": {
+      "colour": "#202326",
+      "density": "1200 kg/m^3"
+    },
+    "Engine oil": {
+      "colour": "#d99a1c",
+      "density": "850 kg/m^3"
+    },
+    "Exhaust gas": {
+      "colour": "#d9572b",
+      "density": "1 kg/m^3"
+    },
+    "FKM / steel": {
+      "colour": "#5b4636",
+      "density": "4000 kg/m^3"
+    },
+    "Grey iron": {
+      "colour": "#66696e",
+      "density": "7150 kg/m^3"
+    },
+    "Inconel 713C": {
+      "colour": "#a08f7c",
+      "density": "7910 kg/m^3"
+    },
+    "Inconel 713C / steel": {
+      "colour": "#a08f7c",
+      "density": "7910 kg/m^3"
+    },
+    "Leaded bronze": {
+      "colour": "#b98b45",
+      "density": "8900 kg/m^3"
+    },
+    "NBR": {
+      "colour": "#24272b",
+      "density": "1250 kg/m^3"
+    },
+    "NBR / PVC": {
+      "colour": "#24272b",
+      "density": "1250 kg/m^3"
+    },
+    "Natural rubber / steel": {
+      "colour": "#24272b",
+      "density": "2500 kg/m^3"
+    },
+    "PA66 / FKM bead": {
+      "colour": "#2f3338",
+      "density": "1400 kg/m^3"
+    },
+    "PA66 / bearing steel": {
+      "colour": "#33373c",
+      "density": "3000 kg/m^3"
+    },
+    "PA66-GF, aluminium core": {
+      "colour": "#33373c",
+      "density": "1900 kg/m^3"
+    },
+    "PA66-GF, steel": {
+      "colour": "#2f3338",
+      "density": "1400 kg/m^3"
+    },
+    "PA66-GF, steel core": {
+      "colour": "#2f3338",
+      "density": "1400 kg/m^3"
+    },
+    "PA66-GF30": {
+      "colour": "#2f3338",
+      "density": "1400 kg/m^3"
+    },
+    "PBT / copper / silicone": {
+      "colour": "#2f3338",
+      "density": "2500 kg/m^3"
+    },
+    "PPS-GF40": {
+      "colour": "#33373c",
+      "density": "1650 kg/m^3"
+    },
+    "SiC / carbon / steel": {
+      "colour": "#4a4d52",
+      "density": "4000 kg/m^3"
+    },
+    "Silicone rubber": {
+      "colour": "#3b5f8f",
+      "density": "1200 kg/m^3"
+    },
+    "Silicone, 4 ply": {
+      "colour": "#274b7a",
+      "density": "1250 kg/m^3"
+    },
+    "Sintered steel": {
+      "colour": "#8a8580",
+      "density": "6900 kg/m^3"
+    },
+    "Spring steel": {
+      "colour": "#5f7388",
+      "density": "7850 kg/m^3"
+    },
+    "Spring steel, CrSi": {
+      "colour": "#5f7388",
+      "density": "7850 kg/m^3"
+    },
+    "Stainless": {
+      "colour": "#b7bbc0",
+      "density": "7900 kg/m^3"
+    },
+    "Stainless / brass / wax": {
+      "colour": "#c0a050",
+      "density": "7900 kg/m^3"
+    },
+    "Stainless / graphite, MLS": {
+      "colour": "#b7bbc0",
+      "density": "7900 kg/m^3"
+    },
+    "Stainless / steel": {
+      "colour": "#b7bbc0",
+      "density": "7900 kg/m^3"
+    },
+    "Stainless 304": {
+      "colour": "#b7bbc0",
+      "density": "7900 kg/m^3"
+    },
+    "Stainless 321": {
+      "colour": "#b89a78",
+      "density": "7900 kg/m^3"
+    },
+    "Stainless 409": {
+      "colour": "#a9917a",
+      "density": "7700 kg/m^3"
+    },
+    "Stainless, MLS": {
+      "colour": "#b7bbc0",
+      "density": "7900 kg/m^3"
+    },
+    "Steel": {
+      "colour": "#8a919a",
+      "density": "7850 kg/m^3"
+    },
+    "Steel / AL-380 / copper": {
+      "colour": "#7d838b",
+      "density": "5500 kg/m^3"
+    },
+    "Steel / Al-Sn": {
+      "colour": "#c2b9a5",
+      "density": "7000 kg/m^3"
+    },
+    "Steel / FKM": {
+      "colour": "#5b4636",
+      "density": "4000 kg/m^3"
+    },
+    "Steel / PBT": {
+      "colour": "#8a919a",
+      "density": "7850 kg/m^3"
+    },
+    "Steel / alumina": {
+      "colour": "#e4e2da",
+      "density": "6000 kg/m^3"
+    },
+    "Steel / brass": {
+      "colour": "#c0a050",
+      "density": "7900 kg/m^3"
+    },
+    "Steel / copper": {
+      "colour": "#8a919a",
+      "density": "7850 kg/m^3"
+    },
+    "Steel 10": {
+      "colour": "#8a919a",
+      "density": "7850 kg/m^3"
+    },
+    "Steel 10.9": {
+      "colour": "#4a5057",
+      "density": "7850 kg/m^3"
+    },
+    "Steel 1045": {
+      "colour": "#8a919a",
+      "density": "7850 kg/m^3"
+    },
+    "Steel 12.9": {
+      "colour": "#3f444a",
+      "density": "7850 kg/m^3"
+    },
+    "Steel 1548": {
+      "colour": "#8a919a",
+      "density": "7850 kg/m^3"
+    },
+    "Steel 16MnCr5": {
+      "colour": "#8a919a",
+      "density": "7850 kg/m^3"
+    },
+    "Steel A286": {
+      "colour": "#8a919a",
+      "density": "7850 kg/m^3"
+    },
+    "Steel C70S6": {
+      "colour": "#8a919a",
+      "density": "7850 kg/m^3"
+    },
+    "Steel X45CrSi9-3": {
+      "colour": "#8a919a",
+      "density": "7850 kg/m^3"
+    },
+    "Steel X50CrMnNiNbN21-9": {
+      "colour": "#8a919a",
+      "density": "7850 kg/m^3"
+    },
+    "Steel, carburised, DLC": {
+      "colour": "#8a919a",
+      "density": "7850 kg/m^3"
+    },
+    "Steel, case hardened": {
+      "colour": "#8a919a",
+      "density": "7850 kg/m^3"
+    },
+    "Steel, crimped": {
+      "colour": "#8a919a",
+      "density": "7850 kg/m^3"
+    },
+    "Steel, hardened": {
+      "colour": "#8a919a",
+      "density": "7850 kg/m^3"
+    },
+    "Steel, nitrided": {
+      "colour": "#747b84",
+      "density": "7850 kg/m^3"
+    },
+    "Steel, zinc plated": {
+      "colour": "#8a919a",
+      "density": "7850 kg/m^3"
+    }
+  }
+}

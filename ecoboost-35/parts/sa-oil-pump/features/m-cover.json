@@ -1,0 +1,22 @@
+{
+  "a": {
+    "at": {
+      "feature": "front"
+    },
+    "instance": [
+      "body"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "back"
+    },
+    "instance": [
+      "cover"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

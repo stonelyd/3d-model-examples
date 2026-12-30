@@ -1,0 +1,24 @@
+{
+  "format": 4,
+  "kind": "ryucad.feature",
+  "part": "link-p-outer",
+  "pose": {
+    "origin_m": [
+      -0.054,
+      -0.119561205529107,
+      0.3797227381479226
+    ],
+    "x": [
+      0,
+      -1,
+      0
+    ],
+    "z": [
+      1,
+      0,
+      0
+    ]
+  },
+  "rev": "working",
+  "type": "instance"
+}

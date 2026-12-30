@@ -1,0 +1,17 @@
+{
+  "features": [
+    "can",
+    "gasket",
+    "m-gasket",
+    "element",
+    "m-element"
+  ],
+  "format": 3,
+  "items": {
+    "oil-filter-can": 1,
+    "oil-filter-element": 3,
+    "oil-filter-gasket": 2
+  },
+  "kind": "ryucad.part",
+  "part_kind": "assembly"
+}

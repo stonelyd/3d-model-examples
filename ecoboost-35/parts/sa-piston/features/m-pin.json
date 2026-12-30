@@ -1,0 +1,22 @@
+{
+  "a": {
+    "at": {
+      "feature": "pin-c"
+    },
+    "instance": [
+      "piston"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "c"
+    },
+    "instance": [
+      "pin"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

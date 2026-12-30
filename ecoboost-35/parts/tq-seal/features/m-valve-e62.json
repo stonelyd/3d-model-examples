@@ -1,0 +1,25 @@
+{
+  "a": {
+    "at": {
+      "feature": "ve62"
+    },
+    "instance": [
+      "headl",
+      "head"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "face"
+    },
+    "instance": [
+      "valve-e62",
+      "valve"
+    ]
+  },
+  "distance": "0 mm",
+  "form": "slider",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

@@ -1,0 +1,12 @@
+{
+  "features": [
+    "body-sk",
+    "body",
+    "slot-sk",
+    "slot",
+    "gap",
+    "bot"
+  ],
+  "format": 1,
+  "kind": "ryucad.part"
+}

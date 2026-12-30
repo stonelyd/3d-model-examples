@@ -1,0 +1,22 @@
+{
+  "a": {
+    "at": {
+      "feature": "face"
+    },
+    "instance": [
+      "valve"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "face2"
+    },
+    "instance": [
+      "keeper2"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

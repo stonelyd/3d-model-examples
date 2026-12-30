@@ -1,0 +1,10 @@
+{
+  "format": 21,
+  "kind": "ryucad.feature",
+  "op": "unite",
+  "target": "dlv",
+  "tools": [
+    "c/feed"
+  ],
+  "type": "boolean"
+}

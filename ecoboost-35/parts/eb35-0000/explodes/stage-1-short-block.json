@@ -1,0 +1,376 @@
+{
+  "format": 1,
+  "kind": "ryucad.explode",
+  "steps": [
+    {
+      "instances": [
+        "block/shu1",
+        "block/shu2",
+        "block/shu3",
+        "block/shu4",
+        "block/thu0",
+        "block/thu1"
+      ],
+      "translate": [
+        "0 mm",
+        "0 mm",
+        "-146 mm"
+      ]
+    },
+    {
+      "instances": [
+        "crank/crank"
+      ],
+      "translate": [
+        "0 mm",
+        "0 mm",
+        "-251 mm"
+      ]
+    },
+    {
+      "instances": [
+        "block/cap1",
+        "block/cap2",
+        "block/cap3",
+        "block/cap4",
+        "block/shl1",
+        "block/shl2",
+        "block/shl3",
+        "block/shl4",
+        "block/thl0",
+        "block/thl1"
+      ],
+      "translate": [
+        "0 mm",
+        "0 mm",
+        "-356 mm"
+      ]
+    },
+    {
+      "instances": [
+        "block/mbi1",
+        "block/mbi2",
+        "block/mbi3",
+        "block/mbi4",
+        "block/mbip1:p2/mbi1",
+        "block/mbip2:p2/mbi2",
+        "block/mbip3:p2/mbi3",
+        "block/mbip4:p2/mbi4",
+        "block/mbo1",
+        "block/mbo2",
+        "block/mbo3",
+        "block/mbo4",
+        "block/mbop1:p2/mbo1",
+        "block/mbop2:p2/mbo2",
+        "block/mbop3:p2/mbo3",
+        "block/mbop4:p2/mbo4"
+      ],
+      "translate": [
+        "0 mm",
+        "0 mm",
+        "-472 mm"
+      ]
+    },
+    {
+      "instances": [
+        "block/sbpr:p2/sbr",
+        "block/sbpr:p3/sbr",
+        "block/sbpr:p4/sbr",
+        "block/sbr"
+      ],
+      "translate": [
+        "0 mm",
+        "119.2 mm",
+        "0 mm"
+      ]
+    },
+    {
+      "instances": [
+        "block/sbl",
+        "block/sbpl:p2/sbl",
+        "block/sbpl:p3/sbl",
+        "block/sbpl:p4/sbl"
+      ],
+      "translate": [
+        "0 mm",
+        "-119.2 mm",
+        "0 mm"
+      ]
+    },
+    {
+      "instances": [
+        "block/carrier",
+        "block/rseal"
+      ],
+      "translate": [
+        "26 mm",
+        "0 mm",
+        "0 mm"
+      ]
+    },
+    {
+      "instances": [
+        "block/rcb",
+        "block/rcbp:p2/rcb",
+        "block/rcbp:p3/rcb",
+        "block/rcbp:p4/rcb",
+        "block/rcbp:p5/rcb",
+        "block/rcbp:p6/rcb"
+      ],
+      "translate": [
+        "77 mm",
+        "0 mm",
+        "0 mm"
+      ]
+    },
+    {
+      "instances": [
+        "piston1/clip0",
+        "piston1/clip1",
+        "piston1/pin",
+        "piston1/piston",
+        "piston1/ring1",
+        "piston1/ring2",
+        "piston1/ring3",
+        "rod1/bush",
+        "rod1/rod",
+        "rod1/shu"
+      ],
+      "translate": [
+        "0 mm",
+        "108.4 mm",
+        "187.8 mm"
+      ]
+    },
+    {
+      "instances": [
+        "piston2/clip0",
+        "piston2/clip1",
+        "piston2/pin",
+        "piston2/piston",
+        "piston2/ring1",
+        "piston2/ring2",
+        "piston2/ring3",
+        "rod2/bush",
+        "rod2/rod",
+        "rod2/shu"
+      ],
+      "translate": [
+        "0 mm",
+        "251.4 mm",
+        "435.4 mm"
+      ]
+    },
+    {
+      "instances": [
+        "piston3/clip0",
+        "piston3/clip1",
+        "piston3/pin",
+        "piston3/piston",
+        "piston3/ring1",
+        "piston3/ring2",
+        "piston3/ring3",
+        "rod3/bush",
+        "rod3/rod",
+        "rod3/shu"
+      ],
+      "translate": [
+        "0 mm",
+        "359.5 mm",
+        "622.6 mm"
+      ]
+    },
+    {
+      "instances": [
+        "piston4/clip0",
+        "piston4/clip1",
+        "piston4/pin",
+        "piston4/piston",
+        "piston4/ring1",
+        "piston4/ring2",
+        "piston4/ring3",
+        "rod4/bush",
+        "rod4/rod",
+        "rod4/shu"
+      ],
+      "translate": [
+        "0 mm",
+        "-146.3 mm",
+        "253.4 mm"
+      ]
+    },
+    {
+      "instances": [
+        "piston5/clip0",
+        "piston5/clip1",
+        "piston5/pin",
+        "piston5/piston",
+        "piston5/ring1",
+        "piston5/ring2",
+        "piston5/ring3",
+        "rod5/bush",
+        "rod5/rod",
+        "rod5/shu"
+      ],
+      "translate": [
+        "0 mm",
+        "-216.5 mm",
+        "375 mm"
+      ]
+    },
+    {
+      "instances": [
+        "piston6/clip0",
+        "piston6/clip1",
+        "piston6/pin",
+        "piston6/piston",
+        "piston6/ring1",
+        "piston6/ring2",
+        "piston6/ring3",
+        "rod6/bush",
+        "rod6/rod",
+        "rod6/shu"
+      ],
+      "translate": [
+        "0 mm",
+        "-359.5 mm",
+        "622.6 mm"
+      ]
+    },
+    {
+      "instances": [
+        "rod1/bolt",
+        "rod1/boltp:p2/bolt",
+        "rod1/cap",
+        "rod1/shl"
+      ],
+      "translate": [
+        "0 mm",
+        "0 mm",
+        "-641.7 mm"
+      ]
+    },
+    {
+      "instances": [
+        "rod2/bolt",
+        "rod2/boltp:p2/bolt",
+        "rod2/cap",
+        "rod2/shl"
+      ],
+      "translate": [
+        "0 mm",
+        "0 mm",
+        "-714.3 mm"
+      ]
+    },
+    {
+      "instances": [
+        "rod3/bolt",
+        "rod3/boltp:p2/bolt",
+        "rod3/cap",
+        "rod3/shl"
+      ],
+      "translate": [
+        "0 mm",
+        "0 mm",
+        "-780.1 mm"
+      ]
+    },
+    {
+      "instances": [
+        "rod4/bolt",
+        "rod4/boltp:p2/bolt",
+        "rod4/cap",
+        "rod4/shl"
+      ],
+      "translate": [
+        "0 mm",
+        "0 mm",
+        "-926.2 mm"
+      ]
+    },
+    {
+      "instances": [
+        "rod5/bolt",
+        "rod5/boltp:p2/bolt",
+        "rod5/cap",
+        "rod5/shl"
+      ],
+      "translate": [
+        "0 mm",
+        "0 mm",
+        "-1073.9 mm"
+      ]
+    },
+    {
+      "instances": [
+        "rod6/bolt",
+        "rod6/boltp:p2/bolt",
+        "rod6/cap",
+        "rod6/shl"
+      ],
+      "translate": [
+        "0 mm",
+        "0 mm",
+        "-1097.6 mm"
+      ]
+    },
+    {
+      "instances": [
+        "crank/oilrotor",
+        "oilpump/body",
+        "oilpump/cover",
+        "oilpump/outer",
+        "oilpump/plunger",
+        "oilpump/rplug",
+        "oilpump/rspring"
+      ],
+      "translate": [
+        "-39 mm",
+        "0 mm",
+        "0 mm"
+      ]
+    },
+    {
+      "instances": [
+        "opb",
+        "opbp:p2/opb",
+        "opbp:p3/opb",
+        "opbp:p4/opb"
+      ],
+      "translate": [
+        "-93 mm",
+        "0 mm",
+        "0 mm"
+      ]
+    },
+    {
+      "instances": [
+        "crank/flywheel",
+        "crank/ringgear"
+      ],
+      "translate": [
+        "100.7 mm",
+        "0 mm",
+        "0 mm"
+      ]
+    },
+    {
+      "instances": [
+        "crank/fwb",
+        "crank/fwbp:p2/fwb",
+        "crank/fwbp:p3/fwb",
+        "crank/fwbp:p4/fwb",
+        "crank/fwbp:p5/fwb",
+        "crank/fwbp:p6/fwb",
+        "crank/fwbp:p7/fwb",
+        "crank/fwbp:p8/fwb"
+      ],
+      "translate": [
+        "170.7 mm",
+        "0 mm",
+        "0 mm"
+      ]
+    }
+  ]
+}

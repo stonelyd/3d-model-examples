@@ -1,0 +1,28 @@
+{
+  "features": [
+    "sump",
+    "drf",
+    "fv",
+    "fb",
+    "rail-sk",
+    "rail",
+    "cav",
+    "drc",
+    "fc",
+    "core",
+    "cavr-sk",
+    "cavr",
+    "scr-sk",
+    "scr",
+    "scr-cs",
+    "dboss",
+    "drain-sk",
+    "drain",
+    "drain-cs",
+    "baf0",
+    "baf1",
+    "top"
+  ],
+  "format": 1,
+  "kind": "ryucad.part"
+}

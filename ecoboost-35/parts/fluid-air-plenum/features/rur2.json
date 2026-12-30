@@ -1,0 +1,16 @@
+{
+  "format": 8,
+  "kind": "ryucad.feature",
+  "law": "minimal",
+  "operation": "join",
+  "path": {
+    "feature": "rur2-path"
+  },
+  "profile": {
+    "sketch": "rur2-sk"
+  },
+  "targets": [
+    "pl"
+  ],
+  "type": "sweep"
+}

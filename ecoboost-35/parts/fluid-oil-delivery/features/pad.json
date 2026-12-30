@@ -1,0 +1,12 @@
+{
+  "angle": "full",
+  "axis": "axis",
+  "format": 3,
+  "kind": "ryucad.feature",
+  "operation": "join",
+  "sketch": "pad-sk",
+  "targets": [
+    "dlv"
+  ],
+  "type": "revolve"
+}

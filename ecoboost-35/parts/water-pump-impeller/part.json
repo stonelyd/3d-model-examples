@@ -1,0 +1,23 @@
+{
+  "features": [
+    "hub-sk",
+    "hub",
+    "b0-sk",
+    "b0",
+    "b1-sk",
+    "b1",
+    "b2-sk",
+    "b2",
+    "b3-sk",
+    "b3",
+    "b4-sk",
+    "b4",
+    "b5-sk",
+    "b5",
+    "b6-sk",
+    "b6",
+    "ax"
+  ],
+  "format": 1,
+  "kind": "ryucad.part"
+}

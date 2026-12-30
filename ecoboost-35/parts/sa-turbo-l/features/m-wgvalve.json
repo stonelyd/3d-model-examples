@@ -1,0 +1,23 @@
+{
+  "a": {
+    "at": {
+      "feature": "wgs"
+    },
+    "instance": [
+      "thouse"
+    ]
+  },
+  "angle": "wastegate",
+  "b": {
+    "at": {
+      "feature": "f"
+    },
+    "instance": [
+      "wgvalve"
+    ]
+  },
+  "form": "revolute",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

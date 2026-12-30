@@ -1,0 +1,31 @@
+{
+  "features": [
+    "dlv-sk",
+    "dlv",
+    "dlv1-sk",
+    "dlv1",
+    "dlv2",
+    "dlv3",
+    "dlv4",
+    "dlv5",
+    "dlv6",
+    "c",
+    "tf",
+    "u",
+    "dg",
+    "pad-sk",
+    "pad",
+    "fh0",
+    "fh1",
+    "fh2",
+    "fh3",
+    "fh4",
+    "fh5",
+    "fh6",
+    "fh7",
+    "can-sk",
+    "can"
+  ],
+  "format": 1,
+  "kind": "ryucad.part"
+}

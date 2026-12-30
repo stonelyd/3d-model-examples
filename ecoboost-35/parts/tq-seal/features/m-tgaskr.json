@@ -1,0 +1,22 @@
+{
+  "a": {
+    "at": {
+      "feature": "t-face"
+    },
+    "instance": [
+      "headerr"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "top"
+    },
+    "instance": [
+      "tgaskr"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

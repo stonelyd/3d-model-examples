@@ -1,0 +1,22 @@
+{
+  "a": {
+    "at": {
+      "feature": "dwr-cs"
+    },
+    "instance": [
+      "block"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "mid"
+    },
+    "instance": [
+      "dwr"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

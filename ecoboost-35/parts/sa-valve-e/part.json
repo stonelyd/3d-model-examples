@@ -1,0 +1,22 @@
+{
+  "features": [
+    "valve",
+    "retainer",
+    "m-retainer",
+    "bucket",
+    "m-bucket",
+    "keeper1",
+    "m-keeper1",
+    "keeper2",
+    "m-keeper2"
+  ],
+  "format": 3,
+  "items": {
+    "bucket-e": 3,
+    "spring-retainer-e": 2,
+    "valve-e": 1,
+    "valve-keeper-e": 4
+  },
+  "kind": "ryucad.part",
+  "part_kind": "assembly"
+}

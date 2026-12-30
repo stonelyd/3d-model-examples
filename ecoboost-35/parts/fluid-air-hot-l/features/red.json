@@ -1,0 +1,31 @@
+{
+  "format": 3,
+  "kind": "ryucad.feature",
+  "operation": "join",
+  "params": {
+    "height": "4 mm",
+    "radius": "15.52 mm",
+    "top_radius": "22.02 mm"
+  },
+  "placement": {
+    "origin": [
+      "184.5 mm",
+      "-250.234200876839 mm",
+      "-20 mm"
+    ],
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "z": [
+      0,
+      0,
+      -1
+    ]
+  },
+  "targets": [
+    "ti"
+  ],
+  "type": "cone"
+}

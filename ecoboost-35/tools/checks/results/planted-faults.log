@@ -1,0 +1,47 @@
+Wed Dec 30 05:15:29 EST 2026
+   ~ block: cr1 dropped: block: block/cr1: {"code": "blend_failed", "details": {"entities": [{"kind": "edge", "listed": "groups.0.edges.0", "origin": {"feature": "rail"}, "reference": "block/case/bd51f4bccceba0b55a55447c37366
+   ~ block: cr3 dropped: block: block/cr3: {"code": "blend_failed", "details": {"entities": [{"kind": "edge", "listed": "groups.0.edges.0", "origin": {"feature": "bankl"}, "reference": "block/case/6ad77a6c6457532e436393cc0e2f
+   ~ block: cr3 dropped: block: block/cr3: {"code": "blend_failed", "details": {"entities": [{"kind": "edge", "listed": "groups.0.edges.0", "origin": {"feature": "bankl"}, "reference": "block/case/6ad77a6c6457532e436393cc0e2f
+   ~ block: cr5 dropped: block: block/cr5: {"code": "blend_failed", "details": {"entities": [{"kind": "edge", "listed": "groups.0.edges.0", "origin": {"feature": "bankr"}, "reference": "block/case/872cc075f74110c8ac84a87f5960
+   ~ block: cr7 dropped: block: block/cr7: {"code": "blend_failed", "details": {"entities": [{"kind": "edge", "listed": "groups.0.edges.0", "origin": {"entities": ["e2", "e3"], "feature": "case", "sketch": "case-sk"}, "refere
+   ~ block: cr7 dropped: block: block/cr7: {"code": "blend_failed", "details": {"entities": [{"kind": "edge", "listed": "groups.0.edges.0", "origin": {"entities": ["e2", "e3"], "feature": "case", "sketch": "case-sk"}, "refere
+   ~ block: cr8 dropped: block: block/cr8: {"code": "blend_failed", "details": {"entities": [{"kind": "edge", "listed": "groups.0.edges.0", "origin": {"feature": "rail"}, "reference": "block/case/5043d4e6523c4bae0215e8307d835
+No fault (short block, heads and valves):
+   crank     0: intended 199, unintended 0, fasteners without thread 0 []
+   crank   360: intended 199, unintended 0, fasteners without thread 0 []
+Fault 1, intake valve i11 held 6 mm further open (must hit piston 1 near its top centres only):
+   crank     0: intended 199, unintended 1, fasteners without thread 0 [] [piston / valve-i: 1x, max 29.8 mm3, not intended]
+   crank   120: intended 199, unintended 0, fasteners without thread 0 []
+   crank   240: intended 199, unintended 0, fasteners without thread 0 []
+   crank   360: intended 199, unintended 1, fasteners without thread 0 [] [piston / valve-i: 1x, max 129.9 mm3, not intended]
+   crank   480: intended 199, unintended 0, fasteners without thread 0 []
+Fault 1 taken out:
+   crank   360: intended 199, unintended 0, fasteners without thread 0 []
+   ~ block: cr1 dropped: block: block/cr1: {"code": "blend_failed", "details": {"entities": [{"kind": "edge", "listed": "groups.0.edges.0", "origin": {"feature": "rail"}, "reference": "block/case/bd51f4bccceba0b55a55447c37366
+   ~ block: cr3 dropped: block: block/cr3: {"code": "blend_failed", "details": {"entities": [{"kind": "edge", "listed": "groups.0.edges.0", "origin": {"feature": "bankl"}, "reference": "block/case/6ad77a6c6457532e436393cc0e2f
+   ~ block: cr3 dropped: block: block/cr3: {"code": "blend_failed", "details": {"entities": [{"kind": "edge", "listed": "groups.0.edges.0", "origin": {"feature": "bankl"}, "reference": "block/case/6ad77a6c6457532e436393cc0e2f
+   ~ block: cr5 dropped: block: block/cr5: {"code": "blend_failed", "details": {"entities": [{"kind": "edge", "listed": "groups.0.edges.0", "origin": {"feature": "bankr"}, "reference": "block/case/872cc075f74110c8ac84a87f5960
+   ~ block: cr7 dropped: block: block/cr7: {"code": "blend_failed", "details": {"entities": [{"kind": "edge", "listed": "groups.0.edges.0", "origin": {"entities": ["e2", "e3"], "feature": "case", "sketch": "case-sk"}, "refere
+   ~ block: cr7 dropped: block: block/cr7: {"code": "blend_failed", "details": {"entities": [{"kind": "edge", "listed": "groups.0.edges.0", "origin": {"entities": ["e2", "e3"], "feature": "case", "sketch": "case-sk"}, "refere
+   ~ block: cr8 dropped: block: block/cr8: {"code": "blend_failed", "details": {"entities": [{"kind": "edge", "listed": "groups.0.edges.0", "origin": {"feature": "rail"}, "reference": "block/case/5043d4e6523c4bae0215e8307d835
+Fault 2, main bolts of cap 2 M10x40 instead of M10x90 (reach short of the block's thread):
+   crank     0: intended 44, unintended 0, fasteners without thread 2 ['mbi2', 'mbip2:p2']
+   ~ block: cr1 dropped: block: block/cr1: {"code": "blend_failed", "details": {"entities": [{"kind": "edge", "listed": "groups.0.edges.0", "origin": {"feature": "rail"}, "reference": "block/case/bd51f4bccceba0b55a55447c37366
+   ~ block: cr3 dropped: block: block/cr3: {"code": "blend_failed", "details": {"entities": [{"kind": "edge", "listed": "groups.0.edges.0", "origin": {"feature": "bankl"}, "reference": "block/case/6ad77a6c6457532e436393cc0e2f
+   ~ block: cr3 dropped: block: block/cr3: {"code": "blend_failed", "details": {"entities": [{"kind": "edge", "listed": "groups.0.edges.0", "origin": {"feature": "bankl"}, "reference": "block/case/6ad77a6c6457532e436393cc0e2f
+   ~ block: cr5 dropped: block: block/cr5: {"code": "blend_failed", "details": {"entities": [{"kind": "edge", "listed": "groups.0.edges.0", "origin": {"feature": "bankr"}, "reference": "block/case/872cc075f74110c8ac84a87f5960
+   ~ block: cr7 dropped: block: block/cr7: {"code": "blend_failed", "details": {"entities": [{"kind": "edge", "listed": "groups.0.edges.0", "origin": {"entities": ["e2", "e3"], "feature": "case", "sketch": "case-sk"}, "refere
+   ~ block: cr7 dropped: block: block/cr7: {"code": "blend_failed", "details": {"entities": [{"kind": "edge", "listed": "groups.0.edges.0", "origin": {"entities": ["e2", "e3"], "feature": "case", "sketch": "case-sk"}, "refere
+   ~ block: cr8 dropped: block: block/cr8: {"code": "blend_failed", "details": {"entities": [{"kind": "edge", "listed": "groups.0.edges.0", "origin": {"feature": "rail"}, "reference": "block/case/5043d4e6523c4bae0215e8307d835
+Fault 3, side bolt row moved 2 mm off its holes:
+   crank     0: intended 42, unintended 8, fasteners without thread 4 ['sbpr:p2', 'sbpr:p3', 'sbpr:p4', 'sbr'] [block / bolt-m8x28: 3x, max 274.3 mm3, M8 thread overlap is 1.70 mm off the fastener's axis] [block / bolt-m8x28: 1x, max 274.3 mm3, M8 thread overlap is 1.71 mm off the fastener's axis] [main-cap-1 / bolt-m8x28: 1x, max 174.1 mm3, M8 thread overlap is 0.94 mm off the fastener's axis]
+   ~ block: cr1 dropped: block: block/cr1: {"code": "blend_failed", "details": {"entities": [{"kind": "edge", "listed": "groups.0.edges.0", "origin": {"feature": "rail"}, "reference": "block/case/bd51f4bccceba0b55a55447c37366
+   ~ block: cr3 dropped: block: block/cr3: {"code": "blend_failed", "details": {"entities": [{"kind": "edge", "listed": "groups.0.edges.0", "origin": {"feature": "bankl"}, "reference": "block/case/6ad77a6c6457532e436393cc0e2f
+   ~ block: cr3 dropped: block: block/cr3: {"code": "blend_failed", "details": {"entities": [{"kind": "edge", "listed": "groups.0.edges.0", "origin": {"feature": "bankl"}, "reference": "block/case/6ad77a6c6457532e436393cc0e2f
+   ~ block: cr5 dropped: block: block/cr5: {"code": "blend_failed", "details": {"entities": [{"kind": "edge", "listed": "groups.0.edges.0", "origin": {"feature": "bankr"}, "reference": "block/case/872cc075f74110c8ac84a87f5960
+   ~ block: cr7 dropped: block: block/cr7: {"code": "blend_failed", "details": {"entities": [{"kind": "edge", "listed": "groups.0.edges.0", "origin": {"entities": ["e2", "e3"], "feature": "case", "sketch": "case-sk"}, "refere
+   ~ block: cr7 dropped: block: block/cr7: {"code": "blend_failed", "details": {"entities": [{"kind": "edge", "listed": "groups.0.edges.0", "origin": {"entities": ["e2", "e3"], "feature": "case", "sketch": "case-sk"}, "refere
+   ~ block: cr8 dropped: block: block/cr8: {"code": "blend_failed", "details": {"entities": [{"kind": "edge", "listed": "groups.0.edges.0", "origin": {"feature": "rail"}, "reference": "block/case/5043d4e6523c4bae0215e8307d835
+Faults taken out:
+   crank     0: intended 46, unintended 0, fasteners without thread 0 []
+Wed Dec 30 05:20:38 EST 2026

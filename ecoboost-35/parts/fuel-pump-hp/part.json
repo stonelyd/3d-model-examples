@@ -1,0 +1,23 @@
+{
+  "features": [
+    "body",
+    "fl-sk",
+    "fl",
+    "sp",
+    "out",
+    "inl",
+    "sol",
+    "conn",
+    "pb",
+    "sb",
+    "ob",
+    "b-sk",
+    "b",
+    "b-cs",
+    "rb0",
+    "rb1",
+    "face"
+  ],
+  "format": 1,
+  "kind": "ryucad.part"
+}

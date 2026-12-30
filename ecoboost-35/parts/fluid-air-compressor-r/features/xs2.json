@@ -1,0 +1,10 @@
+{
+  "format": 21,
+  "kind": "ryucad.feature",
+  "op": "subtract",
+  "target": "cs",
+  "tools": [
+    "x2/body"
+  ],
+  "type": "boolean"
+}

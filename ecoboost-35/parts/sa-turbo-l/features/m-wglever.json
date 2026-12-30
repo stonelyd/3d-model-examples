@@ -1,0 +1,22 @@
+{
+  "a": {
+    "at": {
+      "feature": "f"
+    },
+    "instance": [
+      "wgvalve"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "f"
+    },
+    "instance": [
+      "wglever"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

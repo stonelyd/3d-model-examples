@@ -1,0 +1,21 @@
+{
+  "features": [
+    "body",
+    "tstat",
+    "m-tstat",
+    "outlet",
+    "m-outlet",
+    "b",
+    "m-b",
+    "bp"
+  ],
+  "format": 3,
+  "items": {
+    "bolt-m6x14": 4,
+    "coolant-crossover": 1,
+    "coolant-outlet": 3,
+    "thermostat": 2
+  },
+  "kind": "ryucad.part",
+  "part_kind": "assembly"
+}

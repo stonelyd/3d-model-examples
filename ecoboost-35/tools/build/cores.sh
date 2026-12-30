@@ -1,0 +1,2 @@
+# Cores are parts of their own; rebuild them before the castings that subtract them. Usage: sh build/cores.sh (PY = python with ryucad)
+"$PY" build/run.py "block:core_oil" "block:core_jacket('R')" "block:core_jacket('L')" "head:core_oil('R')" "head:core_oil('L')" "head:core_water('R')" "head:core_water('L')" "head:core_port('R','i')" "head:core_port('L','i')" "head:core_port('R','e')" "head:core_port('L','e')"

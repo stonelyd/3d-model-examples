@@ -1,0 +1,16 @@
+{
+  "format": 8,
+  "kind": "ryucad.feature",
+  "law": "minimal",
+  "operation": "join",
+  "path": {
+    "feature": "el-path"
+  },
+  "profile": {
+    "sketch": "el-sk"
+  },
+  "targets": [
+    "cs"
+  ],
+  "type": "sweep"
+}

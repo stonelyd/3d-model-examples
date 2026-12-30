@@ -1,0 +1,14 @@
+{
+  "extent": {
+    "length": "66 mm",
+    "type": "blind"
+  },
+  "format": 3,
+  "kind": "ryucad.feature",
+  "operation": "cut",
+  "sketch": "fins-sk",
+  "targets": [
+    "body"
+  ],
+  "type": "extrude"
+}

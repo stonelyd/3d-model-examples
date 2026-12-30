@@ -1,0 +1,15 @@
+{
+  "features": [
+    "hub",
+    "rim",
+    "t-sk",
+    "t",
+    "tp",
+    "bore",
+    "key",
+    "back",
+    "fr"
+  ],
+  "format": 1,
+  "kind": "ryucad.part"
+}

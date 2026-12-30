@@ -1,0 +1,214 @@
+{
+  "format": 1,
+  "kind": "ryucad.explode",
+  "steps": [
+    {
+      "instances": [
+        "hpump"
+      ],
+      "translate": [
+        "0 mm",
+        "35.2 mm",
+        "61.1 mm"
+      ]
+    },
+    {
+      "instances": [
+        "hpb",
+        "hpbp:p2/hpb"
+      ],
+      "translate": [
+        "0 mm",
+        "86.7 mm",
+        "150.3 mm"
+      ]
+    },
+    {
+      "instances": [
+        "inj1",
+        "inj2",
+        "inj3"
+      ],
+      "translate": [
+        "0 mm",
+        "-153.3 mm",
+        "265.6 mm"
+      ]
+    },
+    {
+      "instances": [
+        "inj4",
+        "inj5",
+        "inj6"
+      ],
+      "translate": [
+        "0 mm",
+        "229.7 mm",
+        "397.8 mm"
+      ]
+    },
+    {
+      "instances": [
+        "igaskr"
+      ],
+      "translate": [
+        "0 mm",
+        "-188.2 mm",
+        "326 mm"
+      ]
+    },
+    {
+      "instances": [
+        "igaskl"
+      ],
+      "translate": [
+        "0 mm",
+        "264.5 mm",
+        "458.2 mm"
+      ]
+    },
+    {
+      "instances": [
+        "railr"
+      ],
+      "translate": [
+        "0 mm",
+        "-214.9 mm",
+        "372.2 mm"
+      ]
+    },
+    {
+      "instances": [
+        "railbr",
+        "railbrp:p2/railbr",
+        "railbrp:p3/railbr"
+      ],
+      "translate": [
+        "0 mm",
+        "0 mm",
+        "189 mm"
+      ]
+    },
+    {
+      "instances": [
+        "raill"
+      ],
+      "translate": [
+        "0 mm",
+        "291.3 mm",
+        "504.5 mm"
+      ]
+    },
+    {
+      "instances": [
+        "railbl",
+        "railblp:p2/railbl",
+        "railblp:p3/railbl"
+      ],
+      "translate": [
+        "0 mm",
+        "0 mm",
+        "242.7 mm"
+      ]
+    },
+    {
+      "instances": [
+        "fpipep",
+        "fpipex"
+      ],
+      "translate": [
+        "0 mm",
+        "0 mm",
+        "261.6 mm"
+      ]
+    },
+    {
+      "instances": [
+        "cpipe"
+      ],
+      "translate": [
+        "454 mm",
+        "0 mm",
+        "0 mm"
+      ]
+    },
+    {
+      "instances": [
+        "crossover/b",
+        "crossover/body",
+        "crossover/bp:p2/b",
+        "crossover/outlet",
+        "crossover/tstat"
+      ],
+      "translate": [
+        "480 mm",
+        "0 mm",
+        "0 mm"
+      ]
+    },
+    {
+      "instances": [
+        "xbl",
+        "xbpl:p2/xbl",
+        "xbpr:p2/xbr",
+        "xbr"
+      ],
+      "translate": [
+        "584 mm",
+        "0 mm",
+        "0 mm"
+      ]
+    },
+    {
+      "instances": [
+        "manifold"
+      ],
+      "translate": [
+        "0 mm",
+        "0 mm",
+        "454.8 mm"
+      ]
+    },
+    {
+      "instances": [
+        "imbl",
+        "imblp:p2/imbl",
+        "imblp:p3/imbl",
+        "imblp:p4/imbl",
+        "imbr",
+        "imbrp:p2/imbr",
+        "imbrp:p3/imbr",
+        "imbrp:p4/imbr"
+      ],
+      "translate": [
+        "0 mm",
+        "0 mm",
+        "648 mm"
+      ]
+    },
+    {
+      "instances": [
+        "tbody",
+        "tplate"
+      ],
+      "translate": [
+        "0 mm",
+        "0 mm",
+        "561.4 mm"
+      ]
+    },
+    {
+      "instances": [
+        "tbb",
+        "tbbp:p2/tbb",
+        "tbbp:p3/tbb",
+        "tbbp:p4/tbb"
+      ],
+      "translate": [
+        "0 mm",
+        "0 mm",
+        "652.4 mm"
+      ]
+    }
+  ]
+}

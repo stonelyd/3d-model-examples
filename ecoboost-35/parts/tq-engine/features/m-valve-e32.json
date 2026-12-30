@@ -1,0 +1,25 @@
+{
+  "a": {
+    "at": {
+      "feature": "ve32"
+    },
+    "instance": [
+      "headr",
+      "head"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "face"
+    },
+    "instance": [
+      "valve-e32",
+      "valve"
+    ]
+  },
+  "distance": "0 mm - max(0 mm, 8.8 mm * (1 - (min(1, abs((crank / 1 deg + 352) - 720 * floor((crank / 1 deg + 352) / 720) - 360) / 130))^2)^2 * (1 + 0.6 * (min(1, abs((crank / 1 deg + 352) - 720 * floor((crank / 1 deg + 352) / 720) - 360) / 130))^2) - 0.19 mm)",
+  "form": "slider",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

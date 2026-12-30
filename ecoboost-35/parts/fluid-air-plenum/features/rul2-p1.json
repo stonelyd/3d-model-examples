@@ -1,0 +1,52 @@
+{
+  "constraints": {},
+  "entities": {
+    "a": {
+      "m": [
+        0.024,
+        0
+      ],
+      "type": "point"
+    },
+    "b": {
+      "m": [
+        0.012,
+        0.020784609690827002
+      ],
+      "type": "point"
+    },
+    "c": {
+      "m": [
+        0,
+        0
+      ],
+      "type": "point"
+    },
+    "l": {
+      "center": "c",
+      "end": "b",
+      "start": "a",
+      "type": "arc"
+    }
+  },
+  "format": 2,
+  "kind": "ryucad.feature",
+  "placement": {
+    "origin": [
+      "280.5 mm",
+      "-78.033929591568 mm",
+      "298.158730766849 mm"
+    ],
+    "x": [
+      0,
+      0.5,
+      -0.866025403784438
+    ],
+    "z": [
+      1,
+      0,
+      0
+    ]
+  },
+  "type": "sketch"
+}

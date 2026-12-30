@@ -1,0 +1,9 @@
+{
+  "features": [
+    "body-sk",
+    "body",
+    "seat"
+  ],
+  "format": 1,
+  "kind": "ryucad.part"
+}

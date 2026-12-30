@@ -1,0 +1,16 @@
+{
+  "form": "points",
+  "format": 24,
+  "from": "p1",
+  "instances": [
+    "railbr"
+  ],
+  "kind": "ryucad.feature",
+  "on": {
+    "feature": "h-sk",
+    "instance": [
+      "railr"
+    ]
+  },
+  "type": "instance_pattern"
+}

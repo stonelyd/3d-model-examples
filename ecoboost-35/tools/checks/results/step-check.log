@@ -1,0 +1,4 @@
+instances 1214 in the model, 1214 in the STEP file
+positions in one and not the other (0.01 mm): 2 2
+107 part volumes compared; largest differences: [('0.1204 %', 'valve-spring-i5'), ('0.1201 %', 'valve-spring-e5'), ('0.1173 %', 'valve-spring-i2'), ('0.1168 %', 'valve-spring-0')]
+The positions counted as different round to the other side of 0.01 mm; the largest distance between matching origins is 1.1e-13 mm (first export, 08:29).

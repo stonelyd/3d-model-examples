@@ -1,0 +1,13 @@
+{
+  "features": [
+    "band-sk",
+    "band",
+    "boss",
+    "neck-sk",
+    "neck",
+    "h",
+    "piv"
+  ],
+  "format": 1,
+  "kind": "ryucad.part"
+}

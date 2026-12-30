@@ -1,0 +1,16 @@
+{
+  "features": [
+    "body-sk",
+    "body",
+    "scr-sk",
+    "scr",
+    "scr-cs",
+    "pan-sk",
+    "pan",
+    "pan-cs",
+    "back",
+    "seal"
+  ],
+  "format": 1,
+  "kind": "ryucad.part"
+}

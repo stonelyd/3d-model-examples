@@ -1,0 +1,16 @@
+{
+  "format": 8,
+  "kind": "ryucad.feature",
+  "law": "minimal",
+  "operation": "join",
+  "path": {
+    "feature": "oe-path"
+  },
+  "profile": {
+    "sketch": "oe-sk"
+  },
+  "targets": [
+    "ow"
+  ],
+  "type": "sweep"
+}

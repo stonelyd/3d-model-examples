@@ -1,0 +1,20 @@
+oil: 10 segments, wall 1918 cm2, 3060047 points, bounded by 28 parts; bare inside designated openings 4769.7 mm2; elsewhere 0.19 mm2 (corner folds 0.1 mm2)
+    opening: sump, strainer mouth: 2921.9 mm2
+    opening: main bearing 1 feed: 28.2 mm2
+    opening: main bearing 2 feed: 28.2 mm2
+    opening: main bearing 3 feed: 28.2 mm2
+    opening: main bearing 4 feed: 28.2 mm2
+    opening: turbo R bearings, feed: 709.0 mm2
+    opening: turbo R bearing drain into the centre housing: 45.4 mm2
+    opening: turbo R drain to the crankcase: 113.0 mm2
+    opening: cam bearings iR: 0.0 mm2
+    opening: cam bearings eR: 0.0 mm2
+    opening: turbo L bearings, feed: 709.0 mm2
+    opening: turbo L bearing drain into the centre housing: 45.4 mm2
+    opening: turbo L drain to the crankcase: 113.0 mm2
+    opening: cam bearings iL: 0.0 mm2
+    opening: cam bearings eL: 0.0 mm2
+    fit clearance      0.19 mm2 at [   8. -118.   14.] .. [  20. -118.   26.] normal [ 0. -1. -0.] of ['fv-oil-gallery']
+oil: ryucad interference 898 pairs, 0 share volume, 0 unchecked 
+    292s
+SEALED

@@ -1,0 +1,24 @@
+{
+  "format": 4,
+  "kind": "ryucad.feature",
+  "part": "downpipe-r",
+  "pose": {
+    "origin_m": [
+      0.3095,
+      0.20223420087684,
+      0.058
+    ],
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "z": [
+      0,
+      -1e-14,
+      1
+    ]
+  },
+  "rev": "working",
+  "type": "instance"
+}

@@ -1,0 +1,39 @@
+{
+  "constraints": {},
+  "entities": {
+    "p1": {
+      "m": [
+        0,
+        0.022
+      ],
+      "type": "point"
+    },
+    "p2": {
+      "m": [
+        0,
+        -0.022
+      ],
+      "type": "point"
+    }
+  },
+  "format": 2,
+  "kind": "ryucad.feature",
+  "placement": {
+    "origin": [
+      "361 mm",
+      "131.115 mm",
+      "227.097841634393 mm"
+    ],
+    "x": [
+      0,
+      0.866025403784439,
+      -0.5
+    ],
+    "z": [
+      1,
+      0,
+      0
+    ]
+  },
+  "type": "sketch"
+}

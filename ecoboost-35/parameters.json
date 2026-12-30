@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "kind": "ryucad.parameters",
+  "parameters": {
+    "crank": "0 deg",
+    "throttle": "0 deg",
+    "turbo": "0 deg",
+    "wastegate": "0 deg"
+  }
+}

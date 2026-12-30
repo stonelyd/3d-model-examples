@@ -1,0 +1,14 @@
+{
+  "extent": {
+    "length": "5.2 mm",
+    "type": "blind"
+  },
+  "format": 3,
+  "kind": "ryucad.feature",
+  "operation": "cut",
+  "sketch": "t-sk",
+  "targets": [
+    "hub"
+  ],
+  "type": "extrude"
+}

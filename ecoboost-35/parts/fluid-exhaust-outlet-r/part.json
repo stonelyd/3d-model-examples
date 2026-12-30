@@ -1,0 +1,22 @@
+{
+  "features": [
+    "oc-sk",
+    "oc",
+    "oo",
+    "swc",
+    "sw",
+    "dp-p0",
+    "dp-p1",
+    "dp-p2",
+    "dp-p3",
+    "dp-p4",
+    "dp-path",
+    "dp-sk",
+    "dp",
+    "film",
+    "x1",
+    "xs1"
+  ],
+  "format": 1,
+  "kind": "ryucad.part"
+}

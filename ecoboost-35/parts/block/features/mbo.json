@@ -1,0 +1,21 @@
+{
+  "bottom": {
+    "drill": "118 deg"
+  },
+  "depth": {
+    "blind": "29.75 mm"
+  },
+  "form": "simple",
+  "format": 23,
+  "kind": "ryucad.feature",
+  "sketch": "mbo-sk",
+  "targets": [
+    "case"
+  ],
+  "thread": {
+    "depth": "26 mm",
+    "size": "M8",
+    "standard": "iso_metric"
+  },
+  "type": "hole"
+}

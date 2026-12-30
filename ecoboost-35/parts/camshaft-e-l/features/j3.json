@@ -1,0 +1,30 @@
+{
+  "format": 3,
+  "kind": "ryucad.feature",
+  "operation": "join",
+  "params": {
+    "height": "17.2 mm",
+    "radius": "13 mm"
+  },
+  "placement": {
+    "origin": [
+      "271.9 mm",
+      "0 mm",
+      "0 mm"
+    ],
+    "x": [
+      0,
+      1,
+      0
+    ],
+    "z": [
+      1,
+      0,
+      0
+    ]
+  },
+  "targets": [
+    "shaft"
+  ],
+  "type": "cylinder"
+}

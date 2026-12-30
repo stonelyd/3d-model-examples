@@ -1,0 +1,24 @@
+{
+  "a": {
+    "at": {
+      "feature": "cyl3"
+    },
+    "instance": [
+      "block",
+      "block"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "axl"
+    },
+    "instance": [
+      "piston3",
+      "piston"
+    ]
+  },
+  "form": "slider",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

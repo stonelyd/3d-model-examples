@@ -1,0 +1,22 @@
+{
+  "a": {
+    "at": {
+      "feature": "out"
+    },
+    "instance": [
+      "hgaskr"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "in"
+    },
+    "instance": [
+      "headerr"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

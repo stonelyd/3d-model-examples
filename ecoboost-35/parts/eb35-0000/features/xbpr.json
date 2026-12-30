@@ -1,0 +1,17 @@
+{
+  "form": "points",
+  "format": 24,
+  "from": "p1",
+  "instances": [
+    "xbr"
+  ],
+  "kind": "ryucad.feature",
+  "on": {
+    "feature": "hr-sk",
+    "instance": [
+      "crossover",
+      "body"
+    ]
+  },
+  "type": "instance_pattern"
+}

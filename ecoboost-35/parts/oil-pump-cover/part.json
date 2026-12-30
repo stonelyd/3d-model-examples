@@ -1,0 +1,21 @@
+{
+  "features": [
+    "disc-sk",
+    "disc",
+    "ear0-sk",
+    "ear0",
+    "ear1-sk",
+    "ear1",
+    "ear2-sk",
+    "ear2",
+    "ear3-sk",
+    "ear3",
+    "snout",
+    "b-sk",
+    "b",
+    "b-cs",
+    "back"
+  ],
+  "format": 1,
+  "kind": "ryucad.part"
+}

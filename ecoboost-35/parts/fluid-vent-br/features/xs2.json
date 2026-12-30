@@ -1,0 +1,10 @@
+{
+  "format": 21,
+  "kind": "ryucad.feature",
+  "op": "subtract",
+  "target": "ti",
+  "tools": [
+    "x2/t"
+  ],
+  "type": "boolean"
+}

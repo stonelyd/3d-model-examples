@@ -1,0 +1,23 @@
+{
+  "a": {
+    "at": {
+      "feature": "out"
+    },
+    "instance": [
+      "turbor",
+      "thouse"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "in"
+    },
+    "instance": [
+      "dpiper"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

@@ -1,0 +1,26 @@
+{
+  "features": [
+    "big-sk",
+    "big",
+    "shank-sk",
+    "shank",
+    "small",
+    "pk0-sk",
+    "pk0",
+    "pk1-sk",
+    "pk1",
+    "fs",
+    "bb",
+    "sb",
+    "squirt",
+    "bolt-sk",
+    "bolt",
+    "bolt-cs",
+    "big-c",
+    "joint",
+    "shc",
+    "small-c"
+  ],
+  "format": 1,
+  "kind": "ryucad.part"
+}
