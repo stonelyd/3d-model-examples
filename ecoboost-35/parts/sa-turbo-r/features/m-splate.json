@@ -1,0 +1,22 @@
+{
+  "a": {
+    "at": {
+      "feature": "ax"
+    },
+    "instance": [
+      "chra"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "ax"
+    },
+    "instance": [
+      "splate"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

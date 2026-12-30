@@ -1,0 +1,14 @@
+{
+  "extent": {
+    "length": "9 mm",
+    "type": "blind"
+  },
+  "format": 3,
+  "kind": "ryucad.feature",
+  "operation": "join",
+  "sketch": "neck-sk",
+  "targets": [
+    "band"
+  ],
+  "type": "extrude"
+}

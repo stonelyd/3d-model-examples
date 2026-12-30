@@ -1,0 +1,11 @@
+vent: 2 segments, wall 366 cm2, 445711 points, bounded by 6 parts; bare inside designated openings 229.5 mm2; elsewhere 2.64 mm2 (corner folds 0.0 mm2)
+    opening: left cam cover: 38.5 mm2
+    opening: right cam cover: 63.6 mm2
+    opening: plenum: 63.6 mm2
+    opening: air inlet elbow: 63.9 mm2
+    fit clearance      0.88 mm2 at [ 221.  -173.   365.7] .. [ 235.  -160.9  372.7] normal [ 0.    0.5  -0.87] of ['fv-vent-pcv']
+    fit clearance      0.88 mm2 at [ 83.5 152.6 361.3] .. [ 97.5 164.7 368.3] normal [ 0.   -0.5  -0.87] of ['fv-vent-br']
+    fit clearance      0.88 mm2 at [ 46.5 267.2  85. ] .. [ 60.5 281.2  85. ] normal [ 0.  0. -1.] of ['fv-vent-br']
+vent: ryucad interference 75 pairs, 0 share volume, 0 unchecked 
+    99s
+SEALED

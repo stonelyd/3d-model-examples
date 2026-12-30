@@ -1,0 +1,24 @@
+{
+  "a": {
+    "at": {
+      "feature": "panface"
+    },
+    "instance": [
+      "block",
+      "block"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "top"
+    },
+    "instance": [
+      "pan",
+      "gasket"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

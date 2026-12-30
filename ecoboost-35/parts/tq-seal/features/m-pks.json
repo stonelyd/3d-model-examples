@@ -1,0 +1,22 @@
+{
+  "a": {
+    "at": {
+      "feature": "stay"
+    },
+    "instance": [
+      "pickup"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "seat"
+    },
+    "instance": [
+      "pks"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

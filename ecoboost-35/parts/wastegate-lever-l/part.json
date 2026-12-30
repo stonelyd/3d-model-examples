@@ -1,0 +1,12 @@
+{
+  "features": [
+    "body-sk",
+    "body",
+    "h",
+    "pin",
+    "f",
+    "pin-c"
+  ],
+  "format": 1,
+  "kind": "ryucad.part"
+}

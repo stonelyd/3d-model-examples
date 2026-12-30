@@ -1,0 +1,22 @@
+{
+  "a": {
+    "at": {
+      "feature": "fr"
+    },
+    "instance": [
+      "tbase"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "back"
+    },
+    "instance": [
+      "tarm"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

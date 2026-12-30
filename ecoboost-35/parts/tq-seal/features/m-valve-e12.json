@@ -1,0 +1,25 @@
+{
+  "a": {
+    "at": {
+      "feature": "ve12"
+    },
+    "instance": [
+      "headr",
+      "head"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "face"
+    },
+    "instance": [
+      "valve-e12",
+      "valve"
+    ]
+  },
+  "distance": "0 mm",
+  "form": "slider",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

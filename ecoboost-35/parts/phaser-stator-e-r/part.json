@@ -1,0 +1,26 @@
+{
+  "features": [
+    "body",
+    "rs",
+    "ts-sk",
+    "ts",
+    "tsp",
+    "bore",
+    "ch0-sk",
+    "ch0",
+    "ch1-sk",
+    "ch1",
+    "ch2-sk",
+    "ch2",
+    "ch3-sk",
+    "ch3",
+    "cb-sk",
+    "cb",
+    "cb-cs",
+    "ax",
+    "axe",
+    "fr"
+  ],
+  "format": 1,
+  "kind": "ryucad.part"
+}

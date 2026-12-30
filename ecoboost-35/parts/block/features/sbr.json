@@ -1,0 +1,14 @@
+{
+  "depth": {
+    "blind": "24 mm"
+  },
+  "diameter": "8.4 mm",
+  "form": "simple",
+  "format": 3,
+  "kind": "ryucad.feature",
+  "sketch": "sbr-sk",
+  "targets": [
+    "case"
+  ],
+  "type": "hole"
+}

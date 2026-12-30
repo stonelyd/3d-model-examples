@@ -1,0 +1,16 @@
+{
+  "form": "points",
+  "format": 24,
+  "from": "p1",
+  "instances": [
+    "pb"
+  ],
+  "kind": "ryucad.feature",
+  "on": {
+    "feature": "b-sk",
+    "instance": [
+      "pcover"
+    ]
+  },
+  "type": "instance_pattern"
+}

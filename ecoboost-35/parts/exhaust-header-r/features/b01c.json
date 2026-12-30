@@ -1,0 +1,16 @@
+{
+  "format": 8,
+  "kind": "ryucad.feature",
+  "law": "minimal",
+  "operation": "cut",
+  "path": {
+    "feature": "b01c-path"
+  },
+  "profile": {
+    "sketch": "b01c-sk"
+  },
+  "targets": [
+    "fl"
+  ],
+  "type": "sweep"
+}

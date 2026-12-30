@@ -1,0 +1,12 @@
+{
+  "features": [
+    "body",
+    "bore",
+    "t-sk",
+    "t",
+    "teeth",
+    "face"
+  ],
+  "format": 1,
+  "kind": "ryucad.part"
+}

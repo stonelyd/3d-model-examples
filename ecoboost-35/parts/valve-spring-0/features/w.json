@@ -1,0 +1,15 @@
+{
+  "direction": {
+    "feature": "hx"
+  },
+  "format": 8,
+  "kind": "ryucad.feature",
+  "law": "binormal",
+  "path": {
+    "feature": "hx"
+  },
+  "profile": {
+    "sketch": "prof"
+  },
+  "type": "sweep"
+}

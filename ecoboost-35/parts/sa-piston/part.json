@@ -1,0 +1,28 @@
+{
+  "features": [
+    "piston",
+    "ring1",
+    "m-ring1",
+    "ring2",
+    "m-ring2",
+    "ring3",
+    "m-ring3",
+    "pin",
+    "m-pin",
+    "clip0",
+    "m-clip0",
+    "clip1",
+    "m-clip1"
+  ],
+  "format": 3,
+  "items": {
+    "pin-clip": 6,
+    "piston": 1,
+    "ring-1": 2,
+    "ring-2": 3,
+    "ring-3": 4,
+    "wrist-pin": 5
+  },
+  "kind": "ryucad.part",
+  "part_kind": "assembly"
+}

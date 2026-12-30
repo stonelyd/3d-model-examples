@@ -1,0 +1,22 @@
+{
+  "a": {
+    "at": {
+      "feature": "lin5"
+    },
+    "instance": [
+      "block"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "bot"
+    },
+    "instance": [
+      "liner5"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

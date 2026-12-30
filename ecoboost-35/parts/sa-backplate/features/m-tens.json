@@ -1,0 +1,22 @@
+{
+  "a": {
+    "at": {
+      "feature": "front"
+    },
+    "instance": [
+      "plate"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "back"
+    },
+    "instance": [
+      "tens"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

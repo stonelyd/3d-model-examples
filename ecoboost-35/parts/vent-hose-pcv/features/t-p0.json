@@ -1,0 +1,44 @@
+{
+  "constraints": {},
+  "entities": {
+    "a": {
+      "m": [
+        0,
+        0
+      ],
+      "type": "point"
+    },
+    "b": {
+      "m": [
+        0.022622370955779,
+        0
+      ],
+      "type": "point"
+    },
+    "l": {
+      "end": "b",
+      "start": "a",
+      "type": "line"
+    }
+  },
+  "format": 2,
+  "kind": "ryucad.feature",
+  "placement": {
+    "origin": [
+      "228 mm",
+      "-166.973983848622 mm",
+      "369.207423567999 mm"
+    ],
+    "x": [
+      0,
+      -0.5,
+      0.866025403784439
+    ],
+    "z": [
+      1,
+      0,
+      0
+    ]
+  },
+  "type": "sketch"
+}

@@ -1,0 +1,23 @@
+{
+  "a": {
+    "at": {
+      "feature": "o2"
+    },
+    "instance": [
+      "body"
+    ]
+  },
+  "angle": "crank * 0.875 + 11.25 deg",
+  "b": {
+    "at": {
+      "feature": "ax"
+    },
+    "instance": [
+      "outer"
+    ]
+  },
+  "form": "revolute",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

@@ -1,0 +1,18 @@
+{
+  "features": [
+    "cover",
+    "seal",
+    "m-seal",
+    "b",
+    "m-b",
+    "bp"
+  ],
+  "format": 3,
+  "items": {
+    "bolt-m6x14": 3,
+    "front-cover": 1,
+    "front-seal": 2
+  },
+  "kind": "ryucad.part",
+  "part_kind": "assembly"
+}

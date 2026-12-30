@@ -1,0 +1,22 @@
+{
+  "a": {
+    "at": {
+      "feature": "w"
+    },
+    "instance": [
+      "iccore"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "w"
+    },
+    "instance": [
+      "ictankh"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

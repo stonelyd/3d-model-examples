@@ -1,0 +1,22 @@
+{
+  "a": {
+    "at": {
+      "feature": "fr"
+    },
+    "instance": [
+      "tpul"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "seat"
+    },
+    "instance": [
+      "tpulb"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

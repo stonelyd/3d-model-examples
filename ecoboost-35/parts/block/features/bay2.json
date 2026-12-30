@@ -1,0 +1,14 @@
+{
+  "extent": {
+    "length": "84 mm",
+    "type": "blind"
+  },
+  "format": 3,
+  "kind": "ryucad.feature",
+  "operation": "cut",
+  "sketch": "bay2-sk",
+  "targets": [
+    "case"
+  ],
+  "type": "extrude"
+}

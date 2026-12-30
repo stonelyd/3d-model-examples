@@ -1,0 +1,16 @@
+{
+  "form": "points",
+  "format": 24,
+  "from": "p1",
+  "instances": [
+    "mbo4"
+  ],
+  "kind": "ryucad.feature",
+  "on": {
+    "feature": "vout-sk",
+    "instance": [
+      "cap4"
+    ]
+  },
+  "type": "instance_pattern"
+}

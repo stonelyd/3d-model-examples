@@ -1,0 +1,31 @@
+{
+  "format": 3,
+  "kind": "ryucad.feature",
+  "operation": "cut",
+  "params": {
+    "x": "30 mm",
+    "y": "330 mm",
+    "z": "60 mm"
+  },
+  "placement": {
+    "origin": [
+      "-84.8 mm",
+      "-165 mm",
+      "130 mm"
+    ],
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "z": [
+      0,
+      0,
+      1
+    ]
+  },
+  "targets": [
+    "fl"
+  ],
+  "type": "box"
+}

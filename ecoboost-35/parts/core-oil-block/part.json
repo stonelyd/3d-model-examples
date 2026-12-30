@@ -1,0 +1,22 @@
+{
+  "features": [
+    "gal",
+    "drop0",
+    "drop1",
+    "drop2",
+    "drop3",
+    "headr",
+    "turbor",
+    "tportr",
+    "headl",
+    "turbol",
+    "tportl",
+    "fret",
+    "fcen",
+    "fx",
+    "feed",
+    "fin"
+  ],
+  "format": 1,
+  "kind": "ryucad.part"
+}

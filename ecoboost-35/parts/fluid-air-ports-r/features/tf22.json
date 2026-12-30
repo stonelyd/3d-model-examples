@@ -1,0 +1,31 @@
+{
+  "format": 21,
+  "kind": "ryucad.feature",
+  "operation": "cut",
+  "params": {
+    "x": "60 mm",
+    "y": "60 mm",
+    "z": "20 mm"
+  },
+  "placement": {
+    "origin": [
+      "133.9 mm",
+      "60.993221735089 mm",
+      "245.643358962489 mm"
+    ],
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "z": [
+      0,
+      -0.866025403784439,
+      0.5
+    ]
+  },
+  "targets": [
+    "c/p22"
+  ],
+  "type": "box"
+}

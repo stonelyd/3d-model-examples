@@ -1,0 +1,12 @@
+{
+  "by": "offset",
+  "format": 33,
+  "from": "world",
+  "kind": "ryucad.feature",
+  "translate": [
+    "300 mm",
+    "-48.260643510435 mm",
+    "61.5 mm"
+  ],
+  "type": "coordinate_system"
+}

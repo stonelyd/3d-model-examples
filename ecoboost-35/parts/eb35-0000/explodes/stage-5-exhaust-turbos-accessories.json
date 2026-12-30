@@ -1,0 +1,598 @@
+{
+  "format": 1,
+  "kind": "ryucad.explode",
+  "steps": [
+    {
+      "instances": [
+        "hstpr:p2/hstr",
+        "hstpr:p3/hstr",
+        "hstpr:p4/hstr",
+        "hstpr:p5/hstr",
+        "hstpr:p6/hstr",
+        "hstr"
+      ],
+      "translate": [
+        "0 mm",
+        "138.8 mm",
+        "0 mm"
+      ]
+    },
+    {
+      "instances": [
+        "hgaskr"
+      ],
+      "translate": [
+        "0 mm",
+        "196.5 mm",
+        "0 mm"
+      ]
+    },
+    {
+      "instances": [
+        "headerr"
+      ],
+      "translate": [
+        "0 mm",
+        "241.5 mm",
+        "0 mm"
+      ]
+    },
+    {
+      "instances": [
+        "hnutpr:p2/hnutr",
+        "hnutpr:p3/hnutr",
+        "hnutpr:p4/hnutr",
+        "hnutpr:p5/hnutr",
+        "hnutpr:p6/hnutr",
+        "hnutr"
+      ],
+      "translate": [
+        "0 mm",
+        "343.7 mm",
+        "0 mm"
+      ]
+    },
+    {
+      "instances": [
+        "tfeedr"
+      ],
+      "translate": [
+        "0 mm",
+        "471.1 mm",
+        "0 mm"
+      ]
+    },
+    {
+      "instances": [
+        "tgaskr",
+        "tstpr:p2/tstr",
+        "tstpr:p3/tstr",
+        "tstpr:p4/tstr",
+        "tstr",
+        "turbor/chouse",
+        "turbor/chra",
+        "turbor/cnut",
+        "turbor/collar",
+        "turbor/cwheel",
+        "turbor/jb0",
+        "turbor/jb1",
+        "turbor/rotor",
+        "turbor/splate",
+        "turbor/thouse",
+        "turbor/thrust",
+        "turbor/vbbc",
+        "turbor/vbbt",
+        "turbor/vbc",
+        "turbor/vbnc",
+        "turbor/vbnt",
+        "turbor/vbt",
+        "turbor/wgbush",
+        "turbor/wglever",
+        "turbor/wgvalve",
+        "wbbpr:p2/wbbr",
+        "wbbr",
+        "wbrr",
+        "wcanr",
+        "wcbpr:p2/wcbr",
+        "wcbr",
+        "wrodr"
+      ],
+      "translate": [
+        "0 mm",
+        "0 mm",
+        "-367.5 mm"
+      ]
+    },
+    {
+      "instances": [
+        "tnutpr:p2/tnutr",
+        "tnutpr:p3/tnutr",
+        "tnutpr:p4/tnutr",
+        "tnutr"
+      ],
+      "translate": [
+        "0 mm",
+        "0 mm",
+        "360.5 mm"
+      ]
+    },
+    {
+      "instances": [
+        "tdrainr"
+      ],
+      "translate": [
+        "0 mm",
+        "601.3 mm",
+        "0 mm"
+      ]
+    },
+    {
+      "instances": [
+        "tdcr",
+        "tdcrp:p2/tdcr",
+        "tfbr"
+      ],
+      "translate": [
+        "0 mm",
+        "757.5 mm",
+        "0 mm"
+      ]
+    },
+    {
+      "instances": [
+        "tfcr",
+        "tfcrp:p2/tfcr"
+      ],
+      "translate": [
+        "0 mm",
+        "0 mm",
+        "441.6 mm"
+      ]
+    },
+    {
+      "instances": [
+        "tdbr",
+        "tdbrp:p2/tdbr"
+      ],
+      "translate": [
+        "0 mm",
+        "0 mm",
+        "-448.5 mm"
+      ]
+    },
+    {
+      "instances": [
+        "dpiper"
+      ],
+      "translate": [
+        "139.5 mm",
+        "0 mm",
+        "0 mm"
+      ]
+    },
+    {
+      "instances": [
+        "dvbbr",
+        "dvbnr",
+        "dvbr"
+      ],
+      "translate": [
+        "-494 mm",
+        "0 mm",
+        "0 mm"
+      ]
+    },
+    {
+      "instances": [
+        "hstl",
+        "hstpl:p2/hstl",
+        "hstpl:p3/hstl",
+        "hstpl:p4/hstl",
+        "hstpl:p5/hstl",
+        "hstpl:p6/hstl"
+      ],
+      "translate": [
+        "0 mm",
+        "-138.8 mm",
+        "0 mm"
+      ]
+    },
+    {
+      "instances": [
+        "hgaskl"
+      ],
+      "translate": [
+        "0 mm",
+        "-196.5 mm",
+        "0 mm"
+      ]
+    },
+    {
+      "instances": [
+        "headerl"
+      ],
+      "translate": [
+        "0 mm",
+        "-241.5 mm",
+        "0 mm"
+      ]
+    },
+    {
+      "instances": [
+        "hnutl",
+        "hnutpl:p2/hnutl",
+        "hnutpl:p3/hnutl",
+        "hnutpl:p4/hnutl",
+        "hnutpl:p5/hnutl",
+        "hnutpl:p6/hnutl"
+      ],
+      "translate": [
+        "0 mm",
+        "-343.7 mm",
+        "0 mm"
+      ]
+    },
+    {
+      "instances": [
+        "tfeedl"
+      ],
+      "translate": [
+        "0 mm",
+        "-471.1 mm",
+        "0 mm"
+      ]
+    },
+    {
+      "instances": [
+        "tgaskl",
+        "tstl",
+        "tstpl:p2/tstl",
+        "tstpl:p3/tstl",
+        "tstpl:p4/tstl",
+        "turbol/chouse",
+        "turbol/chra",
+        "turbol/cnut",
+        "turbol/collar",
+        "turbol/cwheel",
+        "turbol/jb0",
+        "turbol/jb1",
+        "turbol/rotor",
+        "turbol/splate",
+        "turbol/thouse",
+        "turbol/thrust",
+        "turbol/vbbc",
+        "turbol/vbbt",
+        "turbol/vbc",
+        "turbol/vbnc",
+        "turbol/vbnt",
+        "turbol/vbt",
+        "turbol/wgbush",
+        "turbol/wglever",
+        "turbol/wgvalve",
+        "wbbl",
+        "wbbpl:p2/wbbl",
+        "wbrl",
+        "wcanl",
+        "wcbl",
+        "wcbpl:p2/wcbl",
+        "wrodl"
+      ],
+      "translate": [
+        "0 mm",
+        "0 mm",
+        "-613.2 mm"
+      ]
+    },
+    {
+      "instances": [
+        "tnutl",
+        "tnutpl:p2/tnutl",
+        "tnutpl:p3/tnutl",
+        "tnutpl:p4/tnutl"
+      ],
+      "translate": [
+        "0 mm",
+        "0 mm",
+        "436.8 mm"
+      ]
+    },
+    {
+      "instances": [
+        "tdrainl"
+      ],
+      "translate": [
+        "0 mm",
+        "-601.3 mm",
+        "0 mm"
+      ]
+    },
+    {
+      "instances": [
+        "tdcl",
+        "tdclp:p2/tdcl",
+        "tfbl"
+      ],
+      "translate": [
+        "0 mm",
+        "-757.5 mm",
+        "0 mm"
+      ]
+    },
+    {
+      "instances": [
+        "tfcl",
+        "tfclp:p2/tfcl"
+      ],
+      "translate": [
+        "0 mm",
+        "0 mm",
+        "517.9 mm"
+      ]
+    },
+    {
+      "instances": [
+        "tdbl",
+        "tdblp:p2/tdbl"
+      ],
+      "translate": [
+        "0 mm",
+        "0 mm",
+        "-694.2 mm"
+      ]
+    },
+    {
+      "instances": [
+        "dpipel"
+      ],
+      "translate": [
+        "255.5 mm",
+        "0 mm",
+        "0 mm"
+      ]
+    },
+    {
+      "instances": [
+        "dvbbl",
+        "dvbl",
+        "dvbnl"
+      ],
+      "translate": [
+        "-564 mm",
+        "0 mm",
+        "0 mm"
+      ]
+    },
+    {
+      "instances": [
+        "isonr",
+        "isor",
+        "mbrr"
+      ],
+      "translate": [
+        "0 mm",
+        "784.2 mm",
+        "0 mm"
+      ]
+    },
+    {
+      "instances": [
+        "mbbr",
+        "mbbrp:p2/mbbr",
+        "mbbrp:p3/mbbr",
+        "mbbrp:p4/mbbr"
+      ],
+      "translate": [
+        "0 mm",
+        "899.2 mm",
+        "0 mm"
+      ]
+    },
+    {
+      "instances": [
+        "isol",
+        "isonl",
+        "mbrl"
+      ],
+      "translate": [
+        "0 mm",
+        "-784.2 mm",
+        "0 mm"
+      ]
+    },
+    {
+      "instances": [
+        "mbbl",
+        "mbblp:p2/mbbl",
+        "mbblp:p3/mbbl",
+        "mbblp:p4/mbbl"
+      ],
+      "translate": [
+        "0 mm",
+        "-899.2 mm",
+        "0 mm"
+      ]
+    },
+    {
+      "instances": [
+        "nipple"
+      ],
+      "translate": [
+        "0 mm",
+        "-956.7 mm",
+        "0 mm"
+      ]
+    },
+    {
+      "instances": [
+        "filter/can",
+        "filter/element",
+        "filter/gasket"
+      ],
+      "translate": [
+        "0 mm",
+        "-1000.7 mm",
+        "0 mm"
+      ]
+    },
+    {
+      "instances": [
+        "pinion",
+        "starter"
+      ],
+      "translate": [
+        "0 mm",
+        "0 mm",
+        "-719.9 mm"
+      ]
+    },
+    {
+      "instances": [
+        "stb",
+        "stbp:p2/stb"
+      ],
+      "translate": [
+        "0 mm",
+        "-1135.7 mm",
+        "0 mm"
+      ]
+    },
+    {
+      "instances": [
+        "altbr"
+      ],
+      "translate": [
+        "0 mm",
+        "946.7 mm",
+        "0 mm"
+      ]
+    },
+    {
+      "instances": [
+        "altbb",
+        "altbbp:p2/altbb",
+        "altbbp:p3/altbb"
+      ],
+      "translate": [
+        "0 mm",
+        "1145.3 mm",
+        "0 mm"
+      ]
+    },
+    {
+      "instances": [
+        "alt",
+        "altrot"
+      ],
+      "translate": [
+        "-275 mm",
+        "0 mm",
+        "0 mm"
+      ]
+    },
+    {
+      "instances": [
+        "alteb",
+        "altebp:p2/alteb",
+        "altebp:p3/alteb"
+      ],
+      "translate": [
+        "-469 mm",
+        "0 mm",
+        "0 mm"
+      ]
+    },
+    {
+      "instances": [
+        "belt"
+      ],
+      "translate": [
+        "-383.3 mm",
+        "0 mm",
+        "0 mm"
+      ]
+    },
+    {
+      "instances": [
+        "iccore",
+        "ictankc",
+        "ictankh"
+      ],
+      "translate": [
+        "-369 mm",
+        "0 mm",
+        "0 mm"
+      ]
+    },
+    {
+      "instances": [
+        "cpcold"
+      ],
+      "translate": [
+        "0 mm",
+        "0 mm",
+        "468.7 mm"
+      ]
+    },
+    {
+      "instances": [
+        "airinl",
+        "airinr",
+        "cphotl",
+        "cphotr"
+      ],
+      "translate": [
+        "0 mm",
+        "0 mm",
+        "-962.9 mm"
+      ]
+    },
+    {
+      "instances": [
+        "hcold1",
+        "hcold1c0",
+        "hcold1c1",
+        "hcold2",
+        "hcold2c0",
+        "hcold2c1",
+        "hhotl",
+        "hhotlc0",
+        "hhotlc1",
+        "hhotr",
+        "hhotrc0",
+        "hhotrc1",
+        "hinl",
+        "hinlc0",
+        "hinlc1",
+        "hinr",
+        "hinrc0",
+        "hinrc1",
+        "hredl",
+        "hredlc0",
+        "hredlc1",
+        "hredr",
+        "hredrc0",
+        "hredrc1"
+      ],
+      "translate": [
+        "-910 mm",
+        "0 mm",
+        "0 mm"
+      ]
+    },
+    {
+      "instances": [
+        "brhose",
+        "brhosec0",
+        "brhosec1",
+        "pcvhose",
+        "pcvhosec0",
+        "pcvhosec1"
+      ],
+      "translate": [
+        "-1482.4 mm",
+        "0 mm",
+        "0 mm"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "features": [
+    "pl0-sk",
+    "pl0",
+    "pl1-sk",
+    "pl1",
+    "b0",
+    "b1",
+    "one",
+    "h0",
+    "h1",
+    "a"
+  ],
+  "format": 1,
+  "kind": "ryucad.part"
+}

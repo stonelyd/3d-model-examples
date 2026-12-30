@@ -1,0 +1,24 @@
+{
+  "format": 21,
+  "kind": "ryucad.feature",
+  "part": "intake-manifold",
+  "placement": {
+    "origin": [
+      "0 mm",
+      "0.000000000001 mm",
+      "0 mm"
+    ],
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "z": [
+      0,
+      -2e-15,
+      1
+    ]
+  },
+  "rev": "working",
+  "type": "insert"
+}

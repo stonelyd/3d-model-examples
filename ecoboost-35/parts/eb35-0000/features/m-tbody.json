@@ -1,0 +1,22 @@
+{
+  "a": {
+    "at": {
+      "feature": "throttle"
+    },
+    "instance": [
+      "manifold"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "face"
+    },
+    "instance": [
+      "tbody"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

@@ -1,0 +1,22 @@
+{
+  "a": {
+    "at": {
+      "feature": "scr-cs"
+    },
+    "instance": [
+      "carrier"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "seat"
+    },
+    "instance": [
+      "rcb"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

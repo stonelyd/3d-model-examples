@@ -1,0 +1,14 @@
+{
+  "features": [
+    "body-sk",
+    "body",
+    "thin",
+    "b-sk",
+    "b",
+    "b-cs",
+    "back",
+    "lk"
+  ],
+  "format": 1,
+  "kind": "ryucad.part"
+}

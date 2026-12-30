@@ -1,0 +1,28 @@
+{
+  "features": [
+    "fl-sk",
+    "fl",
+    "dome",
+    "e-p0",
+    "e-p1",
+    "e-p2",
+    "e-path",
+    "e-sk",
+    "e",
+    "ow",
+    "oe-p0",
+    "oe-p1",
+    "oe-p2",
+    "oe-path",
+    "oe-sk",
+    "oe",
+    "ledge",
+    "b-sk",
+    "b",
+    "b-cs",
+    "face",
+    "out"
+  ],
+  "format": 1,
+  "kind": "ryucad.part"
+}

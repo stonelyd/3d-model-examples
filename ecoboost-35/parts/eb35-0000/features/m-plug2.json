@@ -1,0 +1,23 @@
+{
+  "a": {
+    "at": {
+      "feature": "plug2"
+    },
+    "instance": [
+      "headr",
+      "head"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "seat"
+    },
+    "instance": [
+      "plug2"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

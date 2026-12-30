@@ -1,0 +1,57 @@
+{
+  "constraints": {},
+  "entities": {
+    "axis": {
+      "construction": true,
+      "end": "v3",
+      "start": "v2",
+      "type": "line"
+    },
+    "e1": {
+      "center": "v1",
+      "r_m": 0.0006,
+      "type": "circle"
+    },
+    "v1": {
+      "m": [
+        0.0117,
+        0
+      ],
+      "type": "point"
+    },
+    "v2": {
+      "m": [
+        0,
+        0
+      ],
+      "type": "point"
+    },
+    "v3": {
+      "m": [
+        0,
+        0.001
+      ],
+      "type": "point"
+    }
+  },
+  "format": 2,
+  "kind": "ryucad.feature",
+  "placement": {
+    "origin": [
+      "0 mm",
+      "0 mm",
+      "0 mm"
+    ],
+    "x": [
+      0,
+      1,
+      0
+    ],
+    "z": [
+      0,
+      0,
+      1
+    ]
+  },
+  "type": "sketch"
+}

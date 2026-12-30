@@ -1,0 +1,10 @@
+{
+  "features": [
+    "body-sk",
+    "body",
+    "top",
+    "sp"
+  ],
+  "format": 1,
+  "kind": "ryucad.part"
+}

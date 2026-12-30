@@ -1,0 +1,22 @@
+{
+  "a": {
+    "at": {
+      "feature": "galp-cs"
+    },
+    "instance": [
+      "block"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "out"
+    },
+    "instance": [
+      "galplug"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

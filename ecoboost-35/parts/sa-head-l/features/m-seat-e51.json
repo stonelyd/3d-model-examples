@@ -1,0 +1,22 @@
+{
+  "a": {
+    "at": {
+      "feature": "ve51"
+    },
+    "instance": [
+      "head"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "face"
+    },
+    "instance": [
+      "seat-e51"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

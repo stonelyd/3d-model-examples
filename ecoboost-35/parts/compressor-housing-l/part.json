@@ -1,0 +1,27 @@
+{
+  "features": [
+    "body-sk",
+    "body",
+    "duct",
+    "db",
+    "inl",
+    "ib",
+    "vf-sk",
+    "vf",
+    "pad",
+    "cs-sk",
+    "cs",
+    "cd",
+    "cw-sk",
+    "cw",
+    "act-sk",
+    "act",
+    "act-cs",
+    "act-c",
+    "chra",
+    "out",
+    "in"
+  ],
+  "format": 1,
+  "kind": "ryucad.part"
+}

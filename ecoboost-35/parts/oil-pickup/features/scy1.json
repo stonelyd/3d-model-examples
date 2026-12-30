@@ -1,0 +1,31 @@
+{
+  "format": 3,
+  "kind": "ryucad.feature",
+  "operation": "join",
+  "params": {
+    "x": "1.2 mm",
+    "y": "58.685603004485 mm",
+    "z": "1.2 mm"
+  },
+  "placement": {
+    "origin": [
+      "95.4 mm",
+      "0.657198497758 mm",
+      "-149.5 mm"
+    ],
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "z": [
+      0,
+      0,
+      1
+    ]
+  },
+  "targets": [
+    "tube"
+  ],
+  "type": "box"
+}

@@ -1,0 +1,23 @@
+{
+  "a": {
+    "at": {
+      "feature": "out"
+    },
+    "instance": [
+      "turbol",
+      "thouse"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "j"
+    },
+    "instance": [
+      "dvbl"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

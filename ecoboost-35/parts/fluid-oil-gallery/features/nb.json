@@ -1,0 +1,30 @@
+{
+  "format": 21,
+  "kind": "ryucad.feature",
+  "operation": "join",
+  "params": {
+    "height": "19 mm",
+    "radius": "5.995 mm"
+  },
+  "placement": {
+    "origin": [
+      "14 mm",
+      "-117 mm",
+      "20 mm"
+    ],
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "z": [
+      0,
+      -1,
+      0
+    ]
+  },
+  "targets": [
+    "c/gal"
+  ],
+  "type": "cylinder"
+}

@@ -1,0 +1,24 @@
+{
+  "a": {
+    "at": {
+      "feature": "fface"
+    },
+    "instance": [
+      "block",
+      "block"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "back"
+    },
+    "instance": [
+      "oilpump",
+      "body"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

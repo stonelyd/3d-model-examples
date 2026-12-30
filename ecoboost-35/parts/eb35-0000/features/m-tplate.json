@@ -1,0 +1,23 @@
+{
+  "a": {
+    "at": {
+      "feature": "sh-c"
+    },
+    "instance": [
+      "tbody"
+    ]
+  },
+  "angle": "throttle",
+  "b": {
+    "at": {
+      "feature": "ax"
+    },
+    "instance": [
+      "tplate"
+    ]
+  },
+  "form": "revolute",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

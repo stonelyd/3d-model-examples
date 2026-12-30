@@ -1,0 +1,14 @@
+{
+  "extent": {
+    "length": "26 mm",
+    "type": "blind"
+  },
+  "format": 3,
+  "kind": "ryucad.feature",
+  "operation": "join",
+  "sketch": "tb3-sk",
+  "targets": [
+    "hub"
+  ],
+  "type": "extrude"
+}

@@ -1,0 +1,24 @@
+{
+  "a": {
+    "at": {
+      "feature": "rail"
+    },
+    "instance": [
+      "headl",
+      "head"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "bot"
+    },
+    "instance": [
+      "coverl",
+      "gasket"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

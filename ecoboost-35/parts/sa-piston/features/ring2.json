@@ -1,0 +1,24 @@
+{
+  "format": 4,
+  "kind": "ryucad.feature",
+  "part": "ring-2",
+  "pose": {
+    "origin_m": [
+      0,
+      0,
+      0.018315
+    ],
+    "x": [
+      -0.939692620785908,
+      0.342020143325669,
+      0
+    ],
+    "z": [
+      0,
+      0,
+      1
+    ]
+  },
+  "rev": "working",
+  "type": "instance"
+}

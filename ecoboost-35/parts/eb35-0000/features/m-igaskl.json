@@ -1,0 +1,23 @@
+{
+  "a": {
+    "at": {
+      "feature": "facei"
+    },
+    "instance": [
+      "headl",
+      "head"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "in"
+    },
+    "instance": [
+      "igaskl"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

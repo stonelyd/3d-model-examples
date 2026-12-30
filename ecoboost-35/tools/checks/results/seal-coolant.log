@@ -1,0 +1,7 @@
+coolant: 7 segments, wall 5425 cm2, 2402855 points, bounded by 16 parts; bare inside designated openings 904.1 mm2; elsewhere 0.50 mm2 (corner folds 8.2 mm2)
+    opening: from the radiator (pump inlet neck): 452.1 mm2
+    opening: to the radiator (outlet elbow): 452.1 mm2
+    fit clearance      0.50 mm2 at [-118.8   -8.   142. ] .. [-118.8    8.   158. ] normal [-1.  0.  0.] of ['fv-coolant-pump']
+coolant: ryucad interference 803 pairs, 0 share volume, 0 unchecked 
+    137s
+SEALED

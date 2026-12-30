@@ -1,0 +1,24 @@
+{
+  "format": 4,
+  "kind": "ryucad.feature",
+  "part": "stud-arm-pivot-m8",
+  "pose": {
+    "origin_m": [
+      -0.059000000000000004,
+      0.151356210604656,
+      0.248601634745116
+    ],
+    "x": [
+      0,
+      1,
+      0
+    ],
+    "z": [
+      -1,
+      0,
+      0
+    ]
+  },
+  "rev": "working",
+  "type": "instance"
+}

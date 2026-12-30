@@ -1,0 +1,23 @@
+{
+  "features": [
+    "pad-sk",
+    "pad",
+    "arm-sk",
+    "arm",
+    "web",
+    "rb",
+    "b-sk",
+    "b",
+    "b-cs",
+    "sf0",
+    "sf1",
+    "sf2",
+    "e-sk",
+    "e",
+    "e-cs",
+    "alt",
+    "pad-c"
+  ],
+  "format": 1,
+  "kind": "ryucad.part"
+}

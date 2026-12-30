@@ -1,0 +1,16 @@
+{
+  "form": "points",
+  "format": 24,
+  "from": "p1",
+  "instances": [
+    "rcb"
+  ],
+  "kind": "ryucad.feature",
+  "on": {
+    "feature": "scr-sk",
+    "instance": [
+      "carrier"
+    ]
+  },
+  "type": "instance_pattern"
+}

@@ -1,0 +1,24 @@
+{
+  "format": 4,
+  "kind": "ryucad.feature",
+  "part": "hose-reducer",
+  "pose": {
+    "origin_m": [
+      0.1845,
+      -0.250234200876841,
+      -0.021999999999999003
+    ],
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "z": [
+      0,
+      -1e-14,
+      -1
+    ]
+  },
+  "rev": "working",
+  "type": "instance"
+}

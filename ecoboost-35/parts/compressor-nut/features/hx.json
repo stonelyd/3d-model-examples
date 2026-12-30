@@ -1,0 +1,14 @@
+{
+  "extent": {
+    "length": "6 mm",
+    "type": "blind"
+  },
+  "format": 3,
+  "kind": "ryucad.feature",
+  "operation": "intersect",
+  "sketch": "hx-sk",
+  "targets": [
+    "body"
+  ],
+  "type": "extrude"
+}

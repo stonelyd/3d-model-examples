@@ -1,0 +1,16 @@
+{
+  "format": 3,
+  "groups": [
+    {
+      "edges": [
+        {
+          "feature": "case",
+          "name": "d3d8c65e6aafac3f19d1c1ce506b60c8"
+        }
+      ],
+      "radius": "5 mm"
+    }
+  ],
+  "kind": "ryucad.feature",
+  "type": "fillet"
+}

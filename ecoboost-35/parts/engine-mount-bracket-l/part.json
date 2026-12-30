@@ -1,0 +1,25 @@
+{
+  "features": [
+    "pl",
+    "arm",
+    "rib0-sk",
+    "rib0",
+    "rib1-sk",
+    "rib1",
+    "b-sk",
+    "b",
+    "b-cs",
+    "sf0",
+    "sf1",
+    "sf2",
+    "sf3",
+    "iso-sk",
+    "iso",
+    "iso-cs",
+    "block",
+    "under",
+    "top"
+  ],
+  "format": 1,
+  "kind": "ryucad.part"
+}

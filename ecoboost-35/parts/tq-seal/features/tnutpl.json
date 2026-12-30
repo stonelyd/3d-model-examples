@@ -1,0 +1,16 @@
+{
+  "form": "points",
+  "format": 24,
+  "from": "p1",
+  "instances": [
+    "tnutl"
+  ],
+  "kind": "ryucad.feature",
+  "on": {
+    "feature": "ts-sk",
+    "instance": [
+      "headerl"
+    ]
+  },
+  "type": "instance_pattern"
+}

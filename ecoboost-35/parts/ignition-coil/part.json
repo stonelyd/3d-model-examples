@@ -1,0 +1,17 @@
+{
+  "features": [
+    "body-sk",
+    "body",
+    "head",
+    "ear-sk",
+    "ear",
+    "conn",
+    "earr",
+    "b-sk",
+    "b",
+    "b-cs",
+    "s"
+  ],
+  "format": 1,
+  "kind": "ryucad.part"
+}

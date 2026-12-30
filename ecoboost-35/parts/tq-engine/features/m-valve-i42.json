@@ -1,0 +1,25 @@
+{
+  "a": {
+    "at": {
+      "feature": "vi42"
+    },
+    "instance": [
+      "headl",
+      "head"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "face"
+    },
+    "instance": [
+      "valve-i42",
+      "valve"
+    ]
+  },
+  "distance": "0 mm - max(0 mm, 9.2 mm * (1 - (min(1, abs((crank / 1 deg + 490) - 720 * floor((crank / 1 deg + 490) / 720) - 360) / 130))^2)^2 * (1 + 0.6 * (min(1, abs((crank / 1 deg + 490) - 720 * floor((crank / 1 deg + 490) / 720) - 360) / 130))^2) - 0.19 mm)",
+  "form": "slider",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

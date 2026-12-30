@@ -1,0 +1,24 @@
+{
+  "a": {
+    "at": {
+      "feature": "pin-c"
+    },
+    "instance": [
+      "turbol",
+      "wglever"
+    ]
+  },
+  "angle": "180 deg - atan((30 * (1 - cos(wastegate))) / (115 - 30 * sin(wastegate))) - wastegate",
+  "b": {
+    "at": {
+      "feature": "pin"
+    },
+    "instance": [
+      "wrodl"
+    ]
+  },
+  "form": "revolute",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

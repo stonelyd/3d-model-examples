@@ -1,0 +1,29 @@
+{
+  "features": [
+    "sh",
+    "body",
+    "t0-sk",
+    "t0",
+    "t1-sk",
+    "t1",
+    "t2-sk",
+    "t2",
+    "t3-sk",
+    "t3",
+    "t4-sk",
+    "t4",
+    "t5-sk",
+    "t5",
+    "t6-sk",
+    "t6",
+    "t7-sk",
+    "t7",
+    "t8-sk",
+    "t8",
+    "t9-sk",
+    "t9",
+    "ax"
+  ],
+  "format": 1,
+  "kind": "ryucad.part"
+}

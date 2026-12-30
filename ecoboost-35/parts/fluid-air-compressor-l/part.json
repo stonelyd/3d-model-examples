@@ -1,0 +1,26 @@
+{
+  "features": [
+    "cs-sk",
+    "cs",
+    "cw-sk",
+    "cw",
+    "cd",
+    "el-p0",
+    "el-p1",
+    "el-p2",
+    "el-path",
+    "el-sk",
+    "el",
+    "gp",
+    "x1",
+    "xs1",
+    "x2",
+    "xs2",
+    "x3",
+    "xs3",
+    "x4",
+    "xs4"
+  ],
+  "format": 1,
+  "kind": "ryucad.part"
+}

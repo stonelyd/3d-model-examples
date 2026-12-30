@@ -1,0 +1,23 @@
+{
+  "a": {
+    "at": {
+      "feature": "inj1"
+    },
+    "instance": [
+      "headr",
+      "head"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "inj"
+    },
+    "instance": [
+      "railr"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

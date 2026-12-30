@@ -1,0 +1,22 @@
+{
+  "a": {
+    "at": {
+      "feature": "end"
+    },
+    "instance": [
+      "dhub"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "bot"
+    },
+    "instance": [
+      "dwash"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

@@ -1,0 +1,14 @@
+{
+  "extent": {
+    "length": "100 mm",
+    "type": "blind"
+  },
+  "format": 3,
+  "kind": "ryucad.feature",
+  "operation": "intersect",
+  "sketch": "rf2-sk",
+  "targets": [
+    "ch2"
+  ],
+  "type": "extrude"
+}

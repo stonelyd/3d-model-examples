@@ -1,0 +1,21 @@
+{
+  "bottom": {
+    "drill": "118 deg"
+  },
+  "depth": {
+    "blind": "38 mm"
+  },
+  "form": "simple",
+  "format": 23,
+  "kind": "ryucad.feature",
+  "sketch": "bolt-sk",
+  "targets": [
+    "shaft"
+  ],
+  "thread": {
+    "depth": "32 mm",
+    "size": "M12",
+    "standard": "iso_metric"
+  },
+  "type": "hole"
+}

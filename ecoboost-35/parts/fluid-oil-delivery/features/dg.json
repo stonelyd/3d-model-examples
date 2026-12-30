@@ -1,0 +1,8 @@
+{
+  "format": 21,
+  "kind": "ryucad.feature",
+  "solids": [
+    "c/gal"
+  ],
+  "type": "delete_body"
+}

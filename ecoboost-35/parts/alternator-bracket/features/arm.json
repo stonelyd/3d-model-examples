@@ -1,0 +1,14 @@
+{
+  "extent": {
+    "length": "12 mm",
+    "type": "blind"
+  },
+  "format": 3,
+  "kind": "ryucad.feature",
+  "operation": "join",
+  "sketch": "arm-sk",
+  "targets": [
+    "pad"
+  ],
+  "type": "extrude"
+}

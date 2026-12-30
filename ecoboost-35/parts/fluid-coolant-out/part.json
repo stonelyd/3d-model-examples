@@ -1,0 +1,15 @@
+{
+  "features": [
+    "ow",
+    "oe-p0",
+    "oe-p1",
+    "oe-p2",
+    "oe-path",
+    "oe-sk",
+    "oe",
+    "x1",
+    "xs1"
+  ],
+  "format": 1,
+  "kind": "ryucad.part"
+}

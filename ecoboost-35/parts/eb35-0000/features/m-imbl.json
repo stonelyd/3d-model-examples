@@ -1,0 +1,22 @@
+{
+  "a": {
+    "at": {
+      "feature": "ml-cs"
+    },
+    "instance": [
+      "manifold"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "seat"
+    },
+    "instance": [
+      "imbl"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

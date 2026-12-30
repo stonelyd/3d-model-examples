@@ -1,0 +1,12 @@
+{
+  "features": [
+    "body-sk",
+    "body",
+    "grv-sk",
+    "grv",
+    "oh",
+    "c"
+  ],
+  "format": 1,
+  "kind": "ryucad.part"
+}

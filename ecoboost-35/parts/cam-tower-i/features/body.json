@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "kind": "ryucad.feature",
+  "params": {
+    "x": "16 mm",
+    "y": "58 mm",
+    "z": "23.503823736851 mm"
+  },
+  "placement": {
+    "origin": [
+      "-8 mm",
+      "-29 mm",
+      "0 mm"
+    ],
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "z": [
+      0,
+      0,
+      1
+    ]
+  },
+  "type": "box"
+}

@@ -1,0 +1,12 @@
+{
+  "format": 8,
+  "kind": "ryucad.feature",
+  "law": "minimal",
+  "path": {
+    "feature": "p52-path"
+  },
+  "profile": {
+    "sketch": "p52-sk"
+  },
+  "type": "sweep"
+}

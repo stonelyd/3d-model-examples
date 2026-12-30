@@ -1,0 +1,25 @@
+{
+  "a": {
+    "at": {
+      "feature": "vi52"
+    },
+    "instance": [
+      "headl",
+      "head"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "face"
+    },
+    "instance": [
+      "valve-i52",
+      "valve"
+    ]
+  },
+  "distance": "0 mm",
+  "form": "slider",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

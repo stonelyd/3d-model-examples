@@ -1,0 +1,37 @@
+exhaust: 8 segments, wall 3288 cm2, 1322105 points, bounded by 43 parts; bare inside designated openings 5775.2 mm2; elsewhere 682.61 mm2 (corner folds 5.6 mm2)
+    opening: valve throat e11: 179.7 mm2
+    opening: valve throat e12: 179.7 mm2
+    opening: valve throat e21: 179.7 mm2
+    opening: valve throat e22: 179.7 mm2
+    opening: valve throat e31: 179.7 mm2
+    opening: valve throat e32: 179.7 mm2
+    opening: tailpipe R: 1809.2 mm2
+    opening: shaft clearance, turbine R: 0.0 mm2
+    opening: valve throat e41: 179.7 mm2
+    opening: valve throat e42: 179.7 mm2
+    opening: valve throat e51: 179.7 mm2
+    opening: valve throat e52: 179.7 mm2
+    opening: valve throat e61: 179.7 mm2
+    opening: valve throat e62: 179.7 mm2
+    opening: tailpipe L: 1809.2 mm2
+    opening: shaft clearance, turbine L: 0.0 mm2
+    LEAK    113.08 mm2 at [ 43.5 179.5 181.6] .. [ 67.5 191.9 202.6] normal [ 1.   -0.02 -0.03] of ['fv-exhaust-header-r']
+    LEAK    113.08 mm2 at [  7.5 179.5 181.6] .. [ 31.5 191.9 202.6] normal [ 1.   -0.02 -0.03] of ['fv-exhaust-header-r']
+    LEAK    113.08 mm2 at [113.5 179.5 181.6] .. [137.5 191.9 202.6] normal [ 1.   -0.02 -0.03] of ['fv-exhaust-header-r']
+    LEAK    113.08 mm2 at [255.5 179.5 181.6] .. [279.5 191.9 202.6] normal [ 1.   -0.02 -0.03] of ['fv-exhaust-header-r']
+    LEAK    113.08 mm2 at [149.5 179.5 181.6] .. [173.5 191.9 202.6] normal [ 1.   -0.02 -0.03] of ['fv-exhaust-header-r']
+    LEAK    113.08 mm2 at [219.5 179.5 181.6] .. [243.5 191.9 202.6] normal [ 1.   -0.02 -0.03] of ['fv-exhaust-header-r']
+    fit clearance      0.35 mm2 at [ 295.7 -166.5  217.3] .. [ 301.3 -162.6  221.2] normal [ 0.   -0.71  0.71] of ['fv-exhaust-ports-l']
+    fit clearance      0.35 mm2 at [ 259.7 -166.5  217.3] .. [ 265.3 -162.6  221.2] normal [ 0.   -0.71  0.71] of ['fv-exhaust-ports-l']
+    fit clearance      0.35 mm2 at [264.7 162.6 217.3] .. [270.3 166.5 221.2] normal [0.   0.71 0.71] of ['fv-exhaust-ports-r']
+    fit clearance      0.35 mm2 at [ 189.7 -166.5  217.3] .. [ 195.3 -162.6  221.2] normal [ 0.   -0.71  0.71] of ['fv-exhaust-ports-l']
+    fit clearance      0.35 mm2 at [ 153.7 -166.5  217.3] .. [ 159.3 -162.6  221.2] normal [ 0.   -0.71  0.71] of ['fv-exhaust-ports-l']
+    fit clearance      0.35 mm2 at [228.7 162.6 217.3] .. [234.3 166.5 221.2] normal [0.   0.71 0.71] of ['fv-exhaust-ports-r']
+    fit clearance      0.35 mm2 at [158.7 162.6 217.3] .. [164.3 166.5 221.2] normal [0.   0.71 0.71] of ['fv-exhaust-ports-r']
+    fit clearance      0.35 mm2 at [ 16.7 162.6 217.3] .. [ 22.3 166.5 221.2] normal [0.   0.71 0.71] of ['fv-exhaust-ports-r']
+    fit clearance      0.35 mm2 at [122.7 162.6 217.3] .. [128.3 166.5 221.2] normal [0.   0.71 0.71] of ['fv-exhaust-ports-r']
+    fit clearance      0.35 mm2 at [  47.7 -166.5  217.3] .. [  53.3 -162.6  221.2] normal [ 0.   -0.71  0.71] of ['fv-exhaust-ports-l']
+    fit clearance      0.35 mm2 at [ 52.7 162.6 217.3] .. [ 58.3 166.5 221.2] normal [0.   0.71 0.71] of ['fv-exhaust-ports-r']
+    fit clearance      0.35 mm2 at [  83.7 -166.5  217.3] .. [  89.3 -162.6  221.2] normal [ 0.   -0.71  0.71] of ['fv-exhaust-ports-l']
+    29s
+NOT SEALED (1 findings)

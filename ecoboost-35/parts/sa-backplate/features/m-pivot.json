@@ -1,0 +1,22 @@
+{
+  "a": {
+    "at": {
+      "feature": "piv-cs"
+    },
+    "instance": [
+      "plate"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "seat"
+    },
+    "instance": [
+      "pivot"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

@@ -1,0 +1,17 @@
+{
+  "form": "points",
+  "format": 24,
+  "from": "p1",
+  "instances": [
+    "wpb"
+  ],
+  "kind": "ryucad.feature",
+  "on": {
+    "feature": "b-sk",
+    "instance": [
+      "wpump",
+      "housing"
+    ]
+  },
+  "type": "instance_pattern"
+}

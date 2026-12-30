@@ -1,0 +1,38 @@
+{
+  "features": [
+    "plate",
+    "pb",
+    "m-pb",
+    "pbp",
+    "gtop",
+    "m-gtop",
+    "gtb",
+    "m-gtb",
+    "gtbp",
+    "pivot",
+    "m-pivot",
+    "arm",
+    "m-arm",
+    "tens",
+    "m-tens",
+    "tb",
+    "m-tb",
+    "tbp",
+    "plunger",
+    "m-plunger"
+  ],
+  "format": 3,
+  "items": {
+    "bolt-m6x16": 2,
+    "bolt-m6x28": 8,
+    "bolt-m6x30": 4,
+    "guide-top": 3,
+    "stud-arm-pivot-m8": 5,
+    "tensioner-arm": 6,
+    "tensioner-body": 7,
+    "tensioner-plunger": 9,
+    "timing-backplate": 1
+  },
+  "kind": "ryucad.part",
+  "part_kind": "assembly"
+}

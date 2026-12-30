@@ -1,0 +1,22 @@
+{
+  "a": {
+    "at": {
+      "feature": "rel"
+    },
+    "instance": [
+      "body"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "top"
+    },
+    "instance": [
+      "plunger"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

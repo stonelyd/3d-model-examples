@@ -1,0 +1,16 @@
+{
+  "format": 8,
+  "kind": "ryucad.feature",
+  "law": "minimal",
+  "operation": "cut",
+  "path": {
+    "feature": "bore-path"
+  },
+  "profile": {
+    "sketch": "bore-sk"
+  },
+  "targets": [
+    "tube"
+  ],
+  "type": "sweep"
+}

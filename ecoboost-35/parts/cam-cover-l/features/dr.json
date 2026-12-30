@@ -1,0 +1,22 @@
+{
+  "angle": "1.5 deg",
+  "faces": [
+    {
+      "feature": "body",
+      "name": "0a4c13ee0eae29c5da0f8200407ba1d8"
+    },
+    {
+      "feature": "body",
+      "name": "864f4281826dd44e44d44903a123a862"
+    },
+    {
+      "feature": "body",
+      "name": "681112ad9d7d65a5e530510b3aa62afe"
+    }
+  ],
+  "format": 18,
+  "kind": "ryucad.feature",
+  "neutral": "xy",
+  "target": "body",
+  "type": "draft"
+}

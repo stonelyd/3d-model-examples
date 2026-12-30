@@ -1,0 +1,16 @@
+{
+  "format": 8,
+  "kind": "ryucad.feature",
+  "law": "minimal",
+  "operation": "cut",
+  "path": {
+    "feature": "w-path"
+  },
+  "profile": {
+    "sketch": "w-sk"
+  },
+  "targets": [
+    "t"
+  ],
+  "type": "sweep"
+}

@@ -1,0 +1,22 @@
+{
+  "a": {
+    "at": {
+      "feature": "w"
+    },
+    "instance": [
+      "manifold"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "w"
+    },
+    "instance": [
+      "pcvhose"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

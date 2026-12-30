@@ -1,0 +1,16 @@
+{
+  "form": "points",
+  "format": 24,
+  "from": "p1",
+  "instances": [
+    "tfcl"
+  ],
+  "kind": "ryucad.feature",
+  "on": {
+    "feature": "b1-sk",
+    "instance": [
+      "tfeedl"
+    ]
+  },
+  "type": "instance_pattern"
+}

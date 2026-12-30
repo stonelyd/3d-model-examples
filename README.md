@@ -7,6 +7,7 @@ Every mechanism passes `ryucad check` with 0 errors and 0 warnings, has 0 interf
 ## Flagship
 | Model | Preview | Notes |
 |---|---|---|
+| [3.5 L EcoBoost twin-turbo V6](ecoboost-35/) | ![](ecoboost-35/images/hero.png) | 1,214 parts driven by one crank angle: chains, cams, valves, pistons, turbos. 10,164 pairs at rest and 72 crank angles, 0 unintended interferences ([bolt threads and press fits overlap on purpose](ecoboost-35/README.md#verified)). `ryucad check`: 0 errors, 22 warnings. Written with ryucad's Python client |
 | [UR-style 6-axis robot arm](ur-arm/) | ![](ur-arm/images/arm-pose.png) | 343 occurrences, strain-wave 80:1 joints, 1,703 pairs, 0 interferences |
 
 ## Mechanisms

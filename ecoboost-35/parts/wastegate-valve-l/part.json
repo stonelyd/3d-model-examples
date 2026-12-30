@@ -1,0 +1,10 @@
+{
+  "features": [
+    "sh",
+    "disc",
+    "arm",
+    "f"
+  ],
+  "format": 1,
+  "kind": "ryucad.part"
+}

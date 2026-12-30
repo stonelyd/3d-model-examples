@@ -1,0 +1,15 @@
+{
+  "depth": "through_all",
+  "form": "simple",
+  "format": 23,
+  "kind": "ryucad.feature",
+  "sketch": "plug-sk",
+  "targets": [
+    "body"
+  ],
+  "thread": {
+    "size": "M12",
+    "standard": "iso_metric"
+  },
+  "type": "hole"
+}

@@ -1,0 +1,13 @@
+{
+  "features": [
+    "body-sk",
+    "body",
+    "vac",
+    "t-sk",
+    "t",
+    "t-cs",
+    "f"
+  ],
+  "format": 1,
+  "kind": "ryucad.part"
+}

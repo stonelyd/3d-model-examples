@@ -1,0 +1,22 @@
+{
+  "a": {
+    "at": {
+      "feature": "bolt-cs"
+    },
+    "instance": [
+      "cap"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "seat"
+    },
+    "instance": [
+      "bolt"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

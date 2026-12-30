@@ -1,0 +1,23 @@
+{
+  "features": [
+    "cx",
+    "ci1",
+    "ci0",
+    "tc",
+    "by",
+    "w-p0",
+    "w-p1",
+    "w-p2",
+    "w-p3",
+    "w-p4",
+    "w-path",
+    "w-sk",
+    "w",
+    "uw",
+    "bell",
+    "x1",
+    "xs1"
+  ],
+  "format": 1,
+  "kind": "ryucad.part"
+}

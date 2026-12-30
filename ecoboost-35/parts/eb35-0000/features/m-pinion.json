@@ -1,0 +1,23 @@
+{
+  "a": {
+    "at": {
+      "feature": "ax"
+    },
+    "instance": [
+      "starter"
+    ]
+  },
+  "angle": "0 deg",
+  "b": {
+    "at": {
+      "feature": "ax"
+    },
+    "instance": [
+      "pinion"
+    ]
+  },
+  "form": "revolute",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

@@ -1,0 +1,24 @@
+{
+  "format": 4,
+  "kind": "ryucad.feature",
+  "part": "bolt-m6x35",
+  "pose": {
+    "origin_m": [
+      0.3095,
+      0.18923420087684,
+      0.10200000000000001
+    ],
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "z": [
+      0,
+      -1,
+      -1e-14
+    ]
+  },
+  "rev": "working",
+  "type": "instance"
+}

@@ -1,0 +1,27 @@
+{
+  "features": [
+    "t-p0",
+    "t-p1",
+    "t-p2",
+    "t-p3",
+    "t-p4",
+    "t-path",
+    "t-sk",
+    "t",
+    "ti-p0",
+    "ti-p1",
+    "ti-p2",
+    "ti-p3",
+    "ti-p4",
+    "ti-path",
+    "ti-sk",
+    "ti",
+    "g0",
+    "g1",
+    "w",
+    "c0",
+    "c1"
+  ],
+  "format": 1,
+  "kind": "ryucad.part"
+}

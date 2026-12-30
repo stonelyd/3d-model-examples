@@ -1,0 +1,22 @@
+{
+  "a": {
+    "at": {
+      "feature": "axis"
+    },
+    "instance": [
+      "cam"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "ax"
+    },
+    "instance": [
+      "stator"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

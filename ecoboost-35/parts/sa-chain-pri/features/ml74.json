@@ -1,0 +1,30 @@
+{
+  "a": {
+    "at": {
+      "feature": "lk"
+    },
+    "instance": [
+      "guide"
+    ],
+    "offset": {
+      "origin": [
+        "y74",
+        "z74",
+        "0 mm"
+      ]
+    }
+  },
+  "angle": "atan2(z75 - z74, y75 - y74)",
+  "b": {
+    "at": {
+      "feature": "a"
+    },
+    "instance": [
+      "l74"
+    ]
+  },
+  "form": "revolute",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

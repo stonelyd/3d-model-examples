@@ -1,0 +1,22 @@
+{
+  "a": {
+    "at": {
+      "feature": "b"
+    },
+    "instance": [
+      "dvbr"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "seat"
+    },
+    "instance": [
+      "dvbbr"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

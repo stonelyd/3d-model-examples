@@ -1,0 +1,9 @@
+{
+  "axis": "z",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "pitch": "5.791538461538 mm",
+  "radius": "12 mm",
+  "turns": "6.5",
+  "type": "helix"
+}

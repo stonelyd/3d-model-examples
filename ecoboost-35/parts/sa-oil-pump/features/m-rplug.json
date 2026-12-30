@@ -1,0 +1,22 @@
+{
+  "a": {
+    "at": {
+      "feature": "relp-cs"
+    },
+    "instance": [
+      "body"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "seat"
+    },
+    "instance": [
+      "rplug"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

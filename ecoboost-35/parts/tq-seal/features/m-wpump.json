@@ -1,0 +1,24 @@
+{
+  "a": {
+    "at": {
+      "feature": "face"
+    },
+    "instance": [
+      "cover",
+      "cover"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "back"
+    },
+    "instance": [
+      "wpump",
+      "gasket"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

@@ -1,0 +1,13 @@
+{
+  "format": 21,
+  "kind": "ryucad.feature",
+  "op": "subtract",
+  "target": "case",
+  "tools": [
+    "i-jacket-r/o0",
+    "i-jacket-l/o0",
+    "i-oil-block/gal",
+    "i-oil-block/feed"
+  ],
+  "type": "boolean"
+}

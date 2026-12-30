@@ -1,0 +1,23 @@
+{
+  "a": {
+    "at": {
+      "feature": "drainl"
+    },
+    "instance": [
+      "block",
+      "block"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "block"
+    },
+    "instance": [
+      "tdrainl"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

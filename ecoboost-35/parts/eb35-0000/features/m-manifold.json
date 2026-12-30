@@ -1,0 +1,22 @@
+{
+  "a": {
+    "at": {
+      "feature": "out"
+    },
+    "instance": [
+      "igaskr"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "inr"
+    },
+    "instance": [
+      "manifold"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

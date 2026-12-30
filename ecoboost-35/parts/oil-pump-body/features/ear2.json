@@ -1,0 +1,14 @@
+{
+  "extent": {
+    "length": "14 mm",
+    "type": "blind"
+  },
+  "format": 3,
+  "kind": "ryucad.feature",
+  "operation": "join",
+  "sketch": "ear2-sk",
+  "targets": [
+    "disc"
+  ],
+  "type": "extrude"
+}

@@ -1,0 +1,16 @@
+{
+  "form": "points",
+  "format": 24,
+  "from": "p1",
+  "instances": [
+    "mbi1"
+  ],
+  "kind": "ryucad.feature",
+  "on": {
+    "feature": "vin-sk",
+    "instance": [
+      "cap1"
+    ]
+  },
+  "type": "instance_pattern"
+}

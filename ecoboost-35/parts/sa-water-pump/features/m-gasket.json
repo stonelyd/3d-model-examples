@@ -1,0 +1,22 @@
+{
+  "a": {
+    "at": {
+      "feature": "back"
+    },
+    "instance": [
+      "housing"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "front"
+    },
+    "instance": [
+      "gasket"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

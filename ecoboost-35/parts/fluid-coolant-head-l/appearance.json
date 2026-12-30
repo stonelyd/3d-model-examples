@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "kind": "ryucad.appearance",
+  "part": {
+    "material": true,
+    "opacity": 0.55
+  }
+}

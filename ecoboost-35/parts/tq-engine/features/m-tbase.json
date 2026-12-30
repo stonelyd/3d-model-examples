@@ -1,0 +1,23 @@
+{
+  "a": {
+    "at": {
+      "feature": "tens"
+    },
+    "instance": [
+      "cover",
+      "cover"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "back"
+    },
+    "instance": [
+      "tbase"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

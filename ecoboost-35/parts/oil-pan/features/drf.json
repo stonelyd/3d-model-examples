@@ -1,0 +1,26 @@
+{
+  "angle": "2 deg",
+  "faces": [
+    {
+      "feature": "sump",
+      "name": "255e73708828831d5393aa4a0874ac91"
+    },
+    {
+      "feature": "sump",
+      "name": "b1da057e8315838a31fdf7302d2f36dc"
+    },
+    {
+      "feature": "sump",
+      "name": "8be83c5c553238796a0dd9e07b09fb86"
+    },
+    {
+      "feature": "sump",
+      "name": "757df9db311fbc367e3808039c486003"
+    }
+  ],
+  "format": 18,
+  "kind": "ryucad.feature",
+  "neutral": "xy",
+  "target": "sump",
+  "type": "draft"
+}

@@ -1,0 +1,23 @@
+{
+  "a": {
+    "at": {
+      "feature": "tun-c"
+    },
+    "instance": [
+      "backplate",
+      "plate"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "fr"
+    },
+    "instance": [
+      "cpipe"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

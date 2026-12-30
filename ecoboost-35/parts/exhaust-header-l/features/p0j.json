@@ -1,0 +1,16 @@
+{
+  "format": 8,
+  "kind": "ryucad.feature",
+  "law": "minimal",
+  "operation": "join",
+  "path": {
+    "feature": "p0j-path"
+  },
+  "profile": {
+    "sketch": "p0j-sk"
+  },
+  "targets": [
+    "fl"
+  ],
+  "type": "sweep"
+}

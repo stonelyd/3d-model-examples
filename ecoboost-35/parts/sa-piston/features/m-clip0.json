@@ -1,0 +1,22 @@
+{
+  "a": {
+    "at": {
+      "feature": "cl0"
+    },
+    "instance": [
+      "piston"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "c"
+    },
+    "instance": [
+      "clip0"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

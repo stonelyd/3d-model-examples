@@ -1,0 +1,22 @@
+{
+  "a": {
+    "at": {
+      "feature": "dwl-cs"
+    },
+    "instance": [
+      "block"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "mid"
+    },
+    "instance": [
+      "dwl"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

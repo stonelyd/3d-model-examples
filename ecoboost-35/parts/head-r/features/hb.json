@@ -1,0 +1,12 @@
+{
+  "depth": "through_all",
+  "diameter": "13 mm",
+  "form": "simple",
+  "format": 3,
+  "kind": "ryucad.feature",
+  "sketch": "hb-sk",
+  "targets": [
+    "body"
+  ],
+  "type": "hole"
+}

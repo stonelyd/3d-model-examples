@@ -1,0 +1,9 @@
+{
+  "features": [
+    "body-sk",
+    "body",
+    "bot"
+  ],
+  "format": 1,
+  "kind": "ryucad.part"
+}

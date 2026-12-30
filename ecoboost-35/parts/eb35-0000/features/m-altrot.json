@@ -1,0 +1,23 @@
+{
+  "a": {
+    "at": {
+      "feature": "rear"
+    },
+    "instance": [
+      "alt"
+    ]
+  },
+  "angle": "0 deg - crank * 2.6",
+  "b": {
+    "at": {
+      "feature": "rear"
+    },
+    "instance": [
+      "altrot"
+    ]
+  },
+  "form": "revolute",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

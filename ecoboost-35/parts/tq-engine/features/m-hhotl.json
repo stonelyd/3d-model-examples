@@ -1,0 +1,29 @@
+{
+  "a": {
+    "at": {
+      "feature": "n-l"
+    },
+    "instance": [
+      "ictankh"
+    ],
+    "offset": {
+      "origin": [
+        "0 mm",
+        "0 mm",
+        "2 mm"
+      ]
+    }
+  },
+  "b": {
+    "at": {
+      "feature": "m"
+    },
+    "instance": [
+      "hhotl"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

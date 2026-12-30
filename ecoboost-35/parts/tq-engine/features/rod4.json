@@ -1,0 +1,24 @@
+{
+  "format": 4,
+  "kind": "ryucad.feature",
+  "part": "sa-rod",
+  "pose": {
+    "origin_m": [
+      0.0685,
+      0.04335,
+      0
+    ],
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "z": [
+      0,
+      -0.697594481613319,
+      0.716492804724963
+    ]
+  },
+  "rev": "working",
+  "type": "instance"
+}

@@ -1,0 +1,22 @@
+{
+  "a": {
+    "at": {
+      "feature": "fr"
+    },
+    "instance": [
+      "stator"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "back"
+    },
+    "instance": [
+      "pcover"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

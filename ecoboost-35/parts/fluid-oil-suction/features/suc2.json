@@ -1,0 +1,30 @@
+{
+  "format": 3,
+  "kind": "ryucad.feature",
+  "operation": "join",
+  "params": {
+    "height": "42 mm",
+    "radius": "7 mm"
+  },
+  "placement": {
+    "origin": [
+      "-24.5 mm",
+      "30 mm",
+      "-58 mm"
+    ],
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "z": [
+      0,
+      0,
+      1
+    ]
+  },
+  "targets": [
+    "suc"
+  ],
+  "type": "cylinder"
+}

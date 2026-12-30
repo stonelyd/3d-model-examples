@@ -1,0 +1,18 @@
+{
+  "features": [
+    "c",
+    "dg",
+    "tdr",
+    "tsr",
+    "tdl",
+    "tsl",
+    "mbc-gal",
+    "nb",
+    "nh",
+    "nc",
+    "el-sk",
+    "el"
+  ],
+  "format": 1,
+  "kind": "ryucad.part"
+}

@@ -1,0 +1,29 @@
+{
+  "features": [
+    "housing",
+    "gasket",
+    "m-gasket",
+    "bearing",
+    "m-bearing",
+    "seal",
+    "m-seal",
+    "shaft",
+    "m-shaft",
+    "impeller",
+    "m-impeller",
+    "pulley",
+    "m-pulley"
+  ],
+  "format": 3,
+  "items": {
+    "water-pump-bearing": 3,
+    "water-pump-gasket": 2,
+    "water-pump-housing": 1,
+    "water-pump-impeller": 6,
+    "water-pump-pulley": 7,
+    "water-pump-seal": 4,
+    "water-pump-shaft": 5
+  },
+  "kind": "ryucad.part",
+  "part_kind": "assembly"
+}

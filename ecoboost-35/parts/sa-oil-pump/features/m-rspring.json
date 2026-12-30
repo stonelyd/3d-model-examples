@@ -1,0 +1,22 @@
+{
+  "a": {
+    "at": {
+      "feature": "sp"
+    },
+    "instance": [
+      "plunger"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "top"
+    },
+    "instance": [
+      "rspring"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

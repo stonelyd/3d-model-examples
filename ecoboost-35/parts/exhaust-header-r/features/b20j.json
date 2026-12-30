@@ -1,0 +1,16 @@
+{
+  "format": 8,
+  "kind": "ryucad.feature",
+  "law": "minimal",
+  "operation": "join",
+  "path": {
+    "feature": "b20j-path"
+  },
+  "profile": {
+    "sketch": "b20j-sk"
+  },
+  "targets": [
+    "fl"
+  ],
+  "type": "sweep"
+}

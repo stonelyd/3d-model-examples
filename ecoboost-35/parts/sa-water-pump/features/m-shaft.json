@@ -1,0 +1,23 @@
+{
+  "a": {
+    "at": {
+      "feature": "ax"
+    },
+    "instance": [
+      "housing"
+    ]
+  },
+  "angle": "crank * 1.418",
+  "b": {
+    "at": {
+      "feature": "ax"
+    },
+    "instance": [
+      "shaft"
+    ]
+  },
+  "form": "revolute",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

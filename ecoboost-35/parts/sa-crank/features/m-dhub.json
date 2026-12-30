@@ -1,0 +1,22 @@
+{
+  "a": {
+    "at": {
+      "feature": "fr"
+    },
+    "instance": [
+      "sprocket"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "back"
+    },
+    "instance": [
+      "dhub"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

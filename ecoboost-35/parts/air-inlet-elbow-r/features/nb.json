@@ -1,0 +1,30 @@
+{
+  "format": 3,
+  "kind": "ryucad.feature",
+  "operation": "join",
+  "params": {
+    "major_radius": "7 mm",
+    "minor_radius": "0.8 mm"
+  },
+  "placement": {
+    "origin": [
+      "53.5 mm",
+      "274.234200876839 mm",
+      "99 mm"
+    ],
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "z": [
+      0,
+      0,
+      1
+    ]
+  },
+  "targets": [
+    "t"
+  ],
+  "type": "torus"
+}

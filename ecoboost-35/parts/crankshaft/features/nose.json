@@ -1,0 +1,21 @@
+{
+  "bottom": {
+    "drill": "118 deg"
+  },
+  "depth": {
+    "blind": "46 mm"
+  },
+  "form": "simple",
+  "format": 23,
+  "kind": "ryucad.feature",
+  "sketch": "nose-sk",
+  "targets": [
+    "m0"
+  ],
+  "thread": {
+    "depth": "40 mm",
+    "size": "M16",
+    "standard": "iso_metric"
+  },
+  "type": "hole"
+}

@@ -1,0 +1,22 @@
+{
+  "a": {
+    "at": {
+      "feature": "drain-cs"
+    },
+    "instance": [
+      "pan"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "seat"
+    },
+    "instance": [
+      "drain"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

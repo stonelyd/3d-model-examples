@@ -1,0 +1,10 @@
+== all bolts
+27 ops  
+eb35-0000: 288 bolts, 10164 pairs, bolts that overlap anything: 0, unchecked 0
+== one manifold bolt row moved 0.3 mm
+28 ops  
+eb35-0000 with imbR moved 0.3 mm: 288 bolts, 10161 pairs, bolts that overlap anything: 4, unchecked 0
+    18.43 mm3 head-r bolt-m8x35 eb35-0000/headr/head/body eb35-0000/imbrp:p3/imbr/body
+    18.43 mm3 head-r bolt-m8x35 eb35-0000/headr/head/body eb35-0000/imbr/body
+    18.43 mm3 head-r bolt-m8x35 eb35-0000/headr/head/body eb35-0000/imbrp:p2/imbr/body
+    18.43 mm3 head-r bolt-m8x35 eb35-0000/headr/head/body eb35-0000/imbrp:p4/imbr/body

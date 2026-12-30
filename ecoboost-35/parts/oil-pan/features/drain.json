@@ -1,0 +1,16 @@
+{
+  "depth": "through_all",
+  "form": "simple",
+  "format": 23,
+  "kind": "ryucad.feature",
+  "sketch": "drain-sk",
+  "targets": [
+    "sump"
+  ],
+  "thread": {
+    "pitch": "1.5 mm",
+    "size": "M14",
+    "standard": "iso_metric"
+  },
+  "type": "hole"
+}

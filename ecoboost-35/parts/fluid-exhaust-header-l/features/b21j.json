@@ -1,0 +1,16 @@
+{
+  "format": 8,
+  "kind": "ryucad.feature",
+  "law": "minimal",
+  "operation": "join",
+  "path": {
+    "feature": "b21j-path"
+  },
+  "profile": {
+    "sketch": "b21j-sk"
+  },
+  "targets": [
+    "balli"
+  ],
+  "type": "sweep"
+}

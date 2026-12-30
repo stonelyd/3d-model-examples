@@ -1,0 +1,13 @@
+{
+  "features": [
+    "body",
+    "bore",
+    "b-sk",
+    "b",
+    "b-cs",
+    "foot",
+    "top"
+  ],
+  "format": 1,
+  "kind": "ryucad.part"
+}

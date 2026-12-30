@@ -1,0 +1,8 @@
+{
+  "format": 21,
+  "kind": "ryucad.feature",
+  "solids": [
+    "c/feed"
+  ],
+  "type": "delete_body"
+}

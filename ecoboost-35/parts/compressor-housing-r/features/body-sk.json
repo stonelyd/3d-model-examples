@@ -1,0 +1,117 @@
+{
+  "constraints": {},
+  "entities": {
+    "e1": {
+      "center": "v3",
+      "end": "v2",
+      "start": "v1",
+      "type": "arc"
+    },
+    "e2": {
+      "center": "v5",
+      "end": "v4",
+      "start": "v2",
+      "type": "arc"
+    },
+    "e3": {
+      "center": "v7",
+      "end": "v6",
+      "start": "v4",
+      "type": "arc"
+    },
+    "e4": {
+      "center": "v9",
+      "end": "v8",
+      "start": "v6",
+      "type": "arc"
+    },
+    "e5": {
+      "end": "v1",
+      "start": "v8",
+      "type": "line"
+    },
+    "v1": {
+      "m": [
+        0.064,
+        0
+      ],
+      "type": "point"
+    },
+    "v2": {
+      "m": [
+        0.002,
+        0.062
+      ],
+      "type": "point"
+    },
+    "v3": {
+      "m": [
+        0.002,
+        0
+      ],
+      "type": "point"
+    },
+    "v4": {
+      "m": [
+        -0.056,
+        0.004
+      ],
+      "type": "point"
+    },
+    "v5": {
+      "m": [
+        0.002,
+        0.004
+      ],
+      "type": "point"
+    },
+    "v6": {
+      "m": [
+        -0.002,
+        -0.05
+      ],
+      "type": "point"
+    },
+    "v7": {
+      "m": [
+        -0.002,
+        0.004
+      ],
+      "type": "point"
+    },
+    "v8": {
+      "m": [
+        0.048,
+        0
+      ],
+      "type": "point"
+    },
+    "v9": {
+      "m": [
+        -0.002,
+        0
+      ],
+      "type": "point"
+    }
+  },
+  "format": 2,
+  "kind": "ryucad.feature",
+  "placement": {
+    "origin": [
+      "-64 mm",
+      "0 mm",
+      "0 mm"
+    ],
+    "x": [
+      0,
+      1,
+      0
+    ],
+    "z": [
+      1,
+      0,
+      0
+    ]
+  },
+  "type": "sketch"
+}

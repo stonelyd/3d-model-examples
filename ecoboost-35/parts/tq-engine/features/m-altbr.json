@@ -1,0 +1,23 @@
+{
+  "a": {
+    "at": {
+      "feature": "altf"
+    },
+    "instance": [
+      "block",
+      "block"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "pad-c"
+    },
+    "instance": [
+      "altbr"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

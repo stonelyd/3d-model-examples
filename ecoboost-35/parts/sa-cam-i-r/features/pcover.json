@@ -1,0 +1,24 @@
+{
+  "format": 4,
+  "kind": "ryucad.feature",
+  "part": "phaser-cover",
+  "pose": {
+    "origin_m": [
+      -0.061,
+      0,
+      0
+    ],
+    "x": [
+      0,
+      0.866025403784439,
+      0.5
+    ],
+    "z": [
+      -1,
+      0,
+      0
+    ]
+  },
+  "rev": "working",
+  "type": "instance"
+}

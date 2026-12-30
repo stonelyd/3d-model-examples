@@ -1,0 +1,21 @@
+{
+  "bottom": {
+    "drill": "118 deg"
+  },
+  "depth": {
+    "blind": "17 mm"
+  },
+  "form": "simple",
+  "format": 23,
+  "kind": "ryucad.feature",
+  "sketch": "rsc-sk",
+  "targets": [
+    "case"
+  ],
+  "thread": {
+    "depth": "14 mm",
+    "size": "M6",
+    "standard": "iso_metric"
+  },
+  "type": "hole"
+}

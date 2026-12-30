@@ -1,0 +1,23 @@
+{
+  "a": {
+    "at": {
+      "feature": "bot"
+    },
+    "instance": [
+      "tgaskr"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "in"
+    },
+    "instance": [
+      "turbor",
+      "thouse"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

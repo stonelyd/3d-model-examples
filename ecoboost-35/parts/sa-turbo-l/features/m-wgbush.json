@@ -1,0 +1,22 @@
+{
+  "a": {
+    "at": {
+      "feature": "wgs"
+    },
+    "instance": [
+      "thouse"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "f"
+    },
+    "instance": [
+      "wgbush"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

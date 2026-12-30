@@ -1,0 +1,23 @@
+{
+  "a": {
+    "at": {
+      "feature": "mntr"
+    },
+    "instance": [
+      "block",
+      "block"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "block"
+    },
+    "instance": [
+      "mbrr"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

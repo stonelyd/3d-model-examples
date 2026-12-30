@@ -1,0 +1,16 @@
+{
+  "form": "points",
+  "format": 24,
+  "from": "p1",
+  "instances": [
+    "bolt"
+  ],
+  "kind": "ryucad.feature",
+  "on": {
+    "feature": "scr-sk",
+    "instance": [
+      "pan"
+    ]
+  },
+  "type": "instance_pattern"
+}

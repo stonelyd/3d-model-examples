@@ -1,0 +1,19 @@
+{
+  "features": [
+    "base",
+    "tab-sk",
+    "tab",
+    "n",
+    "c-sk",
+    "c",
+    "c-cs",
+    "b-sk",
+    "b",
+    "b-cs",
+    "pad",
+    "can",
+    "tabf"
+  ],
+  "format": 1,
+  "kind": "ryucad.part"
+}

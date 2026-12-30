@@ -1,0 +1,21 @@
+{
+  "bottom": {
+    "drill": "118 deg"
+  },
+  "depth": {
+    "blind": "15 mm"
+  },
+  "form": "simple",
+  "format": 23,
+  "kind": "ryucad.feature",
+  "sketch": "cbh-sk",
+  "targets": [
+    "body"
+  ],
+  "thread": {
+    "depth": "13 mm",
+    "size": "M6",
+    "standard": "iso_metric"
+  },
+  "type": "hole"
+}

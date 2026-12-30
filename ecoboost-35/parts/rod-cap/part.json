@@ -1,0 +1,14 @@
+{
+  "features": [
+    "body-sk",
+    "body",
+    "bb",
+    "bolt-sk",
+    "bolt",
+    "bolt-cs",
+    "joint",
+    "shc"
+  ],
+  "format": 1,
+  "kind": "ryucad.part"
+}

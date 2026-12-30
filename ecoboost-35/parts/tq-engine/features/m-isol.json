@@ -1,0 +1,22 @@
+{
+  "a": {
+    "at": {
+      "feature": "under"
+    },
+    "instance": [
+      "mbrl"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "top"
+    },
+    "instance": [
+      "isol"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

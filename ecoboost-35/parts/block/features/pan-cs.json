@@ -1,0 +1,18 @@
+{
+  "by": "offset",
+  "format": 33,
+  "from": "world",
+  "kind": "ryucad.feature",
+  "rotate": [
+    {
+      "about": "x",
+      "angle": "180.000000000000 deg"
+    }
+  ],
+  "translate": [
+    "-10 mm",
+    "-106 mm",
+    "-72 mm"
+  ],
+  "type": "coordinate_system"
+}

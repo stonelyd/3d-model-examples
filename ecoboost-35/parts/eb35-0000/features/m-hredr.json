@@ -1,0 +1,30 @@
+{
+  "a": {
+    "at": {
+      "feature": "out"
+    },
+    "instance": [
+      "turbor",
+      "chouse"
+    ],
+    "offset": {
+      "origin": [
+        "0 mm",
+        "0 mm",
+        "2 mm"
+      ]
+    }
+  },
+  "b": {
+    "at": {
+      "feature": "m"
+    },
+    "instance": [
+      "hredr"
+    ]
+  },
+  "form": "fastened",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

@@ -1,0 +1,14 @@
+{
+  "format": 3,
+  "kind": "ryucad.feature",
+  "op": "unite",
+  "target": "b0",
+  "tools": [
+    "b1",
+    "b2",
+    "b3",
+    "gi",
+    "ge"
+  ],
+  "type": "boolean"
+}

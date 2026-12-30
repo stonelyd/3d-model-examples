@@ -1,0 +1,231 @@
+﻿#,Part number,Name,ryucad part,Quantity,Material,Process,Make or buy,Volume cm3,Mass each g,Mass total g
+1,EB35-1001,Cylinder block,block,1,AL-319-T6,"die cast aluminium, line bored, decks and rails milled",make,9253.04,24983.2,24983.2
+2,EB35-1002,Cylinder liner,liner,6,Cast iron,"centrifugally cast, cast in, honed",make,99.343,715.3,4291.6
+3,EB35-1011,Main bearing cap 1,main-cap-1,1,Steel 1045,"powder forged, line bored with the block",make,139.181,1092.6,1092.6
+4,EB35-1012,Main bearing cap 2,main-cap-2,1,Steel 1045,"powder forged, line bored with the block",make,134.593,1056.6,1056.6
+5,EB35-1013,Main bearing cap 3,main-cap-3,1,Steel 1045,"powder forged, line bored with the block",make,139.181,1092.6,1092.6
+6,EB35-1014,Main bearing cap 4,main-cap-4,1,Steel 1045,"powder forged, line bored with the block",make,139.181,1092.6,1092.6
+7,EB35-1021,Rear main seal carrier,seal-carrier,1,ADC12,"die cast, bored",make,227.754,624.0,624.0
+8,EB35-1022,Rear main oil seal,rear-seal,1,FKM / steel,moulded,buy,16.598,66.4,66.4
+9,EB35-1030,Oil pan,oil-pan,1,ADC12,"die cast, 2 deg draft, rail milled",make,1118.682,3065.2,3065.2
+10,EB35-1031,Oil pan gasket,pan-gasket,1,Steel / FKM,"stamped, moulded bead",buy,23.05,92.2,92.2
+11,EB35-1041,"Ring dowel, head to block",dowel-head,4,Steel,turned,buy,0.797,6.3,25.0
+12,EB35-1042,Oil gallery cup plug,plug-gallery,1,Steel,stamped,buy,0.843,6.6,6.6
+13,EB35-1043,Oil drain plug M14,plug-drain-m14,1,Steel,cold headed,buy,3.829,30.1,30.1
+14,EB35-2001,Crankshaft,crankshaft,1,Steel 1548,"forged, journals ground, fillets rolled",make,2428.873,19066.7,19066.7
+15,EB35-2011,"Main bearing shell, upper, grooved",shell-main-u,4,Steel / Al-Sn,"strip formed, bored",buy,4.936,34.6,138.2
+16,EB35-2012,"Main bearing shell, lower",shell-main-l,4,Steel / Al-Sn,"strip formed, bored",buy,5.5,38.5,154.0
+17,EB35-2013,Rod bearing shell,shell-rod,12,Steel / Al-Sn,"strip formed, bored",buy,3.042,21.3,255.5
+18,EB35-2014,"Crank thrust washer, half",thrust-washer,4,Steel / Al-Sn,stamped,buy,3.103,21.7,86.9
+19,EB35-2101,Connecting rod,con-rod,6,Steel C70S6,"powder forged, fracture split, bored",make,81.565,640.3,3841.7
+20,EB35-2102,Connecting rod cap,rod-cap,6,Steel C70S6,fractured from the rod,make,19.069,149.7,898.1
+21,EB35-2103,Rod bolt M8x38,bolt-m8x38,12,Steel 12.9,"cold headed, rolled thread",buy,2.671,21.0,251.6
+22,EB35-2104,Small-end bushing,rod-bushing,6,CuSn8,"rolled, pressed in",buy,2.504,22.0,132.2
+23,EB35-2201,Piston,piston,6,AL-4032-T6,"forged, turned, pin bored",make,154.457,417.0,2502.2
+24,EB35-2211,Top compression ring,ring-1,6,"Steel, nitrided","coiled, gapped, lapped",buy,1.126,8.8,53.0
+25,EB35-2212,Second compression ring,ring-2,6,Ductile iron,"coiled, gapped, lapped",buy,1.126,8.0,48.0
+26,EB35-2213,Oil control ring,ring-3,6,"Steel, nitrided","coiled, gapped, lapped",buy,1.684,13.2,79.3
+27,EB35-2221,Wrist pin,wrist-pin,6,Steel 16MnCr5,"cold formed, case hardened, ground",make,17.916,140.6,843.8
+28,EB35-2222,Wrist pin clip,pin-clip,12,Spring steel,wire formed,buy,0.074,0.6,6.9
+29,EB35-2301,Flywheel,flywheel,1,Ductile iron,"cast, turned, balanced",make,1586.567,11264.6,11264.6
+30,EB35-2302,Starter ring gear,ring-gear,1,Steel 1045,"hobbed, induction hardened, shrunk on",make,99.439,780.6,780.6
+31,EB35-2303,Crank key,crank-key,1,Steel 1045,drawn bar,buy,2.036,16.0,16.0
+32,EB35-3001,"Cylinder head, RH",head-r,1,AL-319-T7,"gravity cast, sand cored, line bored",make,3755.805,10140.7,10140.7
+33,EB35-3002,"Cylinder head, LH",head-l,1,AL-319-T7,"gravity cast, sand cored, line bored",make,3685.914,9952.0,9952.0
+34,EB35-3031,"Valve seat insert, intake",valve-seat-i,12,Sintered steel,"pressed in, cut 45 deg",buy,1.981,13.7,164.0
+35,EB35-3032,"Valve seat insert, exhaust",valve-seat-e,12,Sintered steel,"pressed in, cut 45 deg",buy,1.645,11.3,136.2
+36,EB35-3033,Valve guide,valve-guide,24,Sintered steel,"pressed in, reamed",buy,1.809,12.5,299.6
+37,EB35-3034,Valve stem seal,stem-seal,24,FKM / steel,moulded,buy,0.903,3.6,86.7
+38,EB35-3041,Cam bearing cap,cam-cap,16,AL-319-T7,"die cast, line bored with the head",make,5.273,14.2,227.8
+39,EB35-3042,"Front cam bearing tower, intake",cam-tower-i,2,AL-319-T7,"die cast, bored with its cap",make,15.951,43.1,86.1
+40,EB35-3043,"Front cam bearing tower, exhaust",cam-tower-e,2,AL-319-T7,"die cast, bored with its cap",make,12.794,34.5,69.1
+41,EB35-3051,Spark plug tube,plug-tube,6,Steel,"drawn, pressed in",buy,7.2,56.5,339.1
+42,EB35-3061,"Head gasket, RH",head-gasket-r,1,"Stainless, MLS","stamped, embossed",buy,19.416,153.4,153.4
+43,EB35-3062,"Head gasket, LH",head-gasket-l,1,"Stainless, MLS","stamped, embossed",buy,19.416,153.4,153.4
+44,EB35-3101,"Valve, intake",valve-i,12,Steel X45CrSi9-3,"forged, friction welded, ground",buy,8.108,63.6,763.8
+45,EB35-3102,"Valve, exhaust",valve-e,12,Steel X50CrMnNiNbN21-9,"forged, friction welded, ground",buy,6.368,50.0,599.8
+46,EB35-3111,"Valve keeper half, intake",valve-keeper-i,24,"Steel, case hardened",cold formed,buy,0.139,1.1,26.3
+47,EB35-3112,"Valve keeper half, exhaust",valve-keeper-e,24,"Steel, case hardened",cold formed,buy,0.139,1.1,26.3
+48,EB35-3121,"Spring retainer, intake",spring-retainer-i,12,"Steel, hardened",cold formed,buy,2.603,20.4,245.2
+49,EB35-3122,"Spring retainer, exhaust",spring-retainer-e,12,"Steel, hardened",cold formed,buy,2.603,20.4,245.2
+50,EB35-3131,"Spring seat, intake, 3.75 mm",spring-seat-i,12,"Steel, hardened",stamped,buy,1.697,13.3,159.9
+51,EB35-3132,"Spring seat, exhaust, 1.50 mm",spring-seat-e,12,"Steel, hardened",stamped,buy,0.679,5.3,63.9
+52,EB35-3141,Valve spring,valve-spring-0,16,"Spring steel, CrSi","wound, ends ground, shot peened",buy,3.839,30.1,482.1
+53,EB35-3141-E3,"Valve spring, drawn at 8.56 mm lift",valve-spring-e3,2,"Spring steel, CrSi","wound, ends ground, shot peened",buy,3.812,29.9,59.8
+54,EB35-3141-E5,"Valve spring, drawn at 0.66 mm lift",valve-spring-e5,2,"Spring steel, CrSi","wound, ends ground, shot peened",buy,3.837,30.1,60.2
+55,EB35-3141-I2,"Valve spring, drawn at 8.93 mm lift",valve-spring-i2,2,"Spring steel, CrSi","wound, ends ground, shot peened",buy,3.811,29.9,59.8
+56,EB35-3141-I5,"Valve spring, drawn at 0.87 mm lift",valve-spring-i5,2,"Spring steel, CrSi","wound, ends ground, shot peened",buy,3.836,30.1,60.2
+57,EB35-3151,"Tappet bucket, intake",bucket-i,12,"Steel, carburised, DLC","cold extruded, ground",buy,5.521,43.3,520.0
+58,EB35-3152,"Tappet bucket, exhaust",bucket-e,12,"Steel, carburised, DLC","cold extruded, ground",buy,5.521,43.3,520.0
+59,EB35-3211,"Camshaft, intake, RH",camshaft-i-r,1,Chilled iron,"cast, ground",make,183.249,1319.4,1319.4
+60,EB35-3212,"Camshaft, exhaust, RH",camshaft-e-r,1,Chilled iron,"cast, ground",make,172.0,1238.4,1238.4
+61,EB35-3221,"Camshaft, intake, LH",camshaft-i-l,1,Chilled iron,"cast, ground",make,181.657,1307.9,1307.9
+62,EB35-3222,"Camshaft, exhaust, LH",camshaft-e-l,1,Chilled iron,"cast, ground",make,181.343,1305.7,1305.7
+63,EB35-3301,"Cam cover, RH",cam-cover-r,1,PA66-GF30,"injection moulded, 1.5 deg draft",make,498.591,698.0,698.0
+64,EB35-3302,"Cam cover, LH",cam-cover-l,1,PA66-GF30,"injection moulded, 1.5 deg draft",make,477.072,667.9,667.9
+65,EB35-3311,"Cam cover gasket, RH",cam-cover-gasket-r,1,Silicone rubber,moulded,buy,15.186,18.2,18.2
+66,EB35-3312,"Cam cover gasket, LH",cam-cover-gasket-l,1,Silicone rubber,moulded,buy,15.295,18.4,18.4
+67,EB35-3321,Spark plug tube seal,plug-tube-seal,6,FKM / steel,moulded,buy,1.678,6.7,40.3
+68,EB35-3331,Oil filler cap,oil-filler-cap,1,PA66-GF30,moulded,buy,35.892,50.2,50.2
+69,EB35-3332,PCV valve,pcv-valve,1,PA66-GF30,moulded,buy,8.98,12.6,12.6
+70,EB35-3341,"PCV hose, left cover to plenum",vent-hose-pcv,1,NBR / PVC,"extruded, formed",buy,34.343,42.9,42.9
+71,EB35-3342,"Breather hose, right cover to air inlet",vent-hose-br,1,NBR / PVC,"extruded, formed",buy,70.733,88.4,88.4
+72,EB35-3401,"Spark plug M12x1.25, 19 reach",plug-spark-m12,6,Steel / alumina,bought,buy,8.88,53.3,319.7
+73,EB35-3411,"Ignition coil, on plug",ignition-coil,6,PBT / copper / silicone,potted,buy,54.434,136.1,816.5
+74,EB35-3421,Fuel crossover pipe,fuel-pipe-x,1,Stainless 304,"bent tube, flared",make,6.28,49.6,49.6
+75,EB35-3422,"Fuel pipe, pump to rail",fuel-pipe-p,1,Stainless 304,"bent tube, flared",make,12.314,97.3,97.3
+76,EB35-3431,High pressure fuel pump,fuel-pump-hp,1,Stainless / steel,bought,buy,83.374,658.7,658.7
+77,EB35-3432,Fuel pump tappet and plunger,fuel-pump-tappet,1,"Steel, hardened",ground,buy,6.867,53.9,53.9
+78,EB35-3441,"Fuel rail, high pressure, RH",fuel-rail-r,1,Stainless 304,"forged bar, gun drilled",make,61.915,489.1,489.1
+79,EB35-3442,"Fuel rail, high pressure, LH",fuel-rail-l,1,Stainless 304,"forged bar, gun drilled",make,61.913,489.1,489.1
+80,EB35-3501,Direct injector,injector,6,Steel / PBT,bought,buy,12.537,98.4,590.5
+81,EB35-4011,"Chain link, primary, outer with pins",link-p-outer,78,"Steel, hardened","stamped, pressed",buy,0.236,1.9,144.7
+82,EB35-4012,"Chain link, primary, inner with bushes",link-p-inner,78,"Steel, hardened","stamped, pressed",buy,0.269,2.1,164.9
+83,EB35-4021,"Chain link, secondary, outer with pins",link-s-outer,72,"Steel, hardened","stamped, pressed",buy,0.116,0.9,65.5
+84,EB35-4022,"Chain link, secondary, inner with bushes",link-s-inner,72,"Steel, hardened","stamped, pressed",buy,0.099,0.8,55.7
+85,EB35-4101,"Crank sprocket, 20T",crank-sprocket,1,Sintered steel,"sintered, hardened",make,6.847,47.2,47.2
+86,EB35-4111,"VCT phaser stator and sprocket, intake, RH",phaser-stator-i-r,1,Sintered steel,"sintered, machined, hardened",buy,98.523,679.8,679.8
+87,EB35-4112,"VCT phaser stator and sprocket, exhaust, RH",phaser-stator-e-r,1,Sintered steel,"sintered, machined, hardened",buy,60.264,415.8,415.8
+88,EB35-4121,"VCT phaser stator and sprocket, intake, LH",phaser-stator-i-l,1,Sintered steel,"sintered, machined, hardened",buy,98.523,679.8,679.8
+89,EB35-4122,"VCT phaser stator and sprocket, exhaust, LH",phaser-stator-e-l,1,Sintered steel,"sintered, machined, hardened",buy,60.264,415.8,415.8
+90,EB35-4131,VCT phaser rotor,phaser-rotor,4,Sintered steel,"sintered, ground",buy,27.18,187.5,750.2
+91,EB35-4132,VCT phaser front cover,phaser-cover,4,Steel,"fine blanked, ground",buy,9.44,74.1,296.4
+92,EB35-4201,Timing backplate,timing-backplate,1,ADC12,"die cast, both faces milled",make,972.005,2663.3,2663.3
+93,EB35-4211,"Primary chain guide, taut side",guide-taut,1,"PA66-GF, steel core",moulded,make,36.225,50.7,50.7
+94,EB35-4212,"Primary chain guide, top",guide-top,1,"PA66-GF, steel core",moulded,make,28.171,39.4,39.4
+95,EB35-4213,Primary tensioner arm,tensioner-arm,1,"PA66-GF, aluminium core",moulded,make,18.86,35.8,35.8
+96,EB35-4214,"Tensioner arm pivot bolt, M8 shoulder",stud-arm-pivot-m8,1,Steel 10.9,turned,buy,4.747,37.3,37.3
+97,EB35-4221,Primary chain tensioner body,tensioner-body,1,ADC12,"die cast, bored",buy,21.637,59.3,59.3
+98,EB35-4222,Primary tensioner plunger,tensioner-plunger,1,"Steel, hardened","turned, ground",buy,3.868,30.4,30.4
+99,EB35-4231,"Secondary chain tensioner, RH",tensioner-sec-r,1,"PA66-GF, steel",moulded,buy,6.491,9.1,9.1
+100,EB35-4232,"Secondary chain tensioner, LH",tensioner-sec-l,1,"PA66-GF, steel",moulded,buy,6.491,9.1,9.1
+101,EB35-4301,Front cover,front-cover,1,ADC12,"die cast, drafted core, flange and seal bore machined",make,1684.855,4616.5,4616.5
+102,EB35-4302,Front crank seal,front-seal,1,FKM / steel,moulded,buy,8.04,32.2,32.2
+103,EB35-4311,Crank damper hub,damper-hub,1,Ductile iron,"cast, turned",make,239.602,1701.2,1701.2
+104,EB35-4312,Damper rubber ring,damper-rubber,1,EPDM,"moulded, pressed in",buy,31.115,37.3,37.3
+105,EB35-4313,Damper inertia ring and pulley,damper-ring,1,Grey iron,"cast, turned, grooved",make,135.171,966.5,966.5
+106,EB35-4314,Crank bolt washer,damper-washer,1,"Steel, hardened",turned,buy,8.703,68.3,68.3
+107,EB35-5101,Water pump housing,water-pump-housing,1,ADC12,"die cast, faces and bores machined",make,293.647,804.6,804.6
+108,EB35-5111,Water pump gasket,water-pump-gasket,1,Steel / FKM,"stamped, moulded bead",buy,21.041,84.2,84.2
+109,EB35-5121,Water pump bearing cartridge,water-pump-bearing,1,Bearing steel,bought,buy,11.625,90.7,90.7
+110,EB35-5122,Water pump mechanical seal,water-pump-seal,1,SiC / carbon / steel,bought,buy,3.364,13.5,13.5
+111,EB35-5123,Water pump shaft,water-pump-shaft,1,"Steel, hardened",ground,make,12.566,98.6,98.6
+112,EB35-5124,Water pump impeller,water-pump-impeller,1,PPS-GF40,injection moulded,make,18.139,29.9,29.9
+113,EB35-5125,"Water pump pulley, 6-rib",water-pump-pulley,1,Steel,"spun, grooved",make,75.351,591.5,591.5
+114,EB35-5201,Rear coolant crossover and thermostat housing,coolant-crossover,1,ADC12,"die cast, faces machined",make,136.261,373.4,373.4
+115,EB35-5211,"Thermostat, 90 C",thermostat,1,Stainless / brass / wax,bought,buy,7.652,60.5,60.5
+116,EB35-5212,Thermostat outlet elbow to radiator,coolant-outlet,1,ADC12,die cast,make,39.623,108.6,108.6
+117,EB35-5221,"Coolant return pipe, valley",coolant-return-pipe,1,Steel,"bent tube, belled ends",make,74.683,586.3,586.3
+118,EB35-6101,Oil pump body,oil-pump-body,1,ADC12,"die cast, rotor bore and faces machined",make,142.175,389.6,389.6
+119,EB35-6102,Oil pump cover,oil-pump-cover,1,ADC12,"die cast, ground face",make,40.331,110.5,110.5
+120,EB35-6111,"Oil pump inner rotor, 7 lobes",oil-pump-inner,1,Sintered steel,"sintered, ground",make,19.586,135.1,135.1
+121,EB35-6112,"Oil pump outer rotor, 8 lobes",oil-pump-outer,1,Sintered steel,"sintered, ground",make,25.812,178.1,178.1
+122,EB35-6121,Oil pressure relief plunger,relief-plunger,1,"Steel, hardened",ground,buy,0.796,6.2,6.2
+123,EB35-6122,Relief valve spring,relief-spring,1,Spring steel,"wound, ends ground",buy,0.113,0.9,0.9
+124,EB35-6123,"Relief valve plug, M12",plug-relief-m12,1,Steel,bought,buy,2.078,16.3,16.3
+125,EB35-6131,Oil pickup tube and strainer,oil-pickup,1,Steel,"bent tube, brazed flange, bracket and screen",make,26.358,206.9,206.9
+126,EB35-6142,"Oil filter nipple, M20x1.5",stud-filter-nipple-m20,1,Steel,turned,buy,6.407,50.3,50.3
+127,EB35-6143,Oil filter can and base,oil-filter-can,1,Steel,"deep drawn, rolled seam",buy,44.468,349.1,349.1
+128,EB35-6144,Oil filter gasket,oil-filter-gasket,1,NBR,moulded,buy,4.207,5.3,5.3
+129,EB35-6145,Oil filter element with end caps,oil-filter-element,1,Cellulose / steel,"pleated, bonded",buy,143.783,129.4,129.4
+130,EB35-6221,"Turbo oil feed pipe, RH",turbo-oil-feed-r,1,Stainless,"bent tube, brazed flanges",make,8.296,65.5,65.5
+131,EB35-6222,"Turbo oil feed pipe, LH",turbo-oil-feed-l,1,Stainless,"bent tube, brazed flanges",make,8.296,65.5,65.5
+132,EB35-6231,"Turbo oil drain pipe, RH",turbo-oil-drain-r,1,Stainless,"bent tube, brazed flanges",make,13.327,105.3,105.3
+133,EB35-6232,"Turbo oil drain pipe, LH",turbo-oil-drain-l,1,Stainless,"bent tube, brazed flanges",make,12.765,100.8,100.8
+134,EB35-7101,"Turbine housing, RH",turbine-housing-r,1,D5S ductile iron,"sand cast, cored; flanges, bores and seat machined",make,210.882,1602.7,1602.7
+135,EB35-7102,"Turbine housing, LH",turbine-housing-l,1,D5S ductile iron,"sand cast, cored; flanges, bores and seat machined",make,210.881,1602.7,1602.7
+136,EB35-7111,"Compressor housing, RH",compressor-housing-r,1,AL-354-T6,"plaster cast, cored, bores machined",make,211.735,571.7,571.7
+137,EB35-7112,"Compressor housing, LH",compressor-housing-l,1,AL-354-T6,"plaster cast, cored, bores machined",make,211.734,571.7,571.7
+138,EB35-7121,Turbo centre housing,turbo-center-housing,2,Grey iron,"sand cast, cored, honed",make,172.48,1233.2,2466.5
+139,EB35-7122,Turbo journal bearing,turbo-journal-bearing,4,Leaded bronze,"turned, fully floating",buy,1.264,11.2,45.0
+140,EB35-7123,"Turbo thrust bearing, 270 deg",turbo-thrust-bearing,2,Bronze,"sintered, ground",buy,2.712,23.6,47.2
+141,EB35-7124,Turbo thrust collar,turbo-thrust-collar,2,"Steel, hardened",ground,buy,1.922,15.1,30.2
+142,EB35-7125,"Turbo oil seal plate, compressor end",turbo-seal-plate,2,Aluminium,turned,make,8.614,23.3,46.5
+143,EB35-7131,"Turbine wheel and shaft, RH",turbine-wheel-shaft-r,1,Inconel 713C / steel,"investment cast, friction welded, ground",make,19.209,151.9,151.9
+144,EB35-7132,"Turbine wheel and shaft, LH",turbine-wheel-shaft-l,1,Inconel 713C / steel,"investment cast, friction welded, ground",make,19.209,151.9,151.9
+145,EB35-7141,"Compressor wheel, 6 + 6 splitters, RH",compressor-wheel-r,1,AL-2618-T6,"forged, milled from solid",make,13.578,36.7,36.7
+146,EB35-7142,"Compressor wheel, 6 + 6 splitters, LH",compressor-wheel-l,1,AL-2618-T6,"forged, milled from solid",make,13.578,36.7,36.7
+147,EB35-7151,"Compressor wheel nut, M6 left hand",compressor-nut,2,Steel,bought,buy,0.362,2.8,5.7
+148,EB35-7161,"V-band clamp, 88 mm",v-band-88,4,Stainless,"rolled, welded trunnions",buy,20.195,159.5,638.2
+149,EB35-7162,"V-band clamp, 69 mm",v-band-69,2,Stainless,"rolled, welded trunnions",buy,16.297,128.7,257.5
+150,EB35-7171,Wastegate bush,wastegate-bush,2,Cobalt alloy,"sintered, pressed in",buy,1.642,13.8,27.6
+151,EB35-7172,"Wastegate valve and shaft, RH",wastegate-valve-r,1,Inconel 713C,"investment cast, welded",make,5.399,42.7,42.7
+152,EB35-7173,"Wastegate valve and shaft, LH",wastegate-valve-l,1,Inconel 713C,"investment cast, welded",make,5.399,42.7,42.7
+153,EB35-7174,"Wastegate lever, RH",wastegate-lever-r,1,Stainless,"stamped, welded to the shaft",make,2.346,18.5,18.5
+154,EB35-7175,"Wastegate lever, LH",wastegate-lever-l,1,Stainless,"stamped, welded to the shaft",make,2.346,18.5,18.5
+155,EB35-7176,"Wastegate actuator bracket, RH",wastegate-bracket-r,1,"Steel, zinc plated","laser cut, bent",make,6.678,52.4,52.4
+156,EB35-7177,"Wastegate actuator bracket, LH",wastegate-bracket-l,1,"Steel, zinc plated","laser cut, bent",make,6.678,52.4,52.4
+157,EB35-7178,Wastegate actuator canister,wastegate-actuator,2,"Steel, crimped",bought,buy,14.185,111.3,222.7
+158,EB35-7179,Wastegate actuator rod,wastegate-rod,2,Steel,bought,buy,3.541,27.8,55.6
+159,EB35-7311,"Intercooler core, bar and plate",intercooler-core,1,Aluminium 3003,vacuum brazed,buy,2198.016,5934.6,5934.6
+160,EB35-7312,"Intercooler tank, inlet",intercooler-tank-hot,1,Aluminium 5052,"cast, welded to the core",make,263.376,711.1,711.1
+161,EB35-7313,"Intercooler tank, outlet",intercooler-tank-cold,1,Aluminium 5052,"cast, welded to the core",make,255.823,690.7,690.7
+162,EB35-7321,"Charge pipe, compressor to intercooler, RH",charge-pipe-hot-r,1,Aluminium 6061,mandrel bent,make,112.199,302.9,302.9
+163,EB35-7322,"Charge pipe, compressor to intercooler, LH",charge-pipe-hot-l,1,Aluminium 6061,mandrel bent,make,120.366,325.0,325.0
+164,EB35-7323,"Charge pipe, intercooler to throttle",charge-pipe-cold,1,Aluminium 6061,mandrel bent,make,283.03,764.2,764.2
+165,EB35-7331,"Air inlet elbow, RH",air-inlet-elbow-r,1,PA66-GF30,blow moulded,make,50.46,70.6,70.6
+166,EB35-7332,"Air inlet elbow, LH",air-inlet-elbow-l,1,PA66-GF30,blow moulded,make,48.599,68.0,68.0
+167,EB35-7341,"Coupler hose, 64 mm",hose-cold,2,"Silicone, 4 ply","wrapped, cured",buy,57.408,71.8,143.5
+168,EB35-7342,"Coupler hose, 44 mm",hose-hot,2,"Silicone, 4 ply","wrapped, cured",buy,40.706,50.9,101.8
+169,EB35-7343,"Reducer hose, 31 to 44 mm",hose-reducer,2,"Silicone, 4 ply","wrapped, cured",buy,34.138,42.7,85.3
+170,EB35-7344,"Coupler hose, 47 mm",hose-inlet,2,"Silicone, 4 ply","wrapped, cured",buy,35.867,44.8,89.7
+171,EB35-7401,"Intake manifold gasket, RH",intake-gasket-r,1,PA66 / FKM bead,moulded,buy,9.278,13.0,13.0
+172,EB35-7402,"Intake manifold gasket, LH",intake-gasket-l,1,PA66 / FKM bead,moulded,buy,9.278,13.0,13.0
+173,EB35-7411,Intake manifold,intake-manifold,1,AL-356-T6,"sand cast, cored; flanges and bores machined",make,865.178,2336.0,2336.0
+174,EB35-7421,"Throttle body, 60 mm",throttle-body,1,AL-380,"die cast, bored",buy,95.917,259.0,259.0
+175,EB35-7422,Throttle shaft and plate,throttle-shaft,1,Steel / brass,"ground, screwed",buy,8.69,68.7,68.7
+176,EB35-8101,"Exhaust header, tubular, RH",exhaust-header-r,1,Stainless 321,"bent tube, TIG welded to machined flanges",make,200.937,1587.4,1587.4
+177,EB35-8102,"Exhaust header, tubular, LH",exhaust-header-l,1,Stainless 321,"bent tube, TIG welded to machined flanges",make,200.94,1587.4,1587.4
+178,EB35-8111,"Exhaust header gasket, RH",header-gasket-r,1,"Stainless / graphite, MLS",stamped,buy,13.542,107.0,107.0
+179,EB35-8112,"Exhaust header gasket, LH",header-gasket-l,1,"Stainless / graphite, MLS",stamped,buy,13.542,107.0,107.0
+180,EB35-8121,Turbine inlet gasket,turbine-inlet-gasket,2,"Stainless, MLS",stamped,buy,3.586,28.3,56.7
+181,EB35-8131,"Downpipe, RH",downpipe-r,1,Stainless 409,"bent tube, welded V-band flange",make,71.354,549.4,549.4
+182,EB35-8132,"Downpipe, LH",downpipe-l,1,Stainless 409,"bent tube, welded V-band flange",make,71.354,549.4,549.4
+183,EB35-8141,"Stud, exhaust, M8x34",stud-m8x34,12,Steel A286,rolled thread,buy,1.699,13.3,160.1
+184,EB35-8143,"Stud, turbine inlet, M8x28",stud-m8x28,8,Steel A286,rolled thread,buy,1.398,11.0,87.8
+185,EB35-905008,"Bolt, hex flange, M5x8",bolt-m5x8,4,Steel 10.9,"cold headed, rolled thread",buy,0.483,3.8,15.2
+186,EB35-905012,"Bolt, hex flange, M5x12",bolt-m5x12,24,Steel 10.9,"cold headed, rolled thread",buy,0.562,4.4,105.9
+187,EB35-906012,"Bolt, hex flange, M6x12",bolt-m6x12,5,Steel 10.9,"cold headed, rolled thread",buy,0.778,6.1,30.6
+188,EB35-906014,"Bolt, hex flange, M6x14",bolt-m6x14,40,Steel 10.9,"cold headed, rolled thread",buy,0.835,6.6,262.2
+189,EB35-906016,"Bolt, hex flange, M6x16",bolt-m6x16,28,Steel 10.9,"cold headed, rolled thread",buy,0.891,7.0,195.9
+190,EB35-906018,"Bolt, hex flange, M6x18",bolt-m6x18,18,Steel 10.9,"cold headed, rolled thread",buy,0.948,7.4,134.0
+191,EB35-906020,"Bolt, hex flange, M6x20",bolt-m6x20,18,Steel 10.9,"cold headed, rolled thread",buy,1.005,7.9,141.9
+192,EB35-906022,"Bolt, hex flange, M6x22",bolt-m6x22,6,Steel 10.9,"cold headed, rolled thread",buy,1.061,8.3,50.0
+193,EB35-906025,"Bolt, hex flange, M6x25",bolt-m6x25,30,Steel 10.9,"cold headed, rolled thread",buy,1.146,9.0,269.8
+194,EB35-906028,"Bolt, hex flange, M6x28",bolt-m6x28,6,Steel 10.9,"cold headed, rolled thread",buy,1.231,9.7,58.0
+195,EB35-906030,"Bolt, hex flange, M6x30",bolt-m6x30,4,Steel 10.9,"cold headed, rolled thread",buy,1.287,10.1,40.4
+196,EB35-906035,"Bolt, hex flange, M6x35",bolt-m6x35,6,Steel 10.9,"cold headed, rolled thread",buy,1.428,11.2,67.3
+197,EB35-906045,"Bolt, hex flange, M6x45",bolt-m6x45,8,Steel 10.9,"cold headed, rolled thread",buy,1.711,13.4,107.4
+198,EB35-908020,"Bolt, hex flange, M8x20",bolt-m8x20,3,Steel 10.9,"cold headed, rolled thread",buy,1.886,14.8,44.4
+199,EB35-908025,"Bolt, hex flange, M8x25",bolt-m8x25,3,Steel 10.9,"cold headed, rolled thread",buy,2.137,16.8,50.3
+200,EB35-908028,"Bolt, hex flange, M8x28",bolt-m8x28,8,Steel 10.9,"cold headed, rolled thread",buy,2.288,18.0,143.7
+201,EB35-908029,"Bolt, hex flange, M8x29",bolt-m8x29,1,Steel 10.9,"cold headed, rolled thread",buy,2.338,18.4,18.4
+202,EB35-908035,"Bolt, hex flange, M8x35",bolt-m8x35,8,Steel 10.9,"cold headed, rolled thread",buy,2.64,20.7,165.8
+203,EB35-908065,"Bolt, hex flange, M8x65",bolt-m8x65,8,Steel 10.9,"cold headed, rolled thread",buy,4.147,32.6,260.4
+204,EB35-910025,"Bolt, hex flange, M10x25",bolt-m10x25,10,Steel 10.9,"cold headed, rolled thread",buy,3.668,28.8,288.0
+205,EB35-910030,"Bolt, hex flange, M10x30",bolt-m10x30,8,Steel 10.9,"cold headed, rolled thread",buy,4.061,31.9,255.0
+206,EB35-910036,"Bolt, hex flange, M10x36",bolt-m10x36,1,Steel 10.9,"cold headed, rolled thread",buy,4.532,35.6,35.6
+207,EB35-910090,"Bolt, hex flange, M10x90",bolt-m10x90,8,Steel 10.9,"cold headed, rolled thread",buy,8.77,68.8,550.7
+208,EB35-9101,"Accessory belt, 6-rib",belt-6pk,1,EPDM / aramid,"moulded, ground",buy,93.596,112.3,112.3
+209,EB35-9111,Alternator bracket,alternator-bracket,1,AL-380,die cast,make,184.956,499.4,499.4
+210,EB35-9112,"Alternator, 220 A",alternator,1,AL-380 / copper / steel,bought,buy,1337.344,6018.0,6018.0
+211,EB35-9113,Alternator rotor and pulley,alternator-rotor,1,Steel / copper,bought,buy,72.233,567.0,567.0
+212,EB35-912030,"Bolt, hex flange, M12x30",bolt-m12x30,4,Steel 10.9,"cold headed, rolled thread",buy,6.34,49.8,199.1
+213,EB35-9121,Belt tensioner spring housing,belt-tensioner-base,1,AL-380 / spring steel,bought,buy,34.144,122.9,122.9
+214,EB35-912110,"Bolt, hex flange, M12x110",bolt-m12x110,16,Steel 10.9,"cold headed, rolled thread",buy,15.091,118.5,1895.4
+215,EB35-9122,Belt tensioner arm,belt-tensioner-arm,1,AL-380,die cast,buy,9.16,24.7,24.7
+216,EB35-9123,Belt tensioner pulley,belt-tensioner-pulley,1,PA66 / bearing steel,bought,buy,41.205,123.6,123.6
+217,EB35-916045,"Bolt, hex flange, M16x45",bolt-m16x45,1,Steel 10.9,"cold headed, rolled thread",buy,15.589,122.4,122.4
+218,EB35-9201,Starter motor,starter,1,Steel / AL-380 / copper,bought,buy,349.027,1919.6,1919.6
+219,EB35-9202,Starter pinion,starter-pinion,1,"Steel, hardened",hobbed,buy,10.27,80.6,80.6
+220,EB35-9221,"Engine mount bracket, RH",engine-mount-bracket-r,1,Ductile iron,sand cast,make,104.361,741.0,741.0
+221,EB35-9222,"Engine mount bracket, LH",engine-mount-bracket-l,1,Ductile iron,sand cast,make,104.361,741.0,741.0
+222,EB35-9223,Engine mount isolator,engine-mount-isolator,2,Natural rubber / steel,bonded,buy,86.215,215.5,431.1
+223,EB35-94020,"Hose clamp, 20 mm",hose-clamp-20,4,Stainless,stamped,buy,1.788,14.1,56.5
+224,EB35-94040,"Hose clamp, 40 mm",hose-clamp-40,2,Stainless,stamped,buy,2.367,18.7,37.4
+225,EB35-94053,"Hose clamp, 53 mm",hose-clamp-53,6,Stainless,stamped,buy,2.752,21.7,130.4
+226,EB35-94056,"Hose clamp, 56 mm",hose-clamp-56,4,Stainless,stamped,buy,2.841,22.4,89.8
+227,EB35-94073,"Hose clamp, 73 mm",hose-clamp-73,4,Stainless,stamped,buy,3.36,26.5,106.2
+228,EB35-98060,"Nut, hex flange, M6",nut-m6,6,Steel 10,cold formed,buy,0.419,3.3,19.8
+229,EB35-98080,"Nut, hex flange, M8",nut-m8,20,Steel 10,cold formed,buy,0.906,7.1,142.3
+230,EB35-98120,"Nut, hex flange, M12",nut-m12,2,Steel 10,cold formed,buy,2.395,18.8,37.6

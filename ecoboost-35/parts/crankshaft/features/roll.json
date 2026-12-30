@@ -1,0 +1,88 @@
+{
+  "format": 3,
+  "groups": [
+    {
+      "edges": [
+        {
+          "feature": "m0",
+          "name": "f7a67759fe25a13145a4161cf4d42e09"
+        },
+        {
+          "feature": "m0",
+          "name": "c6358b26aace8d792117bf4b79187e2e"
+        },
+        {
+          "feature": "m0",
+          "name": "a74ce6c9b3c817d8237e67daa15db40d"
+        },
+        {
+          "feature": "m0",
+          "name": "ac5f6659e0ab05d6a99e243481f605a7"
+        },
+        {
+          "feature": "m0",
+          "name": "fbc8fe63b009d730e26ab25253de84af"
+        },
+        {
+          "feature": "m0",
+          "name": "e5fef49c71acddc5f2232a2c91ce6bf0"
+        },
+        {
+          "feature": "m0",
+          "name": "cdd448993c3a88ee4d13bbe07e3bfafa"
+        },
+        {
+          "feature": "m0",
+          "name": "5c7382fabc2678fabba47fa2d0d3a613"
+        },
+        {
+          "feature": "m0",
+          "name": "b1d1ebe348845b495895704bc141512a"
+        },
+        {
+          "feature": "m0",
+          "name": "126b4bdfea66eee59f6a9d2f5b0318c9"
+        },
+        {
+          "feature": "m0",
+          "name": "5205bca5d777a6e375b2ce8d00eb713b"
+        },
+        {
+          "feature": "m0",
+          "name": "c2336c4105c42748c5118d213e6abadf"
+        },
+        {
+          "feature": "m0",
+          "name": "50777b5bcabb8f140899ab2df160c46b"
+        },
+        {
+          "feature": "m0",
+          "name": "b434a24b2bc60ed73626ab8ff73e4622"
+        },
+        {
+          "feature": "m0",
+          "name": "ef03f9138678dfb3e0cdf4590f48a17b"
+        },
+        {
+          "feature": "m0",
+          "name": "86dfb901029d94e077a79b6de0f0b76b"
+        },
+        {
+          "feature": "m0",
+          "name": "fc2268e444fde17edd302ce6e2513cc0"
+        },
+        {
+          "feature": "m0",
+          "name": "a67f65b9f2e66244f21d87508bfe30f7"
+        },
+        {
+          "feature": "m0",
+          "name": "3bec0bf6f7f5b431c72256d013abc694"
+        }
+      ],
+      "radius": "1.5 mm"
+    }
+  ],
+  "kind": "ryucad.feature",
+  "type": "fillet"
+}

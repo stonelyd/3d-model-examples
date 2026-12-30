@@ -1,0 +1,15 @@
+{
+  "features": [
+    "shoe-sk",
+    "shoe",
+    "bs0",
+    "bs1",
+    "b-sk",
+    "b",
+    "b-cs",
+    "back",
+    "lk"
+  ],
+  "format": 1,
+  "kind": "ryucad.part"
+}

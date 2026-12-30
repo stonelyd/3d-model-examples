@@ -1,0 +1,12 @@
+{
+  "format": 3,
+  "kind": "ryucad.feature",
+  "op": "unite",
+  "target": "body",
+  "tools": [
+    "b0",
+    "b1",
+    "b2"
+  ],
+  "type": "boolean"
+}

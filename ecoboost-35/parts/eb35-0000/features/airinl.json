@@ -1,0 +1,24 @@
+{
+  "format": 4,
+  "kind": "ryucad.feature",
+  "part": "air-inlet-elbow-l",
+  "pose": {
+    "origin_m": [
+      0,
+      1e-15,
+      0
+    ],
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "z": [
+      0,
+      -2e-15,
+      1
+    ]
+  },
+  "rev": "working",
+  "type": "instance"
+}

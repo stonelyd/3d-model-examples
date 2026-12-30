@@ -1,0 +1,21 @@
+{
+  "features": [
+    "hub",
+    "v0-sk",
+    "v0",
+    "v1-sk",
+    "v1",
+    "v2-sk",
+    "v2",
+    "v3-sk",
+    "v3",
+    "bore",
+    "b-sk",
+    "b",
+    "b-cs",
+    "back",
+    "ax"
+  ],
+  "format": 1,
+  "kind": "ryucad.part"
+}

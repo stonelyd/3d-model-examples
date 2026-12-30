@@ -1,0 +1,30 @@
+{
+  "format": 3,
+  "kind": "ryucad.feature",
+  "operation": "join",
+  "params": {
+    "height": "32 mm",
+    "radius": "4.5 mm"
+  },
+  "placement": {
+    "origin": [
+      "90.5 mm",
+      "151.6438568297 mm",
+      "352.654864684742 mm"
+    ],
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "z": [
+      0,
+      0.5,
+      0.866025403784439
+    ]
+  },
+  "targets": [
+    "ti"
+  ],
+  "type": "cylinder"
+}

@@ -1,0 +1,42 @@
+{
+  "features": [
+    "cover",
+    "gasket",
+    "m-gasket",
+    "seal4",
+    "m-seal4",
+    "coil4",
+    "m-coil4",
+    "cb4",
+    "m-cb4",
+    "seal5",
+    "m-seal5",
+    "coil5",
+    "m-coil5",
+    "cb5",
+    "m-cb5",
+    "seal6",
+    "m-seal6",
+    "coil6",
+    "m-coil6",
+    "cb6",
+    "m-cb6",
+    "b",
+    "m-b",
+    "bp",
+    "pcv",
+    "m-pcv"
+  ],
+  "format": 3,
+  "items": {
+    "bolt-m6x16": 5,
+    "bolt-m6x18": 6,
+    "cam-cover-gasket-l": 2,
+    "cam-cover-l": 1,
+    "ignition-coil": 4,
+    "pcv-valve": 7,
+    "plug-tube-seal": 3
+  },
+  "kind": "ryucad.part",
+  "part_kind": "assembly"
+}

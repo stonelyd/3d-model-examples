@@ -1,0 +1,14 @@
+{
+  "features": [
+    "ts-sk",
+    "ts",
+    "td",
+    "wg",
+    "tw-sk",
+    "tw",
+    "x1",
+    "xs1"
+  ],
+  "format": 1,
+  "kind": "ryucad.part"
+}

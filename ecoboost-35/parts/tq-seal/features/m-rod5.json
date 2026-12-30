@@ -1,0 +1,24 @@
+{
+  "a": {
+    "at": {
+      "feature": "pin5"
+    },
+    "instance": [
+      "crank",
+      "crank"
+    ]
+  },
+  "b": {
+    "at": {
+      "feature": "big-c"
+    },
+    "instance": [
+      "rod5",
+      "rod"
+    ]
+  },
+  "form": "revolute",
+  "format": 7,
+  "kind": "ryucad.feature",
+  "type": "mate"
+}

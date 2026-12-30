@@ -1,0 +1,21 @@
+{
+  "bottom": {
+    "drill": "118 deg"
+  },
+  "depth": {
+    "blind": "19 mm"
+  },
+  "form": "simple",
+  "format": 23,
+  "kind": "ryucad.feature",
+  "sketch": "tnh-sk",
+  "targets": [
+    "body"
+  ],
+  "thread": {
+    "depth": "16 mm",
+    "size": "M10",
+    "standard": "iso_metric"
+  },
+  "type": "hole"
+}

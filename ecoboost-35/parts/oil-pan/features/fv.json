@@ -1,0 +1,28 @@
+{
+  "format": 3,
+  "groups": [
+    {
+      "edges": [
+        {
+          "feature": "sump",
+          "name": "20c9991a8a87ec0d2789f219cb0a3ebb"
+        },
+        {
+          "feature": "sump",
+          "name": "18504fd9609470282fe133ec7dc990e3"
+        },
+        {
+          "feature": "sump",
+          "name": "329cad5f5ef4ea6d8f93b7e0617e9544"
+        },
+        {
+          "feature": "sump",
+          "name": "7487207b192225079d9d9a25936aee1d"
+        }
+      ],
+      "radius": "12 mm"
+    }
+  ],
+  "kind": "ryucad.feature",
+  "type": "fillet"
+}
